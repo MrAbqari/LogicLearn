@@ -1,0 +1,6 @@
+@echo off
+echo Stopping all Python processes...
+taskkill /F /IM python.exe 2>nul
+timeout /t 2 /nobreak >nul
+echo Starting backend server...
+venv\Scripts\python -m uvicorn main:app --port 8000

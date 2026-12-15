@@ -1,0 +1,4269 @@
+{
+  "soal": [
+    {
+      "id": 34,
+      "materi_id": 4,
+      "sub_materi_id": 3,
+      "pertanyaan": "<p>Pilih alasan logis yang paling tepat untuk jawaban di atas:</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "keruntutan",
+      "tier": 2,
+      "parent_soal_id": 33,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 17:38:51.186493+07:00"
+    },
+    {
+      "id": 35,
+      "materi_id": 4,
+      "sub_materi_id": 3,
+      "pertanyaan": "<p>Sistem pengharum ruangan yang diatur menyemprot setiap 30 menit dinilai boros karena tetap menyemprot di malam hari saat ruangan kosong. Kamu diminta memperbaiki algoritmanya dengan menambahkan sensor gerak (Input tambahan). Susunlah <strong>argumen penyelesaian masalah (urutan algoritma)</strong> di bawah ini agar sistem menjadi efektif dan hemat!</p>",
+      "tipe": "drag_drop",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 17:40:34.005472+07:00"
+    },
+    {
+      "id": 36,
+      "materi_id": 4,
+      "sub_materi_id": 3,
+      "pertanyaan": "<p>Sebuah pabrik roti menggunakan robot pembuat adonan. Programmer A menulis instruksi: <em>\"Tambahkan air sedikit demi sedikit sampai adonan kalis\"</em>. Programmer B menulis: <em>\"Tambahkan 50 ml air setiap 10 detik, ulangi hingga sensor mendeteksi tingkat kelenturan bernilai 8\"</em>. Sebagai kepala teknisi, simpulan jalan keluar mana yang paling tepat untuk diterapkan pada robot tersebut?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 17:41:54.500463+07:00"
+    },
+    {
+      "id": 37,
+      "materi_id": 4,
+      "sub_materi_id": 3,
+      "pertanyaan": "<p>Runtutkan informasi pada kasus pintu otomatis minimarket dengan menghubungkan fakta di sebelah kiri dengan komponen siklus IPO di sebelah kanan!</p>",
+      "tipe": "jodoh",
+      "kategori": "adaptive",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 1,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 17:44:10.343713+07:00"
+    },
+    {
+      "id": 8,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "Mengapa hal tersebut terjadi?",
+      "tipe": "pg",
+      "kategori": "post_test",
+      "indikator": "argumentasi",
+      "tier": 2,
+      "parent_soal_id": 7,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-08-20 22:03:45.659137+07:00"
+    },
+    {
+      "id": 3,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "<p>Perhatikan baris kode berurutan berikut: </p><ol><li><p>Nilai = 15 </p></li><li><p>Potongan = 5 </p></li><li><p>Nilai = Nilai - Potongan </p></li></ol><p>Berapakah angka terakhir yang disimpan di dalam variabel Nilai pada akhir program? (Tulis angkanya saja)</p><p></p>",
+      "tipe": "isian",
+      "kategori": "pre_test",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-08-20 21:53:30.132363+07:00"
+    },
+    {
+      "id": 5,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "<p>Sebuah mesin cuci otomatis diprogram dengan urutan algoritma berikut: </p><ol><li><p>Masukkan pakaian kotor </p></li><li><p>Putar mesin pencuci dengan cepat </p></li><li><p>Isi tabung dengan air dan sabun </p></li></ol><p>Apa yang akan terjadi jika algoritma dijalankan sesuai urutan di atas?</p><p></p>",
+      "tipe": "pg",
+      "kategori": "pre_test",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-08-20 22:01:16.164185+07:00"
+    },
+    {
+      "id": 6,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "Mengapa hal tersebut terjadi?",
+      "tipe": "pg",
+      "kategori": "pre_test",
+      "indikator": "argumentasi",
+      "tier": 2,
+      "parent_soal_id": 5,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-08-20 22:01:16.191244+07:00"
+    },
+    {
+      "id": 2,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "Pasangkan nomor urutan langkah di bawah ini agar membentuk algoritma yang benar untuk menghitung Volume Kubus!",
+      "tipe": "jodoh",
+      "kategori": "post_test",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-08-20 21:46:11.988879+07:00"
+    },
+    {
+      "id": 33,
+      "materi_id": 4,
+      "sub_materi_id": 3,
+      "pertanyaan": "<p>Sebuah sistem penyiram tanaman otomatis diprogram menggunakan siklus IPO. Sistem harus menyalakan pompa air ketika kelembapan tanah di bawah 40%. Namun, suatu hari pompa air menyala terus-menerus hingga kebun banjir, padahal tanah sudah sangat basah (kelembapan 90%). Berdasarkan konsep IPO, di manakah letak <strong>akar masalah</strong> yang paling mungkin terjadi?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 17:38:51.156181+07:00"
+    },
+    {
+      "id": 39,
+      "materi_id": 4,
+      "sub_materi_id": 3,
+      "pertanyaan": "<p>Algoritma harus memiliki batasan akhir (<em>Finiteness</em>). Jika sebuah aplikasi media sosial terus-menerus memuat ulang (<em>refresh</em>) halaman tanpa henti walaupun tidak ada perintah dari pengguna, kesimpulan apa yang paling tepat mengenai kesalahan algoritma tersebut?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 1,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 17:47:43.028729+07:00"
+    },
+    {
+      "id": 40,
+      "materi_id": 4,
+      "sub_materi_id": 3,
+      "pertanyaan": "<p>Sistem pakan ayam memiliki 2 instruksi paralel dalam Prosesnya: (1) Buka katup pakan jika jam menunjukkan pukul 07.00. (2) Jangan buka katup pakan jika sensor mendeteksi wadah pakan di bawah masih penuh (&gt;2 kg). Hari ini pukul 07.00, wadah pakan dalam kondisi kosong (0 kg), tetapi katup pakan tidak mau terbuka. Berdasarkan analisis keruntutan, di mana letak akar masalahnya?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 17:49:42.045169+07:00"
+    },
+    {
+      "id": 41,
+      "materi_id": 4,
+      "sub_materi_id": 3,
+      "pertanyaan": "<p>Pilih alasan logis yang mendukung analisismu pada jawaban di atas:</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "keruntutan",
+      "tier": 2,
+      "parent_soal_id": 40,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 17:49:42.060176+07:00"
+    },
+    {
+      "id": 38,
+      "materi_id": 4,
+      "sub_materi_id": 3,
+      "pertanyaan": "<p>Sebuah mesin pembuat kopi menumpahkan air panas ke lantai. Urutan algoritmanya saat ini adalah: 1) Panaskan air, 2) Tuang air ke bawah, 3) Letakkan gelas. Berdasarkan kenyataan tersebut, mesin gagal karena terlambat melakukan satu tindakan krusial. Agar air tidak tumpah, instruksi \"Letakkan gelas\" wajib dipindah ke urutan nomor berapa?</p>",
+      "tipe": "isian",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 1,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 17:46:32.944523+07:00"
+    },
+    {
+      "id": 1,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "Pasangkan nomor urutan langkah di bawah ini agar membentuk algoritma yang benar untuk menghitung Luas Persegi Panjang!",
+      "tipe": "jodoh",
+      "kategori": "pre_test",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-08-20 21:44:56.216245+07:00"
+    },
+    {
+      "id": 4,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "<p>Perhatikan baris kode berurutan berikut: </p><ol><li><p>Skor = 20 </p></li><li><p>Bonus = 10 </p></li><li><p>Skor = Skor + Bonus </p></li></ol><p>Berapakah angka terakhir yang disimpan di dalam variabel Skor pada akhir program? (Tulis angkanya saja)</p><p></p>",
+      "tipe": "isian",
+      "kategori": "post_test",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-08-20 21:55:02.712875+07:00"
+    },
+    {
+      "id": 7,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "<p>Sebuah mesin pembuat jus diprogram dengan urutan algoritma berikut: </p><ol><li><p>Masukkan potongan buah </p></li><li><p>Nyalakan pisau blender </p></li><li><p>Tuangkan air dan gula </p></li></ol><p>Apa yang akan terjadi jika algoritma dijalankan sesuai urutan di atas?</p><p></p>",
+      "tipe": "pg",
+      "kategori": "post_test",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-08-20 22:03:45.641224+07:00"
+    },
+    {
+      "id": 42,
+      "materi_id": 4,
+      "sub_materi_id": 3,
+      "pertanyaan": "<p>Seorang programmer merancang sistem <em>login</em> aplikasi: <em>\"Jika password salah, kembalikan pengguna ke menu awal\"</em>. Argumen kritis yang diajukan oleh ketua tim keamanan (<em>cyber security</em>) adalah: <em>\"Algoritma ini berbahaya karena hacker bisa mencoba menebak password jutaan kali tanpa henti\"</em>. Cara penyelesaian (<em>Proses</em>) manakah yang paling logis untuk menutup celah keamanan algoritma tersebut?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 17:51:10.499340+07:00"
+    },
+    {
+      "id": 43,
+      "materi_id": 4,
+      "sub_materi_id": 3,
+      "pertanyaan": "<p>Kamu dihadapkan pada 2 rancangan algoritma untuk palang parkir otomatis.</p><ul><li><p><strong>Algoritma X:</strong> Input (Kamera baca Plat) - Proses (Cocokkan dengan Database) - Output (Buka Palang).</p></li><li><p><strong>Algoritma Y:</strong> Input (Kamera baca Plat) - Proses 1 (Cocokkan Database) - Proses 2 (Cek apakah saldo E-Toll mencukupi) - Output (Buka Palang).</p></li></ul><p>Jika tujuan utamanya adalah mencegah kemacetan antrean di pintu masuk parkir mall saat <em>weekend</em>, penarikan kesimpulan manakah yang paling bertanggung jawab dan logis untuk dipilih?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 17:53:22.569471+07:00"
+    },
+    {
+      "id": 44,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p>Sebuah aplikasi kasir apotek memproses pembelian obat dengan urutan algoritma sekuensial berikut:</p><ol><li><p>Hitung total belanja dari barang yang dipindai.</p></li><li><p>Tampilkan total tagihan ke layar pembeli.</p></li><li><p>Potong diskon 10% untuk pemegang kartu anggota. Seorang pelanggan protes karena harga yang ia bayar di layar tidak mendapat diskon, padahal sistem sudah menjalankan langkah ke-3. </p></li></ol><p>Berdasarkan analisis keruntutan algoritma sekuensial, apa akar masalah dari kegagalan sistem tersebut?</p><p></p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 19:05:34.813303+07:00"
+    },
+    {
+      "id": 45,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p>Sebuah sistem pintu absensi mengeksekusi instruksi dari atas ke bawah: 1) Rekam wajah dari kamera, 2) Simpan waktu hadir, 3) Buka kunci gerbang. Sistem ini dirancang sebagai <strong>algoritma sekuensial murni</strong>. Berdasarkan kenyataan tersebut, apa yang akan terjadi jika orang tak dikenal (bukan siswa) berdiri di depan kamera?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 19:09:22.383030+07:00"
+    },
+    {
+      "id": 46,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p>Pilih argumen logis yang mendasari fenomena di atas:</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 2,
+      "parent_soal_id": 45,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 19:09:22.401306+07:00"
+    },
+    {
+      "id": 47,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p>Kamu merancang mesin <em>self-checkout</em> di supermarket dengan urutan: 1) <em>Scan</em> barang, 2) Cetak struk, 3) Bayar pakai kartu. Masalahnya, pelanggan nakal sering mengambil struk lalu kabur membawa barang tanpa membayar (langkah 3 ditinggalkan). Sebagai penarik kesimpulan, strategi perbaikan urutan mana yang akan kamu terapkan sebagai jalan keluar?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 19:20:51.320764+07:00"
+    },
+    {
+      "id": 48,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p>Mengapa strategi tersebut adalah bentuk tanggung jawab sistem yang paling optimal dan aman?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 2,
+      "parent_soal_id": 47,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 19:20:51.343349+07:00"
+    },
+    {
+      "id": 49,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p>Tentukan Benar atau Salah pernyataan mengenai karakteristik logis berikut ini: <em>\"Pada sistem pencuci piring yang menggunakan algoritma sekuensial murni, mesin dapat secara otomatis melompati langkah 'Pemberian Sabun' dan langsung melompat ke langkah 'Bilas' jika sensor mendeteksi piring tersebut tidak terlalu kotor.\"</em></p>",
+      "tipe": "bf",
+      "kategori": "adaptive",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 1,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 19:25:34.608857+07:00"
+    },
+    {
+      "id": 50,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p>Sebuah mesin ATM diprogram dengan urutan sekuensial berikut:</p><ol><li><p>Mesin mengeluarkan uang.</p></li><li><p>Nasabah memasukkan PIN.</p></li><li><p>Nasabah memasukkan Kartu ATM. Urutan ini tidak logis dan mesin tidak akan berfungsi di dunia nyata. </p></li></ol><p>Untuk memperbaiki argumen komputasinya, sebutkan secara berurutan nomor instruksi yang benar agar nasabah bisa mengambil uangnya! (jawab menggunakan angka)</p><p></p>",
+      "tipe": "isian",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 1,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 22:37:38.826869+07:00"
+    },
+    {
+      "id": 51,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p>Seorang koki pemula menyusun algoritma merebus mi instan, tetapi ia meletakkan instruksi \"Matikan kompor\" di baris paling akhir, tepat <em>setelah</em> baris \"Sajikan mi ke dalam mangkuk\". Kesimpulan apa yang secara pasti terjadi pada proses tersebut?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 1,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 22:38:19.286622+07:00"
+    },
+    {
+      "id": 52,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p><em>Drone</em> paket mengalami kerusakan karena menabrak pohon setinggi 12 meter. Algoritma sekuensial awalnya adalah: [Terbang naik 10 m] - [Maju 50 m] - [Turun] - [Lepas paket]. Susunlah ulang (<em>drag &amp; drop</em>) instruksi perbaikan berikut dari urutan (1) sampai (4) agar <em>drone</em> berhasil mengirim paket tanpa menabrak halangan!</p>",
+      "tipe": "drag_drop",
+      "kategori": "adaptive",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 22:40:49.202216+07:00"
+    },
+    {
+      "id": 53,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p>Lampu lalu lintas di jalan sepi dirancang menggunakan sekuensial: Merah (30 detik) - Kuning (5 detik) - Hijau (30 detik). Algoritma ini berjalan terus menerus. Sebagai pakar logika, argumen mana yang menunjukkan kelemahan fatal sistem murni sekuensial ini saat tengah malam?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 22:42:25.948479+07:00"
+    },
+    {
+      "id": 54,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p>Alasan logis yang mendukung kelemahan di atas terjadi karena algoritma sekuensial...</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 2,
+      "parent_soal_id": 53,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 22:42:25.970902+07:00"
+    },
+    {
+      "id": 55,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p>Sebuah <em>Smart Door Lock</em> dikoding sekuensial: 1) Kamera baca wajah, 2) Cocokkan dengan <em>database</em> penghuni, 3) Buka pintu. Setelah dievaluasi, maling ternyata bisa masuk karena pintu tetap terbuka pada langkah ke-3 meski langkah ke-2 menyatakan wajah tersebut \"Tidak Cocok\".</p><p>Kesimpulan jalan keluar apa yang paling bertanggung jawab untuk mengatasi logika malfungsi ini?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 22:43:57.159875+07:00"
+    },
+    {
+      "id": 56,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p>Tanggung jawab logis dari kesimpulan di atas adalah...</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 2,
+      "parent_soal_id": 55,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 22:43:57.173207+07:00"
+    },
+    {
+      "id": 57,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Seorang siswa menggambar <em>flowchart</em> untuk menghitung luas tanah dengan urutan berikut:</p><ol><li><p>Simbol Oval: <code>Mulai</code></p></li><li><p>Simbol Persegi Panjang: <code>Input Panjang dan Lebar</code></p></li><li><p>Simbol Persegi Panjang: <code>Luas = Panjang * Lebar</code></p></li><li><p>Simbol Jajargenjang: <code>Tampilkan Luas</code></p></li><li><p>Simbol Oval: <code>Selesai</code> </p></li></ol><p>Berdasarkan analisis keruntutan, kesalahan mendasar apa yang terdapat pada <em>flowchart</em> tersebut?</p><p></p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 22:46:40.146396+07:00"
+    },
+    {
+      "id": 58,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Budi menggambar <em>flowchart</em> sekuensial. Ia menggunakan simbol <strong>Jajargenjang</strong> untuk menuliskan instruksi: <code>Hitung C = A + B</code>. Berdasarkan kenyataan standar perancangan algoritma, argumen apa yang paling tepat mengenai tindakan Budi?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 22:47:50.308590+07:00"
+    },
+    {
+      "id": 59,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Alasan logis yang mendukung pernyataan di atas adalah:</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 2,
+      "parent_soal_id": 58,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 22:47:50.322491+07:00"
+    },
+    {
+      "id": 60,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Sebuah <em>flowchart</em> penyiram tanaman memiliki urutan: (Oval) <code>START </code>- (Jajargenjang) <code>Baca Kelembapan</code> - (Persegi Panjang) <code>Hidupkan Pompa</code> - (Persegi Panjang) <code>Tunggu 5 Detik</code> - (Oval) <code>END</code>. </p><p>Namun, saat diuji coba di lapangan, mesin tersebut membuat kebun banjir karena pompa tidak pernah mati. Jalan keluar (<em>perbaikan urutan flowchart</em>) mana yang harus kamu pilih?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 22:49:54.170038+07:00"
+    },
+    {
+      "id": 61,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Mengapa strategi perbaikan tersebut merupakan kesimpulan yang paling bertanggung jawab secara logika algoritma?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 2,
+      "parent_soal_id": 60,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 22:49:54.189246+07:00"
+    },
+    {
+      "id": 62,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Jodohkan simbol bangun datar di sebelah kiri dengan fungsinya yang paling tepat dalam <em>flowchart</em> di sebelah kanan!</p>",
+      "tipe": "jodoh",
+      "kategori": "adaptive",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 1,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-24 22:51:37.816278+07:00"
+    },
+    {
+      "id": 63,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Simbol bangun datar dalam <em>flowchart</em> akan menjadi gambar mati yang tidak memiliki alur jika tidak dihubungkan. Agar mesin tahu instruksi mana yang harus dibaca selanjutnya dari atas ke bawah, komponen visual apa yang wajib digambar antar bangun datar tersebut?</p>",
+      "tipe": "isian",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 1,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:20:14.149647+07:00"
+    },
+    {
+      "id": 64,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Seorang siswa lupa menggambar simbol Oval penutup (<code>END</code>) di bagian paling bawah <em>flowchart</em> sekuensialnya. Kesimpulan apa yang secara sistematis akan terjadi pada program tersebut jika dijalankan oleh komputer?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 1,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:21:18.917252+07:00"
+    },
+    {
+      "id": 65,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Susunlah algoritma sekuensial filter video ini dari awal hingga akhir dengan urutan logika dan penggunaan simbol bangun datar yang 100% benar!</p>",
+      "tipe": "drag_drop",
+      "kategori": "adaptive",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:23:15.240180+07:00"
+    },
+    {
+      "id": 66,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Saat merancang <em>flowchart</em> sekuensial pada kertas yang sangat terbatas, seorang teknisi menggambar garis tanda panah (<em>flowline</em>) yang mengarah <strong>naik ke atas</strong> dari sebuah simbol Output menuju simbol Proses yang belum terselesaikan. Berdasarkan kenyataan karakteristik algoritma sekuensial, apa argumenmu terkait hal ini?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:24:47.972545+07:00"
+    },
+    {
+      "id": 67,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Alasan logis yang mendukung kenyataan di atas adalah...</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 2,
+      "parent_soal_id": 66,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:24:47.996052+07:00"
+    },
+    {
+      "id": 68,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Sebuah <em>flowchart</em> pendaftaran siswa baru yang dibuat sangat panjang memiliki instruksi beruntun ke bawah: (Jajargenjang) <code>Input Nama</code> - (Jajargenjang) <code>Input Usia</code> - (Jajargenjang) <code>Input Alamat</code>. Semuanya terpisah menjadi 3 bangun datar yang berbeda. </p><p>Sebagai penganalisis, strategi apa yang paling tepat untuk memperbaiki susunan <em>flowchart</em> ini?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:26:49.017653+07:00"
+    },
+    {
+      "id": 69,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Mengapa strategi penyederhanaan tersebut merupakan langkah yang paling bertanggung jawab dan logis?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 2,
+      "parent_soal_id": 68,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:26:49.032456+07:00"
+    },
+    {
+      "id": 70,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Seorang siswa menulis pseudocode untuk menghitung gaji bersih karyawan setelah dipotong pajak 10%: </p><ol><li><p><code>START</code> </p></li><li><p><code>READ gaji_pokok</code> </p></li><li><p><code>COMPUTE gaji_bersih = gaji_pokok - pajak</code> </p></li><li><p><code>COMPUTE pajak = gaji_pokok * 10/100</code> </p></li><li><p><code>PRINT gaji_bersih</code> </p></li><li><p><code>END</code> </p></li></ol><p>Saat dijalankan di simulasi, sistem mengalami <em>error/crash</em> pada baris ke-3. Berdasarkan analisis keruntutan berpikir, apa akar masalah dari <em>error</em> tersebut?</p><p></p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:31:22.084807+07:00"
+    },
+    {
+      "id": 71,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Rina membuat pseudocode penyiram otomatis: <code>READ kelembapan_tanah</code> - <code>READ hidupkan_pompa</code>. </p><p>Temannya berargumen bahwa baris kedua salah kaprah berdasarkan kenyataan logika IPO. Apa argumen perbaikan yang paling tepat untuk baris kedua tersebut?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:33:16.649777+07:00"
+    },
+    {
+      "id": 72,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Mengapa perbaikan kata kunci tersebut secara logika lebih tepat?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 2,
+      "parent_soal_id": 71,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:33:16.670373+07:00"
+    },
+    {
+      "id": 73,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Kamu diminta menghitung luas segitiga. </p><p><strong>Strategi A:</strong> <code>COMPUTE luas = 0.5 * 10 * 15</code> - <code>PRINT luas</code> </p><p><strong>Strategi B:</strong> <code>READ alas</code> - <code>READ tinggi</code> - <code>COMPUTE luas = 0.5 * alas * tinggi</code> - <code>PRINT luas</code></p><p>Sebagai <em>programmer</em> yang bertanggung jawab untuk membuat sistem yang berguna bagi pengguna, kesimpulan strategi mana yang akan kamu pilih?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:35:41.517726+07:00"
+    },
+    {
+      "id": 74,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Kenyataan logis apa yang mendasari penarikan kesimpulan strategis di atas?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 2,
+      "parent_soal_id": 73,
+      "level": 2,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:35:41.538581+07:00"
+    },
+    {
+      "id": 75,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Jodohkan kata kunci (<em>keyword</em>) pseudocode di sebelah kiri dengan tahap siklus IPO yang diwakilinya di sebelah kanan!</p>",
+      "tipe": "jodoh",
+      "kategori": "adaptive",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 1,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:37:55.215063+07:00"
+    },
+    {
+      "id": 76,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Sebuah sistem gagal menerima masukan data panas dari sensor karena <em>programmer</em> secara keliru menuliskan instruksi: <code>COMPUTE data_suhu</code>. Berdasarkan logika IPO, instruksi tersebut salah tempat. Untuk memperbaikinya, kata kunci bahasa Inggris apa yang mutlak harus digunakan sebagai pengganti <code>COMPUTE</code>?</p>",
+      "tipe": "isian",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 1,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:38:59.170037+07:00"
+    },
+    {
+      "id": 77,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Banyak <em>programmer</em> pemula bertanya: <em>\"Mengapa kita harus repot-repot menulis pseudocode? Mengapa tidak langsung saja mengetik kode bahasa pemrograman Python atau C++ di komputer?\"</em> </p><p>Kesimpulan logis mana yang paling bertanggung jawab untuk menjawab pertanyaan tersebut?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 1,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:40:08.153646+07:00"
+    },
+    {
+      "id": 78,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Kamu sedang membangun skrip untuk mengonversi urutan gambar (<em>frame</em>) menjadi durasi waktu (detik) pada aplikasi <em>editing</em> video dengan format 30 FPS. Susunlah baris-baris pseudocode acak ini menjadi urutan sekuensial yang benar dan logis!</p>",
+      "tipe": "drag_drop",
+      "kategori": "adaptive",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:41:41.045623+07:00"
+    },
+    {
+      "id": 79,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Dalam sebuah diskusi tim, Programmer A menulis pseudocode menggunakan kata <code>WRITE hasil_akhir</code>. Programmer B protes, berargumen bahwa pseudocode tersebut akan <em>error</em> total karena seharusnya menggunakan kata <code>PRINT hasil_akhir</code>. Bagaimana tanggapan logis kamu atas perdebatan ini berdasarkan kenyataan?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:43:13.913802+07:00"
+    },
+    {
+      "id": 80,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Mengapa kamu mengambil argumen tersebut?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "argumentasi",
+      "tier": 2,
+      "parent_soal_id": 79,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:43:13.938246+07:00"
+    },
+    {
+      "id": 81,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Terdapat dua variabel di memori: <code>Gelas_A</code> berisi Kopi, dan <code>Gelas_B</code> berisi Susu. Kamu diminta membuat pseudocode untuk <strong>menukar</strong> isi keduanya (A jadi Susu, B jadi Kopi). <em>Siswa X mengusulkan urutan berikut:</em> </p><ol><li><p><code>COMPUTE Gelas_A = Gelas_B</code> </p></li><li><p><code>COMPUTE Gelas_B = Gelas_A</code> </p></li></ol><p>Jika ditarik kesimpulan dari algoritma X di atas, apa hasil akhirnya yang paling bertanggung jawab?</p><p></p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:45:12.981395+07:00"
+    },
+    {
+      "id": 82,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Berdasarkan kenyataan logika linear (<em>top-down</em>), mengapa hasil tersebut terjadi dan apa jalan keluar (<em>strategi</em>) logisnya?</p>",
+      "tipe": "pg",
+      "kategori": "adaptive",
+      "indikator": "kesimpulan",
+      "tier": 2,
+      "parent_soal_id": 81,
+      "level": 3,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:45:13.007924+07:00"
+    },
+    {
+      "id": 83,
+      "materi_id": 4,
+      "sub_materi_id": 3,
+      "pertanyaan": "<p>Seorang pembeli memasukkan uang Rp20.000 (Input) ke dalam <em>vending machine</em> dan menekan tombol minuman seharga Rp12.000 (Input). Mesin berhasil mengeluarkan minuman (Output), tetapi tidak mengeluarkan uang kembalian Rp8.000 sama sekali. Berdasarkan keruntutan siklus IPO, di manakah letak akar masalah yang paling tepat?</p>",
+      "tipe": "pg",
+      "kategori": "penguatan",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:50:36.648292+07:00"
+    },
+    {
+      "id": 84,
+      "materi_id": 4,
+      "sub_materi_id": 3,
+      "pertanyaan": "<p>Saat tangan basah, sensor presensi sidik jari sering kali menolak akses (<em>Access Denied</em>) meskipun itu adalah jari karyawan yang sah. Dari kenyataan ini, argumen logis manakah yang menjelaskan kegagalan sistem tersebut?</p>",
+      "tipe": "pg",
+      "kategori": "penguatan",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:52:18.489031+07:00"
+    },
+    {
+      "id": 85,
+      "materi_id": 4,
+      "sub_materi_id": 3,
+      "pertanyaan": "<p>Alasan logis yang mendasari argumenmu di atas adalah:</p>",
+      "tipe": "pg",
+      "kategori": "penguatan",
+      "indikator": "argumentasi",
+      "tier": 2,
+      "parent_soal_id": 84,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:52:18.513334+07:00"
+    },
+    {
+      "id": 87,
+      "materi_id": 4,
+      "sub_materi_id": 3,
+      "pertanyaan": "<p>Mengapa strategi tersebut mampu memecahkan masalah tanpa merusak fungsi utama alat?</p>",
+      "tipe": "pg",
+      "kategori": "penguatan",
+      "indikator": "kesimpulan",
+      "tier": 2,
+      "parent_soal_id": 86,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:53:42.998100+07:00"
+    },
+    {
+      "id": 86,
+      "materi_id": 4,
+      "sub_materi_id": 3,
+      "pertanyaan": "<p>Kamu sedang merancang lampu ruang tamu yang menyala jika ada tepukan tangan. Namun, lampu sering menyala sendiri saat ada suara guntur atau televisi yang keras. Sebagai perancang, jalan keluar apa yang paling bertanggung jawab untuk kamu pilih?</p>",
+      "tipe": "pg",
+      "kategori": "penguatan",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:53:42.977443+07:00"
+    },
+    {
+      "id": 90,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p>Hal ini membuktikan bahwa batas/kelemahan utama dari algoritma sekuensial adalah...</p>",
+      "tipe": "pg",
+      "kategori": "penguatan",
+      "indikator": "argumentasi",
+      "tier": 2,
+      "parent_soal_id": 89,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:56:12.060913+07:00"
+    },
+    {
+      "id": 93,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Dalam <em>flowchart</em> pintu garasi otomatis, instruksi <em>\"Motor penggerak menarik rantai pintu\"</em> digambar menggunakan simbol <strong>Persegi Panjang</strong> (Proses). Seorang guru menyatakan bahwa ini kurang tepat secara logika data. Argumen perbaikan mana yang benar berdasarkan standar diagram alir?</p>",
+      "tipe": "pg",
+      "kategori": "penguatan",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:01:21.323319+07:00"
+    },
+    {
+      "id": 96,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Kesimpulan strategi di atas dibenarkan karena...</p>",
+      "tipe": "pg",
+      "kategori": "penguatan",
+      "indikator": "kesimpulan",
+      "tier": 2,
+      "parent_soal_id": 95,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:02:57.421387+07:00"
+    },
+    {
+      "id": 105,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "<p>Alasan logis yang mendukung kenyataan argumen di atas adalah:</p>",
+      "tipe": "pg",
+      "kategori": "remedial",
+      "indikator": "argumentasi",
+      "tier": 2,
+      "parent_soal_id": 104,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:17:11.268433+07:00"
+    },
+    {
+      "id": 108,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "<p>Terdapat 2 strategi <em>flowchart</em> penarikan uang di ATM: </p><p><strong>Strategi X:</strong> Input nominal tarik tunai $\\rightarrow$ Tampilkan sisa saldo $\\rightarrow$ Mesin keluarkan uang. </p><p><strong>Strategi Y:</strong> Input nominal tarik tunai $\\rightarrow$ Mesin keluarkan uang $\\rightarrow$ Tampilkan sisa saldo. </p><p>Jika tujuan utamanya adalah memberi kesempatan kepada nasabah untuk membatalkan transaksi jika saldonya ternyata menipis, penarikan kesimpulan strategi mana yang harus kamu pilih?</p>",
+      "tipe": "pg",
+      "kategori": "remedial",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:24:19.978659+07:00"
+    },
+    {
+      "id": 88,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p>Tentukan Benar atau Salah dari analisis karakteristik berikut ini! </p><p><em>\"Sistem pencetak tiket antrean bank beroperasi menggunakan algoritma sekuensial murni. Jika kertas tiket di dalam mesin habis, mesin tersebut akan secara otomatis mengirimkan notifikasi peringatan ke komputer satpam lalu membatalkan proses cetak.\"</em></p>",
+      "tipe": "bf",
+      "kategori": "penguatan",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:54:54.585363+07:00"
+    },
+    {
+      "id": 91,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p>Algoritma sekuensial mesin cuci telah selesai mengeksekusi langkah terakhirnya, yaitu \"Matikan mesin\". Mesin pun diam. Agar mesin cuci tersebut bisa memutuskan secara cerdas untuk mencuci ulang <strong>JIKA</strong> pakaian masih kotor, fungsi algoritma apa yang mutlak harus ditambahkan untuk menggantikan sekuensial murni ini?</p>",
+      "tipe": "isian",
+      "kategori": "penguatan",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:57:21.358567+07:00"
+    },
+    {
+      "id": 98,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Programmer A menulis <em>pseudocode</em>: <code>COMPUTE harga = 50000 - 5000</code>. Programmer B menulis: <code>COMPUTE harga = harga_awal - nominal_diskon</code>. </p><p>Berdasarkan kenyataan penerapan di dunia nyata, argumen manakah yang paling akurat untuk menilai kode Programmer B?</p>",
+      "tipe": "pg",
+      "kategori": "penguatan",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:05:54.669269+07:00"
+    },
+    {
+      "id": 101,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Mengapa strategi pemindahan struktur teks tersebut menyelesaikan masalah secara logis?</p>",
+      "tipe": "pg",
+      "kategori": "penguatan",
+      "indikator": "kesimpulan",
+      "tier": 2,
+      "parent_soal_id": 100,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:07:53.302090+07:00"
+    },
+    {
+      "id": 89,
+      "materi_id": 4,
+      "sub_materi_id": 4,
+      "pertanyaan": "<p>Sebuah aplikasi alarm sederhana diprogram dengan urutan sekuensial: 1) Tunggu hingga pukul 05.00, 2) Bunyikan suara, 3) Tampilkan teks \"Bangun!\". Siswa A protes karena alarm tetap berbunyi di hari Minggu (hari libur). Berdasarkan kenyataan, apa argumen logis atas kegagalan ini?</p>",
+      "tipe": "pg",
+      "kategori": "penguatan",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:56:12.047095+07:00"
+    },
+    {
+      "id": 94,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Mengapa perbaikan simbol tersebut adalah argumen yang valid?</p>",
+      "tipe": "pg",
+      "kategori": "penguatan",
+      "indikator": "argumentasi",
+      "tier": 2,
+      "parent_soal_id": 93,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:01:21.357045+07:00"
+    },
+    {
+      "id": 97,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Perhatikan <em>pseudocode</em> profil pengguna berikut: </p><ol><li><p><code>START</code> </p></li><li><p><code>_____ nama_siswa</code> </p></li><li><p><code>COMPUTE tahun_lahir = 2024 - umur</code> </p></li><li><p><code>PRINT nama_siswa</code> </p></li></ol><p>Algoritma tersebut mengalami <em>error</em> di baris ke-4 karena sistem mengatakan <code>nama_siswa</code> tidak diketahui. Kata kunci (<em>keyword</em>) spesifik apa yang hilang pada baris ke-2 untuk memperbaiki masalah ini?</p><p></p>",
+      "tipe": "isian",
+      "kategori": "penguatan",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:04:23.221477+07:00"
+    },
+    {
+      "id": 100,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Sebuah aplikasi kasir memiliki urutan: </p><p><code>READ tunai</code> - <code>PRINT kembalian</code> - <code>COMPUTE kembalian = tunai - total</code>. </p><p>Struk (Output) yang dicetak mesin ini selalu menampilkan nilai <code>kembalian</code> sebesar Rp0 (atau <em>Error/Null</em>). Sebagai <em>programmer</em> yang menganalisis masalah, keputusan strategis mana yang kamu ambil?</p>",
+      "tipe": "pg",
+      "kategori": "penguatan",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:07:53.288546+07:00"
+    },
+    {
+      "id": 104,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "<p>Budi menulis <em>pseudocode</em> sistem kata sandi (<em>password</em>) pintu brankas secara sekuensial murni: <code>READ password</code> - <code>COMPUTE validasi = password == 1234</code> - <code>PRINT \"Pintu Terbuka\"</code> - <code>END</code>.</p><p>Seorang pakar keamanan berargumen bahwa kode Budi ini sangat berbahaya dan gagal total di dunia nyata. Argumen cara penyelesaian mana yang harus diterapkan Budi?</p>",
+      "tipe": "pg",
+      "kategori": "remedial",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:17:11.255541+07:00"
+    },
+    {
+      "id": 107,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "<p>Mengapa usulan Siswa B tersebut merupakan cara menyelesaikan masalah yang logis?</p>",
+      "tipe": "pg",
+      "kategori": "remedial",
+      "indikator": "argumentasi",
+      "tier": 2,
+      "parent_soal_id": 106,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:21:13.851270+07:00"
+    },
+    {
+      "id": 109,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "<p>Tanggung jawab logis di balik pemilihan jalan keluar (<em>strategi</em>) tersebut adalah...</p>",
+      "tipe": "pg",
+      "kategori": "remedial",
+      "indikator": "kesimpulan",
+      "tier": 2,
+      "parent_soal_id": 108,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:24:19.993176+07:00"
+    },
+    {
+      "id": 92,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Identifikasi dan urutkan teks instruksi berikut ini agar sesuai dengan aturan bangun datar <em>Flowchart</em> yang benar dari atas ke bawah!</p>",
+      "tipe": "drag_drop",
+      "kategori": "penguatan",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 00:58:46.769523+07:00"
+    },
+    {
+      "id": 95,
+      "materi_id": 4,
+      "sub_materi_id": 5,
+      "pertanyaan": "<p>Sebuah <em>flowchart</em> perhitungan volume balok tampak terlalu panjang karena <em>programmer</em> memisahkan instruksi perhitungan menjadi 3 simbol Persegi Panjang berturut-turut:</p><ol><li><p><code>Luas_Alas = Panjang * Lebar</code></p></li><li><p><code>Volume = Luas_Alas * Tinggi</code></p></li><li><p><code>Ubah nilai Volume menjadi desimal</code>. </p></li></ol><p>Sebagai perancang yang efisien, jalan keluar visual apa yang akan kamu pilih?</p><p></p>",
+      "tipe": "pg",
+      "kategori": "penguatan",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:02:57.405471+07:00"
+    },
+    {
+      "id": 99,
+      "materi_id": 4,
+      "sub_materi_id": 6,
+      "pertanyaan": "<p>Argumen di atas membuktikan bahwa penggunaan variabel kata (seperti <code>harga_awal</code>) dalam penulisan <em>pseudocode</em> berfungsi untuk...</p>",
+      "tipe": "pg",
+      "kategori": "penguatan",
+      "indikator": "argumentasi",
+      "tier": 2,
+      "parent_soal_id": 98,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:05:54.685671+07:00"
+    },
+    {
+      "id": 102,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "<p>Sebuah tong sampah otomatis dirancang dengan algoritma sekuensial berikut:</p><ol><li><p>Sensor ultrasonik membaca jarak tangan manusia (Input).</p></li><li><p>Motor servo membuka tutup tong sampah (Output).</p></li><li><p>Sensor inframerah mengecek apakah kapasitas sampah di dalam sudah penuh (Input).</p></li><li><p>Jika penuh, bunyikan alarm (Output). </p></li></ol><p>Saat diuji coba, tong sampah ini membuat petugas kebersihan marah karena tutupnya tetap terbuka dan menumpahkan sampah saat sudah penuh. Berdasarkan keruntutan berpikir siklus IPO, di manakah letak akar masalah logika tersebut?</p><p></p>",
+      "tipe": "pg",
+      "kategori": "remedial",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:12:14.889660+07:00"
+    },
+    {
+      "id": 103,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "<p>Perhatikan <em>pseudocode</em> penghitung skor ujian berikut: </p><ol><li><p><code>READ nilai_ujian</code> </p></li><li><p><code>PRINT status_lulus</code> </p></li><li><p><code>COMPUTE status_lulus = nilai_ujian &gt; 75</code> </p></li></ol><p>Algoritma di atas mengalami <em>crash</em> saat dijalankan. Berdasarkan analisis keruntutan, kata kunci (<em>keyword</em>) apa pada baris nomor 2 yang dieksekusi terlalu awal sebelum perhitungan selesai?</p><p></p>",
+      "tipe": "isian",
+      "kategori": "remedial",
+      "indikator": "keruntutan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:14:59.574801+07:00"
+    },
+    {
+      "id": 106,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "<p>Dalam merancang sistem mesin pakan ayam, Siswa A membuat <em>flowchart</em> dengan urutan: (Jajargenjang) <code>Baca Timer Waktu</code> - (Persegi Panjang) <code>Buka Katup Pakan</code>. Siswa B protes dan berargumen bahwa sistem itu akan membuat pakan meluber dan terbuang sia-sia jika wadah di bawahnya masih penuh. Berdasarkan kenyataan tersebut, argumen langkah perbaikan mana yang paling tepat diusulkan oleh Siswa B?</p>",
+      "tipe": "pg",
+      "kategori": "remedial",
+      "indikator": "argumentasi",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:21:13.829939+07:00"
+    },
+    {
+      "id": 110,
+      "materi_id": 4,
+      "sub_materi_id": null,
+      "pertanyaan": "<p>Sebuah <em>smart greenhouse</em> memiliki 4 sensor berbeda (Suhu, Kelembapan Tanah, Cahaya, dan Kelembapan Udara). Penulis kode pemula menuliskan 4 baris <code>READ</code> secara berturut-turut ke bawah (mulai dari <code>READ suhu</code> hingga <code>READ udara</code>). </p><p>Sebagai pimpinan proyek, kamu menyimpulkan bahwa baris kode tersebut terlalu panjang dan menghabiskan ruang layar. Jalan keluar strategis apa yang paling logis dan sah menurut aturan penulisan <em>pseudocode</em> untuk menyederhanakan kode tersebut?</p>",
+      "tipe": "pg",
+      "kategori": "remedial",
+      "indikator": "kesimpulan",
+      "tier": 1,
+      "parent_soal_id": null,
+      "level": null,
+      "poin": 10,
+      "gambar_url": null,
+      "dibuat_oleh": 2,
+      "dibuat_at": "2026-09-25 01:25:11.627379+07:00"
+    }
+  ],
+  "pilihan_jawaban": [
+    {
+      "id": 89,
+      "soal_id": 33,
+      "teks_pilihan": "Input gagal memberikan instruksi henti ke komputer.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 90,
+      "soal_id": 33,
+      "teks_pilihan": "Proses gagal membaca data dari Output.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 91,
+      "soal_id": 33,
+      "teks_pilihan": "Proses gagal membaca data dari Output.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 92,
+      "soal_id": 33,
+      "teks_pilihan": "Proses gagal membaca data dari Output.",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 93,
+      "soal_id": 33,
+      "teks_pilihan": "Proses gagal membaca data dari Output.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 94,
+      "soal_id": 34,
+      "teks_pilihan": "Pompa air (Output) bertugas memantau air, jika rusak maka air akan terus mengalir.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 95,
+      "soal_id": 34,
+      "teks_pilihan": "Sensor (Input) mungkin kotor atau rusak sehingga terus mengirimkan data kelembapan rendah (<40%) ke otak sistem.",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 96,
+      "soal_id": 34,
+      "teks_pilihan": "Komputer (Proses) selalu membutuhkan persetujuan manusia sebelum menghentikan mesin.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 97,
+      "soal_id": 34,
+      "teks_pilihan": "Sistem penyiram otomatis tidak memiliki batasan waktu (Finiteness) dalam algoritmanya.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 98,
+      "soal_id": 34,
+      "teks_pilihan": "Data selalu bergerak dari Output menuju Input dalam siklus algoritma.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 99,
+      "soal_id": 36,
+      "teks_pilihan": "Memilih instruksi A, karena robot membutuhkan fleksibilitas layaknya koki manusia agar roti lebih enak.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 100,
+      "soal_id": 36,
+      "teks_pilihan": "Memilih instruksi B, karena langkahnya memiliki kepastian (definiteness) mutlak sehingga mesin tidak akan bingung atau error.",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 101,
+      "soal_id": 36,
+      "teks_pilihan": "Memilih instruksi A, karena instruksi B terlalu panjang dan memperlambat proses komputasi CPU robot.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 102,
+      "soal_id": 36,
+      "teks_pilihan": "Memilih instruksi B, hanya jika pabrik memiliki koneksi internet yang cepat untuk memproses nilai kelenturan.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 103,
+      "soal_id": 36,
+      "teks_pilihan": "Menggabungkan instruksi A dan B agar robot bisa menebak sendiri berapa sisa air yang dibutuhkan.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 104,
+      "soal_id": 39,
+      "teks_pilihan": "Input pengguna terlalu banyak sehingga memori penuh.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 105,
+      "soal_id": 39,
+      "teks_pilihan": "Algoritma terjebak pada proses perulangan tanpa titik henti (infinite loop).",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 106,
+      "soal_id": 39,
+      "teks_pilihan": "Output layar tidak kompatibel dengan resolusi aplikasi.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 107,
+      "soal_id": 39,
+      "teks_pilihan": "Proses memecah data menjadi bagian yang terlalu kecil.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 108,
+      "soal_id": 39,
+      "teks_pilihan": "Aplikasi tersebut terkena virus dari sistem perangkat keras.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 109,
+      "soal_id": 40,
+      "teks_pilihan": "Instruksi (1) dan (2) saling bertentangan secara logika.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 110,
+      "soal_id": 40,
+      "teks_pilihan": "Sensor berat (Input) rusak dan mengirimkan data bobot 3 kg ke sistem.",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 111,
+      "soal_id": 40,
+      "teks_pilihan": "Output (katup) bergerak terlalu lambat sehingga sistem melakukan reset.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 112,
+      "soal_id": 40,
+      "teks_pilihan": "Sistem salah mengenali pakan ayam sebagai benda cair.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 113,
+      "soal_id": 40,
+      "teks_pilihan": "Motor penggerak katup kelebihan daya listrik.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 114,
+      "soal_id": 41,
+      "teks_pilihan": "Algoritma paralel tidak bisa digunakan untuk dua komponen masukan yang berbeda.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 115,
+      "soal_id": 41,
+      "teks_pilihan": "Katup selalu membutuhkan perintah manusia untuk membuka kunci pengaman.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 116,
+      "soal_id": 41,
+      "teks_pilihan": "Jika sistem menerima data palsu bahwa wadah masih penuh, maka instruksi ke-(2) akan mencegah katup terbuka, membatalkan instruksi ke-(1).",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 117,
+      "soal_id": 41,
+      "teks_pilihan": "Benda padat dan cair memiliki algoritma pembacaan sensor yang bertolak belakang.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 118,
+      "soal_id": 41,
+      "teks_pilihan": "Kelebihan daya menyebabkan sistem hang sebelum masuk ke tahap Output.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 129,
+      "soal_id": 42,
+      "teks_pilihan": "Mengganti semua instruksi teks menjadi flowchart agar hacker bingung.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 130,
+      "soal_id": 42,
+      "teks_pilihan": "Mengubah Output sistem sehingga aplikasi tertutup sendiri setiap kali salah password.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 131,
+      "soal_id": 42,
+      "teks_pilihan": "Menambahkan Input pemindai wajah yang diwajibkan setiap 5 menit sekali.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 132,
+      "soal_id": 42,
+      "teks_pilihan": "Menambahkan variabel \"Hitung Percobaan\" pada Proses; jika percobaan salah $\\ge 3$ kali, kunci sistem selama 10 menit.",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 144,
+      "soal_id": 45,
+      "teks_pilihan": "Gerbang tetap tertutup karena wajah tidak dikenali.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 145,
+      "soal_id": 45,
+      "teks_pilihan": "Gerbang akan terbuka untuk orang tak dikenal tersebut.",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 146,
+      "soal_id": 45,
+      "teks_pilihan": "Kamera akan mengulang pemindaian wajah terus-menerus.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 147,
+      "soal_id": 45,
+      "teks_pilihan": "Sistem akan menolak menyimpan waktu kehadiran.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 148,
+      "soal_id": 45,
+      "teks_pilihan": "Mesin langsung mati otomatis (error).",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 154,
+      "soal_id": 47,
+      "teks_pilihan": " 1) Scan barang - 2) Cetak struk - 3) Bayar",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 155,
+      "soal_id": 47,
+      "teks_pilihan": "1) Bayar - 2) Scan barang - 3) Cetak struk",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 156,
+      "soal_id": 47,
+      "teks_pilihan": "1) Scan barang - 2) Bayar - 3) Cetak struk",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 157,
+      "soal_id": 47,
+      "teks_pilihan": " 1) Cetak struk - 2) Bayar - 3) Scan barang",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 158,
+      "soal_id": 47,
+      "teks_pilihan": "1) Cetak struk - 2) Scan barang - 3) Bayar",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 174,
+      "soal_id": 53,
+      "teks_pilihan": "Lampu cepat rusak karena warnanya terus berganti berurutan.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 175,
+      "soal_id": 53,
+      "teks_pilihan": "Sistem tidak bisa kembali ke langkah awal secara otomatis.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 176,
+      "soal_id": 53,
+      "teks_pilihan": "Pengendara akan terjebak menunggu lampu merah 30 detik padahal jalanan kosong dari arah lain.",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 177,
+      "soal_id": 53,
+      "teks_pilihan": "Lampu kuning akan menyala mendahului lampu merah.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 178,
+      "soal_id": 53,
+      "teks_pilihan": "Mesin harus di-restart setiap malam oleh petugas.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 184,
+      "soal_id": 55,
+      "teks_pilihan": "Mengubah urutannya menjadi: 1) Buka pintu, 2) Baca wajah, 3) Cocokkan database.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 185,
+      "soal_id": 55,
+      "teks_pilihan": "Menghapus langkah ke-2 agar proses menjadi lebih cepat sebelum maling masuk.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 133,
+      "soal_id": 42,
+      "teks_pilihan": "Menghapus siklus IPO dan menggantinya dengan algoritma acak yang tidak sekuensial.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 134,
+      "soal_id": 43,
+      "teks_pilihan": "Memilih Algoritma Y, karena memastikan mall mendapat bayaran di awal meskipun antrean menjadi jauh lebih panjang dan macet.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 135,
+      "soal_id": 43,
+      "teks_pilihan": "Memilih Algoritma X, karena di pintu masuk kita hanya perlu validasi identitas, sehingga proses lebih cepat dan tidak memicu kemacetan antrean masuk; saldo bisa dipotong di pintu keluar.",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 136,
+      "soal_id": 43,
+      "teks_pilihan": "Memilih Algoritma Y, karena penambahan Proses 2 akan membuat kecepatan CPU komputer palang menjadi dua kali lipat lebih cepat.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 137,
+      "soal_id": 43,
+      "teks_pilihan": "Memilih Algoritma X, karena kamera tidak bisa digunakan bersamaan dengan sistem pembayaran E-toll dalam satu siklus IPO.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 138,
+      "soal_id": 43,
+      "teks_pilihan": "Tidak memilih keduanya, karena palang parkir manual dengan tenaga manusia selalu lebih cepat daripada sistem algoritma komputer.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 139,
+      "soal_id": 44,
+      "teks_pilihan": "Nilai diskon 10% terlalu kecil untuk diproses oleh sistem kasir.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 140,
+      "soal_id": 44,
+      "teks_pilihan": "Langkah 3 dieksekusi oleh mesin, namun hasilnya tidak diinstruksikan untuk ditampilkan ulang ke layar.",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 141,
+      "soal_id": 44,
+      "teks_pilihan": "Sistem sekuensial membutuhkan fungsi perulangan (looping) pada langkah 1.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 142,
+      "soal_id": 44,
+      "teks_pilihan": "Pembeli tidak memberikan kartu anggota sejak awal proses.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 143,
+      "soal_id": 44,
+      "teks_pilihan": "Algoritma kasir tersebut secara tidak sengaja menggunakan percabangan.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 149,
+      "soal_id": 46,
+      "teks_pilihan": "Algoritma sekuensial memiliki kecerdasan buatan untuk otomatis memblokir ancaman fisik.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 150,
+      "soal_id": 46,
+      "teks_pilihan": "Algoritma sekuensial tidak memiliki proses perulangan (looping) untuk memindai wajah kedua kalinya.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 151,
+      "soal_id": 46,
+      "teks_pilihan": "Algoritma sekuensial akan mengeksekusi seluruh instruksi tanpa ada percabangan (pemilihan kondisi benar/salah).",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 152,
+      "soal_id": 46,
+      "teks_pilihan": "Urutan instruksi terbalik, gerbang seharusnya dibuka lebih dulu sebelum wajah direkam.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 153,
+      "soal_id": 46,
+      "teks_pilihan": "Sensor kamera pada sistem sekuensial hanya membatasi satu kali scan per hari.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 159,
+      "soal_id": 48,
+      "teks_pilihan": "Mesin kasir modern mengharuskan struk tercetak lebih awal sebagai jaminan toko.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 160,
+      "soal_id": 48,
+      "teks_pilihan": "Barang tidak bisa dipindai oleh mesin jika uang belum masuk ke dalam sistem.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 161,
+      "soal_id": 48,
+      "teks_pilihan": "Konsumen baru bisa mendapatkan bukti fisik (struk) sebagai tiket keluar hanya setelah instruksi pembayaran tuntas dieksekusi mesin secara berurutan.",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 162,
+      "soal_id": 48,
+      "teks_pilihan": "Algoritma sekuensial mempercepat pencetakan kertas dibandingkan memproses pembayaran elektronik.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 163,
+      "soal_id": 48,
+      "teks_pilihan": "Membayar di awal akan membuat pelanggan lebih leluasa memindai barangnya sendiri.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 169,
+      "soal_id": 51,
+      "teks_pilihan": "Mi akan matang jauh lebih cepat dari waktu biasanya.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 170,
+      "soal_id": 51,
+      "teks_pilihan": "Kompor tetap menyala terbakar ketika koki sedang memindahkan mi ke dalam mangkuk.",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 171,
+      "soal_id": 51,
+      "teks_pilihan": "Mangkuk akan meleleh karena diletakkan di atas wajan.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 172,
+      "soal_id": 51,
+      "teks_pilihan": "Algoritma otomatis terhenti begitu mi menyentuh mangkuk.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 173,
+      "soal_id": 51,
+      "teks_pilihan": "Kompor akan melakukan perulangan (looping) nyala api.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 179,
+      "soal_id": 54,
+      "teks_pilihan": "Selalu memaksa eksekusi secara linier berdasarkan waktu baku, tanpa memiliki fitur percabangan berdasarkan deteksi sensor kendaraan di jalan.",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 180,
+      "soal_id": 54,
+      "teks_pilihan": "Membutuhkan waktu delay yang sangat lama untuk berpindah ke langkah pertama.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 181,
+      "soal_id": 54,
+      "teks_pilihan": "Menguras terlalu banyak memori komputer ketika beroperasi pada malam hari.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 182,
+      "soal_id": 54,
+      "teks_pilihan": "Hanya didesain secara spesifik untuk berjalan dalam satu kali siklus per hari.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 183,
+      "soal_id": 54,
+      "teks_pilihan": "Mengharuskan setiap warna lampu menyala dengan durasi waktu yang sama rata untuk menjaga keadilan jalan raya.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 194,
+      "soal_id": 57,
+      "teks_pilihan": "Langkah ke-3 seharusnya menggunakan simbol Jajargenjang karena berisi rumus matematis.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 195,
+      "soal_id": 57,
+      "teks_pilihan": "Langkah ke-2 salah, karena instruksi memasukkan data (Input) wajib menggunakan simbol Jajargenjang, bukan Persegi Panjang.",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 196,
+      "soal_id": 57,
+      "teks_pilihan": "Langkah ke-4 seharusnya menggunakan simbol Oval karena bersinggungan dengan langkah penyelesaian akhir.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 197,
+      "soal_id": 57,
+      "teks_pilihan": "Urutan langkah ke-2 dan ke-3 terbalik posisinya.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 198,
+      "soal_id": 57,
+      "teks_pilihan": "Flowchart tersebut sudah benar 100% dan tidak ada yang salah secara simbolik.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 186,
+      "soal_id": 55,
+      "teks_pilihan": "Menukar langkah ke-2 dan ke-3 agar database tidak bisa diretas.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 187,
+      "soal_id": 55,
+      "teks_pilihan": "Mengubah urutannya menjadi: 1) Cocokkan database, 2) Baca wajah, 3) Buka pintu.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 188,
+      "soal_id": 55,
+      "teks_pilihan": "Tidak ada urutan sekuensial yang bisa menyelesaikan ini; sistem mutlak harus diubah menjadi algoritma percabangan (kondisional).",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 204,
+      "soal_id": 59,
+      "teks_pilihan": "Simbol Oval berfungsi ganda sebagai awal program dan pengeksekusi rumus.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 205,
+      "soal_id": 59,
+      "teks_pilihan": "Perhitungan matematis dan manipulasi data di dalam komputer selalu diklasifikasikan sebagai Process (Proses otak mesin).",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 206,
+      "soal_id": 59,
+      "teks_pilihan": "Jajargenjang hanya digunakan khusus untuk menghentikan siklus perhitungan komputer.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 207,
+      "soal_id": 59,
+      "teks_pilihan": "Dalam logika linier sekuensial, bentuk bangun datar tidak mempengaruhi kinerja eksekusi sistem.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 208,
+      "soal_id": 59,
+      "teks_pilihan": "Jajargenjang (Input/Output) adalah satu-satunya simbol yang mampu menampung variabel angka.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 189,
+      "soal_id": 56,
+      "teks_pilihan": "Algoritma sekuensial memiliki sistem keamanan bawaan untuk otomatis memblokir wajah maling tanpa bantuan kode tambahan.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 190,
+      "soal_id": 56,
+      "teks_pilihan": "Urutan linier sekuensial memaksakan langkah 3 (buka pintu) pasti dieksekusi tak peduli apa hasil dari langkah 2, sehingga wajib menggunakan fungsi logika bersyarat (If-Else).",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 191,
+      "soal_id": 56,
+      "teks_pilihan": "Mendahulukan instruksi buka pintu akan menjebak maling di dalam rumah.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 192,
+      "soal_id": 56,
+      "teks_pilihan": "Wajah maling selalu lebih cepat diidentifikasi dibandingkan sistem memori database.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 193,
+      "soal_id": 56,
+      "teks_pilihan": "Kamera adalah komponen keamanan yang selalu beroperasi secara sekuensial linier dari bawah ke atas.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 199,
+      "soal_id": 58,
+      "teks_pilihan": "Dibenarkan, asalkan nilai A dan B didapatkan dari sensor hardware.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 200,
+      "soal_id": 58,
+      "teks_pilihan": "Dibenarkan, karena rumus matematika adalah bentuk Output dari sistem.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 201,
+      "soal_id": 58,
+      "teks_pilihan": "Salah, instruksi tersebut seharusnya menggunakan simbol Terminator (Oval).",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 202,
+      "soal_id": 58,
+      "teks_pilihan": "Salah, instruksi tersebut mutlak harus menggunakan simbol Proses (Persegi Panjang).",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 203,
+      "soal_id": 58,
+      "teks_pilihan": "Dibenarkan, karena algoritma sekuensial bebas menggunakan simbol bangun datar apa saja asalkan urut.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 209,
+      "soal_id": 60,
+      "teks_pilihan": "Menambahkan (Jajargenjang) Tampilkan kata \"Banjir\" tepat sebelum END.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 210,
+      "soal_id": 60,
+      "teks_pilihan": "Menambahkan (Persegi Panjang) Matikan Pompa di antara instruksi Baca Kelembapan dan Hidupkan Pompa.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 211,
+      "soal_id": 60,
+      "teks_pilihan": "Mengubah (Persegi Panjang) Tunggu 5 Detik menjadi simbol (Jajargenjang).",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 212,
+      "soal_id": 60,
+      "teks_pilihan": "Menambahkan (Persegi Panjang) Matikan Pompa tepat setelah instruksi Tunggu 5 Detik dan sebelum END.",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 213,
+      "soal_id": 60,
+      "teks_pilihan": "Menghapus instruksi START agar mesin bisa beristirahat sejenak.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 214,
+      "soal_id": 61,
+      "teks_pilihan": "Pompa tidak boleh hidup secara tiba-tiba tanpa memberikan peringatan output berupa teks di layar.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 215,
+      "soal_id": 61,
+      "teks_pilihan": "Komputer hanya bisa mematikan alat perangkat keras jika diinstruksikan melalui simbol Input.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 216,
+      "soal_id": 61,
+      "teks_pilihan": "Sistem sekuensial akan berhenti di END, tetapi komponen fisik (pompa) akan terus menyala selamanya karena belum ada perintah spesifik untuk memutus aliran listrik (Matikan Pompa).",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 217,
+      "soal_id": 61,
+      "teks_pilihan": "Pompa air harus selalu dimatikan lebih awal sebelum dihidupkan untuk mencegah korsleting listrik mesin.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 218,
+      "soal_id": 61,
+      "teks_pilihan": "Menghapus Terminator (Oval) akan membuat mesin otomatis mereset (restart) dirinya sendiri.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 219,
+      "soal_id": 64,
+      "teks_pilihan": "<p>Komputer akan memperbaiki <em>flowchart</em> tersebut secara otomatis.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 220,
+      "soal_id": 64,
+      "teks_pilihan": "<p>Komputer tidak tahu kapan proses selesai, sehingga berpotensi mengalami <em>error</em> (menggantung/memori penuh).</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 221,
+      "soal_id": 64,
+      "teks_pilihan": "<p>Program otomatis mengulang kembali proses dari langkah nomor satu (<em>looping</em>).</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 222,
+      "soal_id": 64,
+      "teks_pilihan": "<p>Komputer akan mencetak kertas hasil pekerjaan (Output) terus-menerus.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 223,
+      "soal_id": 64,
+      "teks_pilihan": "<p>Nilai pada proses perhitungan akan berubah menjadi angka negatif.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 224,
+      "soal_id": 66,
+      "teks_pilihan": "<p>Sangat disarankan, demi menghemat ruang pada memori kertas kerja.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 225,
+      "soal_id": 66,
+      "teks_pilihan": "<p>Dibenarkan, karena yang terpenting adalah simbol bangun datarnya benar.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 226,
+      "soal_id": 66,
+      "teks_pilihan": "<p>Salah, karena garis panah pada <em>flowchart</em> selalu dilarang mengarah ke samping atau ke atas.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 227,
+      "soal_id": 66,
+      "teks_pilihan": "<p>Salah, karena algoritma sekuensial murni tidak boleh berputar kembali ke belakang (itu menciptakan pola <em>looping</em>/perulangan).</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 228,
+      "soal_id": 66,
+      "teks_pilihan": "<p>Dibenarkan, karena algoritma sekuensial memang memiliki karakteristik perulangan terbatas.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 229,
+      "soal_id": 67,
+      "teks_pilihan": "<p>Karakteristik utama dari algoritma sekuensial adalah instruksi berjalan mutlak linier dari satu titik awal ke satu titik akhir tanpa ada pembalikan arus.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 230,
+      "soal_id": 67,
+      "teks_pilihan": "<p>Kertas kerja <em>flowchart</em> internasional mengharuskan penggunaan ukuran standar A4 agar panah tidak naik.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 231,
+      "soal_id": 67,
+      "teks_pilihan": "<p><em>Flowline</em> yang naik ke atas merupakan ciri khas utama dari program kecerdasan buatan, bukan sekuensial murni.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 232,
+      "soal_id": 67,
+      "teks_pilihan": "<p>Komponen Output (Jajargenjang) tidak bisa mentransfer data ke komponen Proses (Persegi Panjang).</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 233,
+      "soal_id": 67,
+      "teks_pilihan": "<p>Sistem linier akan membuat komputer beroperasi dua kali lebih lambat jika panahnya meliuk-liuk.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 234,
+      "soal_id": 68,
+      "teks_pilihan": "<p>Mengubah semua simbol (Jajargenjang) tersebut menjadi (Persegi Panjang) agar proses menjadi cepat.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 235,
+      "soal_id": 68,
+      "teks_pilihan": "<p>Menggabungkan ketiganya menjadi satu simbol (Jajargenjang) dengan tulisan <code>Input Nama, Usia, dan Alamat</code>.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 236,
+      "soal_id": 68,
+      "teks_pilihan": "<p>Menambahkan simbol Terminator (Oval) di antara setiap instruksi Input tersebut.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 237,
+      "soal_id": 68,
+      "teks_pilihan": "<p>Membuang langkah <code>Input Usia</code> dan <code>Input Alamat</code> karena algoritma harus singkat (Finiteness).</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 238,
+      "soal_id": 68,
+      "teks_pilihan": "<p>Memecahnya kembali dengan menambahkan garis panah bercabang agar dieksekusi bersamaan.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 239,
+      "soal_id": 69,
+      "teks_pilihan": "<p>Dalam algoritma sekuensial murni, kita dilarang memiliki lebih dari dua simbol Jajargenjang secara keseluruhan.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 240,
+      "soal_id": 69,
+      "teks_pilihan": "<p>Percabangan akan membuat proses pembacaan <em>database</em> server terhindar dari bentrokan lalu lintas data (<em>traffic jam</em>).</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 241,
+      "soal_id": 69,
+      "teks_pilihan": "<p>Merangkum beberapa instruksi dengan jenis operasi yang persis sama ke dalam satu simbol bangun datar (Jajargenjang) terbukti mampu mengurangi kerumitan visual (<em>visual clutter</em>) tanpa merusak sedikit pun logika urutan sekuensialnya.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 242,
+      "soal_id": 69,
+      "teks_pilihan": "<p>Mengubahnya menjadi Persegi Panjang mutlak dilakukan karena memori komputer akan mencatat data siswa ke dalam <em>hard-disk</em> (proses menulis file).</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 243,
+      "soal_id": 69,
+      "teks_pilihan": "<p>Terminator (Oval) bertindak sebagai jeda atau <em>delay</em> keamanan agar <em>keyboard</em> tidak cepat rusak.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 244,
+      "soal_id": 70,
+      "teks_pilihan": "<p>Kata kunci <code>READ</code> tidak boleh digunakan untuk data berbentuk angka uang.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 245,
+      "soal_id": 70,
+      "teks_pilihan": "<p>Baris ke-4 seharusya menggunakan instruksi <code>INPUT</code>, bukan <code>COMPUTE</code>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 246,
+      "soal_id": 70,
+      "teks_pilihan": "<p>Sistem mencoba menghitung <code>gaji_bersih</code> menggunakan variabel <code>pajak</code> yang nilainya belum dihitung dan belum diketahui oleh komputer.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 247,
+      "soal_id": 70,
+      "teks_pilihan": "<p>Instruksi <code>PRINT</code> diletakkan terlalu jauh dari proses perhitungannya.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 248,
+      "soal_id": 70,
+      "teks_pilihan": "<p>Pseudocode tersebut kekurangan instruksi <code>READ pajak</code> di baris ke-2.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 249,
+      "soal_id": 71,
+      "teks_pilihan": "<p>Menggantinya menjadi <code>COMPUTE hidupkan_pompa</code></p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 250,
+      "soal_id": 71,
+      "teks_pilihan": "<p>Menggantinya menjadi <code>START hidupkan_pompa</code></p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 251,
+      "soal_id": 71,
+      "teks_pilihan": "<p>Menggantinya menjadi <code>WRITE hidupkan_pompa</code> (atau <code>PRINT</code>)</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 252,
+      "soal_id": 71,
+      "teks_pilihan": "<p>Menggantinya menjadi <code>INPUT hidupkan_pompa</code></p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 253,
+      "soal_id": 71,
+      "teks_pilihan": "<p>Tidak perlu diganti karena <code>READ</code> bisa digunakan untuk semua perangkat keras.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 254,
+      "soal_id": 72,
+      "teks_pilihan": "<p>Karena pompa air adalah perangkat tambahan, sehingga komputer harus mengalkulasi (menghitung) kecepatannya terlebih dahulu.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 255,
+      "soal_id": 72,
+      "teks_pilihan": "<p>Menghidupkan pompa air adalah sebuah bentuk aksi/tindakan keluar (Output) dari sistem ke dunia nyata, sehingga harus menggunakan kata kunci kelompok Output.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 256,
+      "soal_id": 72,
+      "teks_pilihan": "<p>Kata <code>INPUT</code> dan <code>READ</code> memiliki fungsi yang bertolak belakang dalam mesin.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 257,
+      "soal_id": 72,
+      "teks_pilihan": "<p>Pompa air selalu menjadi pemicu (Start) awal mula sebuah algoritma berjalan.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 258,
+      "soal_id": 72,
+      "teks_pilihan": "<p>Kata kunci <code>READ</code> hanya boleh digunakan maksimal satu kali dalam sebuah pseudocode.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 274,
+      "soal_id": 77,
+      "teks_pilihan": "<p>Karena Python dan C++ tidak bisa dijalankan secara sekuensial dari atas ke bawah.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 275,
+      "soal_id": 77,
+      "teks_pilihan": "<p>Pseudocode membantu kita fokus memikirkan \"logika\" dan \"urutan pemecahan masalah\" terlebih dahulu, tanpa perlu pusing memikirkan aturan tanda baca atau <em>error sintaks</em> dari bahasa pemrograman.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 276,
+      "soal_id": 77,
+      "teks_pilihan": "<p>Pseudocode adalah satu-satunya bahasa yang bisa dibaca oleh perangkat keras CPU tanpa perlu diterjemahkan lagi.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 277,
+      "soal_id": 77,
+      "teks_pilihan": "<p>Mengetik kode program secara langsung membutuhkan biaya internet yang sangat mahal dibandingkan pseudocode.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 278,
+      "soal_id": 77,
+      "teks_pilihan": "<p>Pseudocode memiliki kemampuan otomatis untuk memperbaiki urutannya sendiri jika ada kesalahan.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 259,
+      "soal_id": 73,
+      "teks_pilihan": "<p>Strategi A, karena baris pseudocodenya lebih sedikit dan cepat selesai.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 260,
+      "soal_id": 73,
+      "teks_pilihan": "<p>Strategi A, karena angka 10 dan 15 memberikan kepastian mutlak tanpa ambigu.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 261,
+      "soal_id": 73,
+      "teks_pilihan": "<p>Strategi B, karena nilai <code>alas</code> dan <code>tinggi</code> bisa diubah-ubah oleh pengguna (dinamis) tanpa harus membongkar ulang kode algoritma.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 262,
+      "soal_id": 73,
+      "teks_pilihan": "<p>Strategi B, karena menggunakan lebih banyak variabel membuat komputer terlihat lebih canggih.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 263,
+      "soal_id": 73,
+      "teks_pilihan": "<p>Menggabungkan A dan B menjadi <code>READ luas = 0.5 * 10 * 15</code>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 264,
+      "soal_id": 74,
+      "teks_pilihan": "<p>Komputer tidak bisa memproses angka secara langsung tanpa memasukkannya ke dalam teks.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 265,
+      "soal_id": 74,
+      "teks_pilihan": "<p>Algoritma yang baik harus bersifat interaktif, mampu menerima berbagai macam variasi nilai Input dari pengguna (dinamis), bukan angka mati yang tertanam permanen di dalam kode (statis).</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 266,
+      "soal_id": 74,
+      "teks_pilihan": "<p>Strategi yang pendek (sedikit baris) selalu melanggar prinsip kepastian (<em>Definiteness</em>).</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 267,
+      "soal_id": 74,
+      "teks_pilihan": "<p>Kata kunci <code>READ</code> adalah syarat wajib dan pertama bagi semua komputer sebelum menyala.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 268,
+      "soal_id": 74,
+      "teks_pilihan": "<p>Operator perkalian <code>*</code> hanya bisa dijalankan setelah kata kunci <code>READ</code> dieksekusi berturut-turut.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 279,
+      "soal_id": 79,
+      "teks_pilihan": "<p>B benar mutlak, pseudocode akan gagal dieksekusi di aplikasi jika menggunakan kata <code>WRITE</code>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 280,
+      "soal_id": 79,
+      "teks_pilihan": "<p>Keduanya salah, kata yang benar adalah <code>OUTPUT hasil_akhir</code>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 281,
+      "soal_id": 79,
+      "teks_pilihan": "<p>A dibenarkan, karena kata <code>WRITE</code> dan <code>PRINT</code> sama-sama bermakna instruksi keluaran dalam bahasa manusia.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 282,
+      "soal_id": 79,
+      "teks_pilihan": "<p>A benar, tetapi instruksi <code>WRITE</code> hanya boleh dipakai untuk mesin ketik (<em>typewriter</em>), bukan layar komputer.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 283,
+      "soal_id": 79,
+      "teks_pilihan": "<p>B benar, karena aturan internasional IEEE melarang keras penggunaan kata <code>WRITE</code>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 284,
+      "soal_id": 80,
+      "teks_pilihan": "<p>Pseudocode adalah kode mesin (<em>machine code</em>), sehingga wajib tunduk pada aturan satu kata kunci yang absolut.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 285,
+      "soal_id": 80,
+      "teks_pilihan": "<p>Pseudocode BUKANLAH bahasa pemrograman sungguhan yang kaku. Selama teks tersebut terstruktur dan memiliki makna logika (contoh: menuliskan/menampilkan sesuatu), maka ia sah dan benar secara konseptual.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 286,
+      "soal_id": 80,
+      "teks_pilihan": "<p>Kata <code>WRITE</code> akan memaksa komputer mencetak ke kertas printer, sedangkan <code>PRINT</code> mencetak ke layar monitor.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 287,
+      "soal_id": 80,
+      "teks_pilihan": "<p>Dalam algoritma sekuensial, perselisihan teks bisa diselesaikan dengan menambahkan instruksi percabangan <code>IF WRITE THEN PRINT</code>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 288,
+      "soal_id": 80,
+      "teks_pilihan": "<p>Kata <code>PRINT</code> sudah dihapus dari standar kurikulum informatika modern.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 289,
+      "soal_id": 81,
+      "teks_pilihan": "<p>Pertukaran berhasil, A berisi Susu dan B berisi Kopi.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 290,
+      "soal_id": 81,
+      "teks_pilihan": "<p>Pertukaran gagal, Kopi tumpah atau <em>error system</em>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 291,
+      "soal_id": 81,
+      "teks_pilihan": "<p>Pertukaran gagal, <code>Gelas_A</code> dan <code>Gelas_B</code> KEDUANYA akan berisi Susu.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 292,
+      "soal_id": 81,
+      "teks_pilihan": "<p>Pertukaran gagal, <code>Gelas_A</code> dan <code>Gelas_B</code> KEDUANYA akan berisi Kopi.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 293,
+      "soal_id": 81,
+      "teks_pilihan": "<p>Pertukaran berhasil, tetapi hanya berlangsung selama 1 detik sebelum kembali ke asal.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 294,
+      "soal_id": 82,
+      "teks_pilihan": "<p>Karena proses menukar data harus selalu menggunakan kata kunci <code>READ</code> dua kali.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 295,
+      "soal_id": 82,
+      "teks_pilihan": "<p>Pada langkah 1, isi <code>Gelas_A</code> (Kopi) langsung terhapus tertimpa isi B (Susu). Langkah 2 hanya menyalin kembali Susu ke B. Jalan keluarnya: Gunakan <code>Gelas_C</code> (gelas kosong) sebagai tempat penampungan sementara sebelum ditukar.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 296,
+      "soal_id": 82,
+      "teks_pilihan": "<p>Komputer membaca memori dari bawah ke atas, sehingga Kopi akan menimpa Susu. Jalan keluarnya: Urutan instruksi harus dibalik.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 297,
+      "soal_id": 82,
+      "teks_pilihan": "<p>Algoritma sekuensial tidak mengizinkan tanda sama dengan (=). Jalan keluarnya: Gunakan simbol panah (<code>&lt;-</code>).</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 298,
+      "soal_id": 82,
+      "teks_pilihan": "<p>Variabel berbentuk teks cair tidak bisa disimpan di <em>Gelas</em>. Jalan keluarnya: Ubah kopi dan susu menjadi kode biner (0 dan 1).</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 299,
+      "soal_id": 83,
+      "teks_pilihan": "<p>Sensor Input gagal membaca pecahan uang Rp20.000.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 300,
+      "soal_id": 83,
+      "teks_pilihan": "<p>Tahap Proses gagal melakukan instruksi pengurangan (<code>uang - harga</code>) sebelum memicu Output kembalian.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 301,
+      "soal_id": 83,
+      "teks_pilihan": "<p>Output mesin minuman rusak sehingga menyumbat uang kembalian.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 302,
+      "soal_id": 83,
+      "teks_pilihan": "<p>Input tombol minuman mengirimkan sinyal ganda ke dalam Proses.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 303,
+      "soal_id": 83,
+      "teks_pilihan": "<p>Siklus algoritma tersebut memang tidak memiliki tahap Output.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 304,
+      "soal_id": 84,
+      "teks_pilihan": "<p>Proses <em>database</em> menghapus data karyawan yang tangannya basah.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 305,
+      "soal_id": 84,
+      "teks_pilihan": "<p>Output gagal menggerakkan kunci elektronik pada pintu.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 306,
+      "soal_id": 84,
+      "teks_pilihan": "<p>Data Input yang ditangkap sensor menjadi buram, sehingga Proses mencocokkan data yang salah.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 307,
+      "soal_id": 84,
+      "teks_pilihan": "<p>Mesin mengalami korsleting karena air masuk ke dalam sistem Proses.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 308,
+      "soal_id": 84,
+      "teks_pilihan": "<p>Sistem presensi tersebut belum diubah menjadi algoritma percabangan.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 309,
+      "soal_id": 85,
+      "teks_pilihan": "<p>Air merupakan konduktor yang langsung merusak memori internal (Proses).</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 310,
+      "soal_id": 85,
+      "teks_pilihan": "<p>Kualitas <em>Output</em> sangat bergantung pada kecepatan CPU komputer.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 311,
+      "soal_id": 85,
+      "teks_pilihan": "<p>Dalam siklus IPO, jika data mentah (Input) yang masuk cacat/tidak akurat, maka otak sistem (Proses) akan mengambil keputusan yang salah saat mencocokkan data.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 312,
+      "soal_id": 85,
+      "teks_pilihan": "<p><em>Fingerprint</em> tidak menggunakan sistem IPO, melainkan sistem mekanis murni.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 313,
+      "soal_id": 85,
+      "teks_pilihan": "<p>Kunci elektronik selalu menolak perintah dari sistem yang mengalami modifikasi cuaca.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 314,
+      "soal_id": 86,
+      "teks_pilihan": "<p>Mematikan sistem Output lampu secara permanen.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 315,
+      "soal_id": 86,
+      "teks_pilihan": "<p>Mengganti jenis lampu dengan watt yang lebih rendah.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 316,
+      "soal_id": 86,
+      "teks_pilihan": "<p>Memperbaiki tahap Proses agar hanya merespons frekuensi decibel (dB) spesifik dari suara tepukan tangan.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 317,
+      "soal_id": 86,
+      "teks_pilihan": "<p>Meminta pengguna untuk tidak menyalakan televisi di ruang tamu.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 318,
+      "soal_id": 86,
+      "teks_pilihan": "<p>Memindahkan sensor suara (Input) ke luar rumah.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 319,
+      "soal_id": 87,
+      "teks_pilihan": "<p>Karena suara guntur hanya bisa dideteksi jika sensor berada di luar rumah.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 320,
+      "soal_id": 87,
+      "teks_pilihan": "<p>Lampu watt rendah akan meminimalisasi risiko kebakaran jika menyala terus-menerus.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 321,
+      "soal_id": 87,
+      "teks_pilihan": "<p>Membatasi parameter pada tahap <em>Proses</em> (menyaring <em>noise</em>) membuat sistem lebih cerdas dalam membedakan instruksi asli dan gangguan, sehingga akurasi <em>Output</em> meningkat.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 322,
+      "soal_id": 87,
+      "teks_pilihan": "<p>Pengguna adalah akar dari segala masalah sistem otomatis, sehingga perilaku pengguna yang harus diubah.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 323,
+      "soal_id": 87,
+      "teks_pilihan": "<p>Komputer hanya bisa membedakan instruksi berdasarkan volume kerasnya suara, bukan jenis suaranya.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 324,
+      "soal_id": 89,
+      "teks_pilihan": "<p>Suara alarm tidak sinkron dengan waktu di layar.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 325,
+      "soal_id": 89,
+      "teks_pilihan": "<p>Algoritma sekuensial tidak memiliki struktur syarat (kondisi) untuk membedakan hari kerja dan hari libur.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 326,
+      "soal_id": 89,
+      "teks_pilihan": "<p>Langkah nomor 3 seharusnya diletakkan di nomor 1.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 327,
+      "soal_id": 89,
+      "teks_pilihan": "<p>Aplikasi alarm tersebut terjebak pada perulangan tanpa henti (<em>infinite loop</em>).</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 328,
+      "soal_id": 89,
+      "teks_pilihan": "<p>Waktu pukul 05.00 terlalu pagi bagi sistem memori <em>smartphone</em>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 329,
+      "soal_id": 90,
+      "teks_pilihan": "<p>Hanya bisa beroperasi menggunakan sensor fisik, bukan kalender digital.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 344,
+      "soal_id": 95,
+      "teks_pilihan": "<p>Menjadikan ketiganya simbol Oval.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 330,
+      "soal_id": 90,
+      "teks_pilihan": "<p>Semua instruksinya mutlak berjalan lurus secara buta (<em>blind execution</em>) tanpa peduli perubahan konteks atau situasi di luar kode program.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 331,
+      "soal_id": 90,
+      "teks_pilihan": "<p>Eksekusinya selalu membutuhkan persetujuan/klik dari pengguna sebelum melangkah ke baris berikutnya.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 332,
+      "soal_id": 90,
+      "teks_pilihan": "<p>Suara hanya bisa dibunyikan setelah teks ditampilkan.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 333,
+      "soal_id": 90,
+      "teks_pilihan": "<p>Ia memakan daya baterai yang sangat besar pada hari libur.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 334,
+      "soal_id": 93,
+      "teks_pilihan": "<p>Seharusnya menggunakan Terminator (Oval) karena mengakhiri putaran motor.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 335,
+      "soal_id": 93,
+      "teks_pilihan": "<p>Seharusnya menggunakan Jajargenjang (Output) karena itu adalah hasil aksi fisik dari sistem ke lingkungan luar.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 336,
+      "soal_id": 93,
+      "teks_pilihan": "<p>Seharusnya menggunakan Tanda Panah Bercabang karena rantai bergerak dua arah.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 337,
+      "soal_id": 93,
+      "teks_pilihan": "<p>Dibiarkan saja karena semua gerakan mesin adalah proses komputasi internal.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 338,
+      "soal_id": 93,
+      "teks_pilihan": "<p>Dihapus dari <em>flowchart</em> karena perangkat keras tidak boleh dimasukkan ke dalam algoritma perangkat lunak.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 349,
+      "soal_id": 96,
+      "teks_pilihan": "<p>Jajargenjang lebih cepat dibaca oleh mesin.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 350,
+      "soal_id": 96,
+      "teks_pilihan": "<p>Menghapus langkah 1 membuat program berjalan instan.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 351,
+      "soal_id": 96,
+      "teks_pilihan": "<p>Selama instruksi tersebut masih tergolong dalam operasi yang sama (Proses Komputasi) dan posisinya saling berurutan tanpa disela aksi lain, mereka sah digabung ke dalam satu bangun datar Proses untuk efisiensi pembacaan.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 352,
+      "soal_id": 96,
+      "teks_pilihan": "<p>Oval memiliki sifat <em>infinite loop</em> yang bisa menghitung tiga variabel sekaligus.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 353,
+      "soal_id": 96,
+      "teks_pilihan": "<p>Sebuah <em>flowchart</em> dilarang memiliki lebih dari dua simbol persegi panjang secara keseluruhan.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 339,
+      "soal_id": 94,
+      "teks_pilihan": "<p>Persegi panjang (Proses) diutamakan untuk mengolah, menghitung, atau memanipulasi data di dalam 'otak' (CPU), sedangkan gerakan mekanis adalah bentuk keluaran (Output) yang bisa dilihat/dirasakan manusia.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 340,
+      "soal_id": 94,
+      "teks_pilihan": "<p>Motor penggerak adalah alat bantu (<em>input device</em>) sehingga harus memakai Jajargenjang masukan.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 341,
+      "soal_id": 94,
+      "teks_pilihan": "<p>Terminator (Oval) mampu memberikan daya listrik lebih kuat daripada persegi panjang.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 342,
+      "soal_id": 94,
+      "teks_pilihan": "<p>Dalam kurikulum <em>hardware</em>, semua yang bergerak tidak memerlukan algoritma.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 343,
+      "soal_id": 94,
+      "teks_pilihan": "<p>Jajargenjang hanya digunakan untuk mengubah teks menjadi suara.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 345,
+      "soal_id": 95,
+      "teks_pilihan": "<p>Menggabungkan ketiga rumus komputasi tersebut ke dalam satu simbol Persegi Panjang yang lebih besar.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 346,
+      "soal_id": 95,
+      "teks_pilihan": "<p>Menghapus langkah 1 dan langsung mengeksekusi langkah 2.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 347,
+      "soal_id": 95,
+      "teks_pilihan": "<p>Mengubah langkah 2 menjadi simbol Jajargenjang (Output).</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 348,
+      "soal_id": 95,
+      "teks_pilihan": "<p>Menggabungkannya menjadi simbol Jajargenjang Input.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 354,
+      "soal_id": 98,
+      "teks_pilihan": "<p>Kode B tidak logis karena komputer tidak mengenali huruf abjad sebagai angka matematis.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 355,
+      "soal_id": 98,
+      "teks_pilihan": "<p>Kode B lebih unggul karena menggunakan \"Variabel Dinamis\" yang nilainya bisa diubah kapan saja lewat data Input, sehingga program bisa dipakai untuk barang apa pun.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 356,
+      "soal_id": 98,
+      "teks_pilihan": "<p>Kode B lebih buruk karena membebani memori dengan nama kata yang panjang.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 357,
+      "soal_id": 98,
+      "teks_pilihan": "<p>Kode B salah karena operasi matematika dalam <em>pseudocode</em> mutlak harus menggunakan angka asli (statis) seperti milik Programmer A.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 358,
+      "soal_id": 98,
+      "teks_pilihan": "<p>Keduanya sama-sama tidak akan berfungsi sebelum diubah menjadi <em>flowchart</em>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 359,
+      "soal_id": 99,
+      "teks_pilihan": "<p>Mengelabui <em>hacker</em> agar tidak tahu harga asli barang.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 360,
+      "soal_id": 99,
+      "teks_pilihan": "<p>Bertindak sebagai 'wadah penyimpan data' (memori) yang nilainya dapat berubah-ubah (dinamis) setiap kali program dijalankan oleh pengguna berbeda.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 361,
+      "soal_id": 99,
+      "teks_pilihan": "<p>Mempercantik tampilan antarmuka (UI) dari perangkat lunak.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 362,
+      "soal_id": 99,
+      "teks_pilihan": "<p>Mengunci sistem agar hanya bisa mengeksekusi perhitungan pengurangan.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 363,
+      "soal_id": 99,
+      "teks_pilihan": "<p>Mempercepat kerja komponen kipas (pendingin) CPU.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 364,
+      "soal_id": 100,
+      "teks_pilihan": "<p>Mengubah variabel <code>tunai</code> menjadi angka statis Rp100.000.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 365,
+      "soal_id": 100,
+      "teks_pilihan": "<p>Menghapus kata kunci <code>READ</code> agar proses menjadi lebih singkat.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 366,
+      "soal_id": 100,
+      "teks_pilihan": "<p>Mengubah kata <code>PRINT kembalian</code> menjadi <code>READ kembalian</code>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 367,
+      "soal_id": 100,
+      "teks_pilihan": "<p>Memindahkan baris <code>PRINT kembalian</code> ke urutan paling bawah, setelah <code>COMPUTE</code>.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 368,
+      "soal_id": 100,
+      "teks_pilihan": "<p>Mengganti <code>COMPUTE</code> menjadi <code>START</code>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 369,
+      "soal_id": 101,
+      "teks_pilihan": "<p>Karena kata <code>PRINT</code> akan menghancurkan data <code>tunai</code> jika diletakkan di tengah-tengah.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 370,
+      "soal_id": 101,
+      "teks_pilihan": "<p>Dalam logika <em>top-down</em> (sekuensial), komputer tidak bisa menampilkan hasil (Output) dari sebuah perhitungan (Proses) jika perhitungannya sendiri belum pernah dieksekusi di baris sebelumnya.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 371,
+      "soal_id": 101,
+      "teks_pilihan": "<p>Karena instruksi komputasi hanya bisa mengenali variabel yang diletakkan persis di bawah kata <code>START</code>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 372,
+      "soal_id": 101,
+      "teks_pilihan": "<p>Perubahan itu memicu sistem perulangan (<em>looping</em>) otomatis untuk menambal <em>error</em> kasir.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 373,
+      "soal_id": 101,
+      "teks_pilihan": "<p>Kata <code>PRINT</code> hanya berfungsi jika diletakkan pada baris yang genap.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 374,
+      "soal_id": 102,
+      "teks_pilihan": "<p>Sensor inframerah tidak kompatibel dengan algoritma sekuensial.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 375,
+      "soal_id": 102,
+      "teks_pilihan": "<p>Instruksi ke-4 menggunakan percabangan (\"Jika penuh\") yang dilarang dalam sistem sekuensial.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 376,
+      "soal_id": 102,
+      "teks_pilihan": "<p>Tong sampah kehilangan instruksi <code>END</code> pada akhir program.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 377,
+      "soal_id": 102,
+      "teks_pilihan": "<p>Urutan evaluasi kapasitas penuh (langkah 3) diletakkan <em>setelah</em> motor servo membuka tutup (langkah 2).</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 378,
+      "soal_id": 102,
+      "teks_pilihan": "<p>Motor servo seharusnya bertindak sebagai Input, bukan Output.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 379,
+      "soal_id": 104,
+      "teks_pilihan": "<p>Budi harus mengganti kata <code>PRINT</code> menjadi <code>WRITE</code>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 380,
+      "soal_id": 104,
+      "teks_pilihan": "<p>Budi harus menyisipkan sistem logika percabangan (kondisional) sebelum instruksi <code>PRINT</code>.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 381,
+      "soal_id": 104,
+      "teks_pilihan": "<p>Budi harus menghapus baris <code>COMPUTE</code> agar sistem lebih cepat.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 382,
+      "soal_id": 104,
+      "teks_pilihan": "<p>Budi harus menambahkan instruksi <code>START</code> di awal dan mengganti <code>END</code> menjadi <code>STOP.</code></p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 383,
+      "soal_id": 104,
+      "teks_pilihan": "<p>Budi harus memindahkan baris <code>READ</code> ke urutan paling bawah.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 384,
+      "soal_id": 105,
+      "teks_pilihan": "<p>Dalam sekuensial murni, instruksi <code>PRINT \"Pintu Terbuka\"</code> akan selalu mutlak dieksekusi oleh mesin apa pun hasil dari tahap <code>COMPUTE</code>, sehingga maling tetap bisa masuk meski <em>password</em> salah.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 385,
+      "soal_id": 105,
+      "teks_pilihan": "<p>Brankas fisik tidak memiliki layar monitor, sehingga perintah <code>PRINT</code> akan membuat sistem <em>error</em>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 386,
+      "soal_id": 105,
+      "teks_pilihan": "<p>Mengubah kata sandi menjadi teks (string) lebih aman daripada menggunakan angka (integer).</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 387,
+      "soal_id": 105,
+      "teks_pilihan": "<p>Kata <code>START</code> adalah satu-satunya pelindung sistem keamanan pada algoritma dasar.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 388,
+      "soal_id": 105,
+      "teks_pilihan": "<p>Membaca data (<code>READ</code>) di akhir proses mencegah <em>hacker</em> menyadap <em>keyboard</em>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 389,
+      "soal_id": 106,
+      "teks_pilihan": "<p>Mengubah simbol katup pakan menjadi bangun Oval.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 390,
+      "soal_id": 106,
+      "teks_pilihan": "<p>Menambahkan Input sensor pengukur berat (<em>Load Cell</em>) sebelum instruksi katup dibuka.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 391,
+      "soal_id": 106,
+      "teks_pilihan": "<p>Memperkecil ukuran wadah pakan ayam di dunia nyata.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 392,
+      "soal_id": 106,
+      "teks_pilihan": "<p>Mengganti algoritma sekuensial menjadi algoritma perulangan (<em>looping</em>) 100 kali.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 393,
+      "soal_id": 106,
+      "teks_pilihan": "<p>Menghapus (Jajargenjang) <code>Baca Timer Waktu</code> agar ayam bisa makan kapan saja.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 394,
+      "soal_id": 107,
+      "teks_pilihan": "<p>Algoritma perulangan (<em>looping</em>) terbukti menghemat pakan ayam hingga 50%.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 395,
+      "soal_id": 107,
+      "teks_pilihan": "<p>Wadah pakan yang kecil mempercepat waktu eksekusi CPU komputer.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 396,
+      "soal_id": 107,
+      "teks_pilihan": "<p>Simbol Oval akan menghentikan seluruh sistem kelistrikan di peternakan secara otomatis.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 397,
+      "soal_id": 107,
+      "teks_pilihan": "<p>Waktu (<em>timer</em>) adalah variabel yang tidak bisa dipercaya karena sering <em>error</em> saat listrik padam.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 398,
+      "soal_id": 107,
+      "teks_pilihan": "<p>Tanpa ada tambahan data Input mengenai kondisi fisik wadah (kosong/penuh), Proses akan terus menginstruksikan Output (katup) untuk membuang pakan secara buta.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 399,
+      "soal_id": 108,
+      "teks_pilihan": "<p>Memilih Strategi X.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 400,
+      "soal_id": 108,
+      "teks_pilihan": "<p>Memilih Strategi Y.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 401,
+      "soal_id": 108,
+      "teks_pilihan": "<p>Menggabungkan keduanya: Keluarkan uang - Input nominal - Tampilkan saldo.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 402,
+      "soal_id": 108,
+      "teks_pilihan": "<p>Tidak memilih keduanya, langsung keluarkan uang tanpa Input.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 403,
+      "soal_id": 108,
+      "teks_pilihan": "<p>Memilih Strategi Y, dengan syarat mesin tidak perlu menampilkan sisa saldo.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 404,
+      "soal_id": 109,
+      "teks_pilihan": "<p>Mesin ATM akan rusak jika mengeluarkan uang terlebih dahulu.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 405,
+      "soal_id": 109,
+      "teks_pilihan": "<p>Output informasi (sisa saldo) yang disajikan lebih awal memberi ruang bagi pengguna untuk mengevaluasi keadaan <em>sebelum</em> sistem melakukan aksi fisik (mengeluarkan uang) yang tidak bisa dibatalkan.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 406,
+      "soal_id": 109,
+      "teks_pilihan": "<p>Menampilkan sisa saldo di akhir (Strategi Y) mempercepat proses pencetakan struk kertas.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 407,
+      "soal_id": 109,
+      "teks_pilihan": "<p>Strategi Y adalah standar internasional algoritma sekuensial perbankan modern.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 408,
+      "soal_id": 109,
+      "teks_pilihan": "<p>Uang fisik harus selalu dikeluarkan pada langkah kedua dalam setiap siklus IPO.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 409,
+      "soal_id": 110,
+      "teks_pilihan": "<p>Menghapus 3 sensor lainnya dan hanya membiarkan <code>READ suhu</code>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 410,
+      "soal_id": 110,
+      "teks_pilihan": "<p>Mengubah kata kuncinya menjadi <code>COMPUTE semua_sensor</code>.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 411,
+      "soal_id": 110,
+      "teks_pilihan": "<p>Menggabungkan keempatnya ke dalam satu baris instruksi menggunakan tanda koma, menjadi: <code>READ suhu, tanah, cahaya, udara</code>.</p>",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 412,
+      "soal_id": 110,
+      "teks_pilihan": "<p>Memisahkan masing-masing instruksi <code>READ</code> dengan perintah <code>END</code> sementara.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 413,
+      "soal_id": 110,
+      "teks_pilihan": "<p>Mengganti semua kata <code>READ</code> menjadi variabel statis (angka mati) agar komputer tidak perlu membaca data.</p>",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 418,
+      "soal_id": 6,
+      "teks_pilihan": "Karena air dan sabun tidak diperlukan jika mesin berputar cepat.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 419,
+      "soal_id": 6,
+      "teks_pilihan": "Karena instruksi dijalankan berurutan, sehingga perintah memutar dieksekusi sebelum perintah mengisi air.",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 420,
+      "soal_id": 6,
+      "teks_pilihan": "Karena pakaian kotor menyerap semua energi dari mesin.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 421,
+      "soal_id": 6,
+      "teks_pilihan": "Karena urutan instruksi dalam komputer bisa melompat-lompat secara otomatis.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 414,
+      "soal_id": 5,
+      "teks_pilihan": "Pakaian menjadi bersih dengan cepat",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 415,
+      "soal_id": 5,
+      "teks_pilihan": "Mesin akan berputar keras menggilas pakaian dalam keadaan kering",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 416,
+      "soal_id": 5,
+      "teks_pilihan": "Air dan sabun akan meluap keluar dari mesin",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 417,
+      "soal_id": 5,
+      "teks_pilihan": "Mesin cuci tidak akan menyala sama sekali",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 422,
+      "soal_id": 7,
+      "teks_pilihan": "Jus buah akan tercampur rata dan manis",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 423,
+      "soal_id": 7,
+      "teks_pilihan": "Buah akan hancur oleh pisau tanpa adanya air dan gula",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 424,
+      "soal_id": 7,
+      "teks_pilihan": "Mesin blender akan langsung mati karena kepanasan",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 425,
+      "soal_id": 7,
+      "teks_pilihan": "Air dan gula akan tumpah sebelum diblender",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 426,
+      "soal_id": 8,
+      "teks_pilihan": "Karena mesin bekerja dari atas ke bawah, sehingga pisau menyala terlebih dahulu sebelum air ditambahkan.",
+      "gambar_url": null,
+      "adalah_benar": true
+    },
+    {
+      "id": 427,
+      "soal_id": 8,
+      "teks_pilihan": "Karena buah lebih mudah dihancurkan jika tidak ada cairan di dalamnya.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 428,
+      "soal_id": 8,
+      "teks_pilihan": "Karena perintah menuangkan air selalu diabaikan oleh mesin otomatis.",
+      "gambar_url": null,
+      "adalah_benar": false
+    },
+    {
+      "id": 429,
+      "soal_id": 8,
+      "teks_pilihan": "Karena pisau blender tidak membutuhkan instruksi untuk menyala.",
+      "gambar_url": null,
+      "adalah_benar": false
+    }
+  ],
+  "jawaban_isian": [
+    {
+      "id": 9,
+      "soal_id": 38,
+      "kunci_jawaban": "Satu",
+      "toleransi_typo": true
+    },
+    {
+      "id": 12,
+      "soal_id": 50,
+      "kunci_jawaban": "3 2 1|tiga dua satu",
+      "toleransi_typo": true
+    },
+    {
+      "id": 13,
+      "soal_id": 63,
+      "kunci_jawaban": "Garis tanda panah|Garis panah|Flowline",
+      "toleransi_typo": true
+    },
+    {
+      "id": 14,
+      "soal_id": 76,
+      "kunci_jawaban": "READ|INPUT",
+      "toleransi_typo": true
+    },
+    {
+      "id": 15,
+      "soal_id": 91,
+      "kunci_jawaban": "Fungsi percabangan|Logika percabangan|Kondisi bersyarat",
+      "toleransi_typo": true
+    },
+    {
+      "id": 16,
+      "soal_id": 97,
+      "kunci_jawaban": "READ|INPUT",
+      "toleransi_typo": true
+    },
+    {
+      "id": 17,
+      "soal_id": 103,
+      "kunci_jawaban": "PRIN|PRINT status_lulus",
+      "toleransi_typo": true
+    },
+    {
+      "id": 18,
+      "soal_id": 3,
+      "kunci_jawaban": "10",
+      "toleransi_typo": true
+    },
+    {
+      "id": 19,
+      "soal_id": 4,
+      "kunci_jawaban": "30",
+      "toleransi_typo": true
+    }
+  ],
+  "jawaban_bf": [
+    {
+      "id": 5,
+      "soal_id": 49,
+      "jawaban_benar": false
+    },
+    {
+      "id": 6,
+      "soal_id": 88,
+      "jawaban_benar": false
+    }
+  ],
+  "pasangan_jodoh": [
+    {
+      "id": 9,
+      "soal_id": 37,
+      "kolom_kiri": "Sensor di atas pintu mendeteksi ada orang berjalan mendekat.",
+      "kolom_kanan": "Input",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    },
+    {
+      "id": 10,
+      "soal_id": 37,
+      "kolom_kiri": "Sistem membandingkan apakah jarak objek $< 1$ meter.",
+      "kolom_kanan": "Proses",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    },
+    {
+      "id": 11,
+      "soal_id": 37,
+      "kolom_kiri": "Motor penggerak menarik kaca pintu hingga terbuka lebar.",
+      "kolom_kanan": "Output.",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    },
+    {
+      "id": 12,
+      "soal_id": 62,
+      "kolom_kiri": "Bangun Oval / Elips",
+      "kolom_kanan": "START & END",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    },
+    {
+      "id": 13,
+      "soal_id": 62,
+      "kolom_kiri": "Bangun Persegi Panjang",
+      "kolom_kanan": "PROSES PERHITUNGAN",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    },
+    {
+      "id": 14,
+      "soal_id": 62,
+      "kolom_kiri": "Bangun Jajargenjang",
+      "kolom_kanan": "INPUT & OUTPUT",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    },
+    {
+      "id": 15,
+      "soal_id": 75,
+      "kolom_kiri": "<p><code>READ</code> / <code>INPUT</code></p>",
+      "kolom_kanan": "<p>INPUT</p>",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    },
+    {
+      "id": 16,
+      "soal_id": 75,
+      "kolom_kiri": "<p><code>COMPUTE</code> / <code>SET</code></p>",
+      "kolom_kanan": "<p>PROSES</p>",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    },
+    {
+      "id": 17,
+      "soal_id": 75,
+      "kolom_kiri": "<p><code>PRINT</code> / <code>DISPLAY</code></p>",
+      "kolom_kanan": "<p>OUTPUT</p>",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    },
+    {
+      "id": 18,
+      "soal_id": 1,
+      "kolom_kiri": "Langkah 1",
+      "kolom_kanan": "Masukkan nilai Panjang dan Lebar",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    },
+    {
+      "id": 19,
+      "soal_id": 1,
+      "kolom_kiri": "Langkah 2",
+      "kolom_kanan": "Hitung Luas = Panjang dikali Lebar",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    },
+    {
+      "id": 20,
+      "soal_id": 1,
+      "kolom_kiri": "Langkah 3",
+      "kolom_kanan": "Tampilkan nilai Luas ke layar",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    },
+    {
+      "id": 21,
+      "soal_id": 1,
+      "kolom_kiri": "Langkah 4",
+      "kolom_kanan": "Selesai",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    },
+    {
+      "id": 22,
+      "soal_id": 2,
+      "kolom_kiri": "Langkah 1",
+      "kolom_kanan": "Masukkan nilai Panjang Sisi",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    },
+    {
+      "id": 23,
+      "soal_id": 2,
+      "kolom_kiri": "Langkah 2",
+      "kolom_kanan": "Hitung Volume = Sisi dikali Sisi dikali Sisi",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    },
+    {
+      "id": 24,
+      "soal_id": 2,
+      "kolom_kiri": "Langkah 3",
+      "kolom_kanan": "Tampilkan nilai Volume ke layar",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    },
+    {
+      "id": 25,
+      "soal_id": 2,
+      "kolom_kiri": "Langkah 4",
+      "kolom_kanan": "Selesai",
+      "kolom_kiri_gambar": null,
+      "kolom_kanan_gambar": null
+    }
+  ],
+  "langkah_drag_drop": [
+    {
+      "id": 17,
+      "soal_id": 35,
+      "teks": "Baca waktu yang berjalan saat ini.",
+      "gambar_url": null,
+      "urutan_benar": 0
+    },
+    {
+      "id": 18,
+      "soal_id": 35,
+      "teks": "Cek apakah waktu saat ini adalah kelipatan 30 menit?",
+      "gambar_url": null,
+      "urutan_benar": 1
+    },
+    {
+      "id": 19,
+      "soal_id": 35,
+      "teks": "Jika waktu sesuai, baca data dari sensor gerak di ruangan.",
+      "gambar_url": null,
+      "urutan_benar": 2
+    },
+    {
+      "id": 20,
+      "soal_id": 35,
+      "teks": "Jika ada gerakan, tekan tuas pengharum selama 1 detik.",
+      "gambar_url": null,
+      "urutan_benar": 3
+    },
+    {
+      "id": 21,
+      "soal_id": 35,
+      "teks": "Jika tidak ada gerakan, abaikan dan kembali baca waktu.",
+      "gambar_url": null,
+      "urutan_benar": 4
+    },
+    {
+      "id": 22,
+      "soal_id": 52,
+      "teks": "Terbang vertikal setinggi 15 meter.",
+      "gambar_url": null,
+      "urutan_benar": 0
+    },
+    {
+      "id": 23,
+      "soal_id": 52,
+      "teks": "Maju lurus 50 meter menuju koordinat rumah tujuan.",
+      "gambar_url": null,
+      "urutan_benar": 1
+    },
+    {
+      "id": 24,
+      "soal_id": 52,
+      "teks": "Turun perlahan hingga ketinggian 1 meter dari tanah.",
+      "gambar_url": null,
+      "urutan_benar": 2
+    },
+    {
+      "id": 25,
+      "soal_id": 52,
+      "teks": "Lepaskan paket ke tanah.",
+      "gambar_url": null,
+      "urutan_benar": 3
+    },
+    {
+      "id": 26,
+      "soal_id": 65,
+      "teks": "<p>Oval: <code>START</code></p>",
+      "gambar_url": null,
+      "urutan_benar": 0
+    },
+    {
+      "id": 27,
+      "soal_id": 65,
+      "teks": "<p>Jajargenjang: <code>Baca nilai warna piksel (R, G, B) dari video asli</code></p>",
+      "gambar_url": null,
+      "urutan_benar": 1
+    },
+    {
+      "id": 28,
+      "soal_id": 65,
+      "teks": "<p>Persegi Panjang: <code>Hitung Rata-rata = (R+G+B) / 3</code></p>",
+      "gambar_url": null,
+      "urutan_benar": 2
+    },
+    {
+      "id": 29,
+      "soal_id": 65,
+      "teks": "<p>Persegi Panjang: <code>Ubah nilai RGB piksel menjadi nilai Rata-rata</code></p>",
+      "gambar_url": null,
+      "urutan_benar": 3
+    },
+    {
+      "id": 30,
+      "soal_id": 65,
+      "teks": "<p>Jajargenjang: <code>Tampilkan video berwarna hitam-putih</code></p>",
+      "gambar_url": null,
+      "urutan_benar": 4
+    },
+    {
+      "id": 31,
+      "soal_id": 65,
+      "teks": "<p>Oval: <code>END</code></p>",
+      "gambar_url": null,
+      "urutan_benar": 5
+    },
+    {
+      "id": 32,
+      "soal_id": 78,
+      "teks": "<p>START</p>",
+      "gambar_url": null,
+      "urutan_benar": 0
+    },
+    {
+      "id": 33,
+      "soal_id": 78,
+      "teks": "<p>READ nomor_frame</p>",
+      "gambar_url": null,
+      "urutan_benar": 1
+    },
+    {
+      "id": 34,
+      "soal_id": 78,
+      "teks": "<p>COMPUTE waktu_detik = nomor_frame / 30</p>",
+      "gambar_url": null,
+      "urutan_benar": 2
+    },
+    {
+      "id": 35,
+      "soal_id": 78,
+      "teks": "<p>PRINT waktu_detik</p>",
+      "gambar_url": null,
+      "urutan_benar": 3
+    },
+    {
+      "id": 36,
+      "soal_id": 78,
+      "teks": "<p>END</p>",
+      "gambar_url": null,
+      "urutan_benar": 4
+    },
+    {
+      "id": 37,
+      "soal_id": 92,
+      "teks": "<p>(Oval) : <code>START</code></p>",
+      "gambar_url": null,
+      "urutan_benar": 0
+    },
+    {
+      "id": 38,
+      "soal_id": 92,
+      "teks": "<p>(Jajargenjang) : <code>Input Takaran Kopi</code></p>",
+      "gambar_url": null,
+      "urutan_benar": 1
+    },
+    {
+      "id": 39,
+      "soal_id": 92,
+      "teks": "<p>(Persegi Panjang) : <code>Campurkan Kopi dan Air Panas</code></p>",
+      "gambar_url": null,
+      "urutan_benar": 2
+    },
+    {
+      "id": 40,
+      "soal_id": 92,
+      "teks": "<p>(Jajargenjang) : <code>Tampilkan pesan \"Kopi Siap\"</code></p>",
+      "gambar_url": null,
+      "urutan_benar": 3
+    },
+    {
+      "id": 41,
+      "soal_id": 92,
+      "teks": "<p>(Oval) : <code>END</code></p>",
+      "gambar_url": null,
+      "urutan_benar": 4
+    }
+  ],
+  "materi": [
+    {
+      "id": 4,
+      "judul": "Pengantar Algoritma dan Siklus Input-Process-Output (IPO)",
+      "deskripsi": "Selamat datang di Modul Algoritma Sekuensial! Pada pembelajaran ini, kalian akan mempelajari bagaimana menyusun langkah-langkah penyelesaian masalah yang sistematis agar dapat dipahami dan dijalankan oleh komputer.  Secara berurutan, dalam modul ini kalian akan mempelajari empat topik utama:  Pengertian Algoritma & Siklus IPO: Memahami fondasi dasar algoritma serta bagaimana sistem memproses masukan (Input) menjadi keluaran (Output).  Karakteristik Algoritma Sekuensial: Mengenali sifat dan ciri khas dari instruksi program yang dieksekusi secara linier dari awal hingga akhir.  Flowchart: Berlatih merancang alur penyelesaian masalah secara visual menggunakan simbol-simbol bangun datar standar.  Pseudocode: Menuliskan urutan langkah pemecahan masalah dalam bentuk teks terstruktur yang menjembatani bahasa manusia dengan bahasa pemrograman.  Pelajari setiap sub-materi dengan saksama dan kerjakan kuisnya untuk mempersiapkan diri kalian dalam memecahkan berbagai tantangan studi kasus di aktivitas kelompok nanti. Selamat belajar!",
+      "urutan": 1,
+      "dibuat_at": "2026-09-24 17:09:06.192882+07:00"
+    }
+  ],
+  "sub_materi": [
+    {
+      "id": 4,
+      "materi_id": 4,
+      "judul": "Karakteristik Algoritma Sekuensial",
+      "urutan": 2,
+      "dibuat_at": "2026-09-24 17:09:54.820462+07:00"
+    },
+    {
+      "id": 5,
+      "materi_id": 4,
+      "judul": "Flowchart Algoritma Sekuensial",
+      "urutan": 3,
+      "dibuat_at": "2026-09-24 17:10:13.837162+07:00"
+    },
+    {
+      "id": 6,
+      "materi_id": 4,
+      "judul": "Pseudocode Algoritma Sekuensial",
+      "urutan": 4,
+      "dibuat_at": "2026-09-24 17:10:27.277406+07:00"
+    },
+    {
+      "id": 3,
+      "materi_id": 4,
+      "judul": "Pengertian dan Konsep Dasar Algoritma",
+      "urutan": 1,
+      "dibuat_at": "2026-09-24 17:09:32.206637+07:00"
+    }
+  ],
+  "konten_blok": [
+    {
+      "id": 14,
+      "sub_materi_id": 3,
+      "tipe": "teks",
+      "konten": "<h3>1. Apa Itu Algoritma?</h3><p>Dalam kehidupan sehari-hari, kita sering melakukan rutinitas yang memiliki urutan pasti, seperti memasak mi instan atau merakit barang. Dalam ilmu komputer, urutan langkah-langkah penyelesaian masalah ini disebut <strong>algoritma</strong>.</p><p>Algoritma adalah serangkaian instruksi logis, terstruktur, dan sistematis yang disusun untuk memecahkan suatu masalah tertentu. Komputer tidak memiliki intuisi; ia hanya menjalankan perintah baku. Oleh karena itu, langkah-langkah dalam algoritma harus sangat jelas (tidak ambigu) agar mesin dapat mengeksekusinya tanpa <em>error</em>.</p>",
+      "url": null,
+      "public_id": null,
+      "urutan": 0,
+      "dibuat_at": "2026-09-24 17:14:28.352778+07:00",
+      "teks_ekstrak": null,
+      "keterangan": null
+    },
+    {
+      "id": 15,
+      "sub_materi_id": 3,
+      "tipe": "teks",
+      "konten": "<h3>2. Konsep Dasar Komputasi: Input – Process – Output (IPO)</h3><p>Setiap sistem komputasi—mulai dari aplikasi di ponsel hingga mesin cerdas—selalu bekerja berdasarkan siklus <strong>IPO</strong>. Memahami IPO adalah langkah pertama untuk berpikir logis layaknya komputer.</p><ul><li><p><strong>Input (Masukan):</strong> Data awal atau kondisi lingkungan yang diterima oleh sistem. Input bisa berupa teks dari <em>keyboard</em>, klik <em>mouse</em>, atau data lingkungan fisik yang ditangkap oleh sensor.</p></li><li><p><strong>Process (Proses):</strong> Otak dari algoritma. Sistem melakukan perhitungan, membandingkan logika, atau mengolah data masukan sesuai dengan urutan instruksi yang telah diprogram.</p></li><li><p><strong>Output (Keluaran):</strong> Hasil dari pemrosesan data. Output dapat berupa informasi di layar, notifikasi suara, atau gerakan mekanis pada alat fisik.</p></li></ul><p></p>",
+      "url": null,
+      "public_id": null,
+      "urutan": 1,
+      "dibuat_at": "2026-09-24 17:14:28.352778+07:00",
+      "teks_ekstrak": null,
+      "keterangan": null
+    },
+    {
+      "id": 16,
+      "sub_materi_id": 3,
+      "tipe": "teks",
+      "konten": "<h3>3. Penerapan Algoritma dalam Pemecahan Masalah (Studi Kasus PBL)</h3><p>Untuk memahami bagaimana algoritma bekerja dari sebuah permasalahan nyata, mari kita amati kasus berikut:</p><p><strong>Masalah (Problem):</strong> Sebuah ruangan kelas atau ruang tamu sering kali terasa pengap pada jam-jam tertentu. Menekan tombol pengharum ruangan secara manual sering terlewatkan. Bagaimana kita merancang sistem pengharum ruangan otomatis (<em>smart air freshener</em>) yang bekerja berdasarkan interval waktu dan terkoneksi cerdas?</p><p><strong>Penyelesaian Logis dengan Algoritma (Siklus IPO):</strong> Untuk merancang solusi dari masalah di atas, kita harus membedah sistemnya menggunakan logika IPO.</p><ul><li><p><strong>Input:</strong></p><ul><li><p>Pengaturan interval waktu (misalnya: setiap 30 menit).</p></li><li><p>Data waktu saat ini dari sistem (jam/menit).</p></li></ul></li><li><p><strong>Process (Urutan Logika):</strong></p><ol><li><p>Sistem membaca pengaturan waktu interval yang dimasukkan.</p></li><li><p>Sistem menghitung dan memantau waktu berjalan.</p></li><li><p>Sistem mengecek: <em>Apakah waktu saat ini sudah mencapai kelipatan 30 menit?</em></p></li><li><p>Jika <em>Belum</em>, sistem kembali ke mode memantau waktu (menunggu).</p></li><li><p>Jika <em>Ya</em>, sistem mengirimkan arus listrik (sinyal) ke komponen mekanis (<em>actuator</em>).</p></li><li><p>Sistem menghentikan sinyal setelah 1 detik agar cairan tidak terbuang sia-sia.</p></li><li><p>Sistem me-reset ulang perhitungan waktu ke nol.</p></li></ol></li><li><p><strong>Output:</strong></p><ul><li><p>Tuas mekanis menekan botol pewangi.</p></li><li><p>Ruangan menjadi harum secara otomatis setiap 30 menit tanpa campur tangan manusia.</p></li></ul></li></ul><p></p>",
+      "url": null,
+      "public_id": null,
+      "urutan": 2,
+      "dibuat_at": "2026-09-24 17:14:28.352778+07:00",
+      "teks_ekstrak": null,
+      "keterangan": null
+    },
+    {
+      "id": 17,
+      "sub_materi_id": 3,
+      "tipe": "teks",
+      "konten": "<h3>4. Kriteria Algoritma yang Baik</h3><p>Dari kasus <em>smart air freshener</em> di atas, kita bisa melihat bahwa algoritma yang baik harus memenuhi kriteria berikut:</p><ol><li><p><strong>Finiteness (Keterbatasan):</strong> Algoritma harus berakhir setelah melakukan sejumlah langkah. (Contoh: penyemprotan berhenti setelah 1 detik, tidak menyemprot terus-menerus).</p></li><li><p><strong>Definiteness (Kepastian):</strong> Setiap langkah harus jelas dan tidak bermakna ganda. (Contoh: \"Setiap 30 menit\", bukan \"sesekali\").</p></li><li><p><strong>Effectiveness (Keefektifan):</strong> Langkah-langkahnya masuk akal dan dapat dikerjakan oleh sistem dengan efisien.</p></li></ol><p>Melalui pendekatan IPO ini, sebuah masalah dunia nyata yang tampaknya rumit dapat dipecah menjadi bagian-bagian logis yang siap diterjemahkan ke dalam bahasa komputer.</p>",
+      "url": null,
+      "public_id": null,
+      "urutan": 3,
+      "dibuat_at": "2026-09-24 17:14:28.352778+07:00",
+      "teks_ekstrak": null,
+      "keterangan": null
+    },
+    {
+      "id": 21,
+      "sub_materi_id": 4,
+      "tipe": "teks",
+      "konten": "<h3>1. Apa Itu Algoritma Sekuensial?</h3><p>Setelah kalian memahami konsep dasar algoritma dan siklus IPO, sekarang kita akan mempelajari bentuk algoritma yang paling dasar, yaitu <strong>Algoritma Sekuensial</strong> (<em>Sequential Algorithm</em>).</p><p>Sesuai dengan namanya, algoritma sekuensial adalah algoritma yang instruksinya dieksekusi secara <strong>berurutan, baris demi baris, dari atas ke bawah</strong>. Mesin akan membaca dan menjalankan langkah pertama, menyelesaikannya, lalu baru lanjut ke langkah kedua, dan seterusnya hingga langkah terakhir. Tidak ada instruksi yang dilewati, dan tidak ada langkah yang mendahului langkah di atasnya.</p>",
+      "url": null,
+      "public_id": null,
+      "urutan": 0,
+      "dibuat_at": "2026-09-24 17:19:12.683428+07:00",
+      "teks_ekstrak": null,
+      "keterangan": null
+    },
+    {
+      "id": 22,
+      "sub_materi_id": 4,
+      "tipe": "teks",
+      "konten": "<h3>2. Ciri-Ciri Utama Algoritma Sekuensial</h3><p>Untuk membedakan algoritma sekuensial dengan jenis algoritma lainnya (seperti percabangan atau perulangan), berikut adalah karakteristik utamanya:</p><ol><li><p><strong>Dieksekusi Secara Linear (Top-Down):</strong> Alur kerja selalu bergerak lurus dari instruksi paling awal menuju instruksi paling akhir.</p></li><li><p><strong>Tepat Satu Kali:</strong> Setiap langkah atau instruksi hanya dikerjakan tepat satu kali oleh sistem.</p></li><li><p><strong>Tanpa Syarat (Tanpa Percabangan):</strong> Tidak ada proses pemilihan kondisi (seperti \"<em>Jika A terjadi, maka lakukan B</em>\"). Semua langkah mutlak dijalankan apa pun kondisinya.</p></li><li><p><strong>Tanpa Perulangan (Looping):</strong> Tidak ada instruksi yang dikerjakan berulang-kali secara otomatis.</p></li><li><p><strong>Urutan Mutlak Menentukan Hasil:</strong> Ini adalah karakteristik paling kritis. Mengubah atau menukar posisi satu langkah saja dapat menyebabkan hasil yang sepenuhnya berbeda atau menyebabkan sistem menjadi <em>error</em>.</p></li></ol><p></p>",
+      "url": null,
+      "public_id": null,
+      "urutan": 1,
+      "dibuat_at": "2026-09-24 17:19:12.683428+07:00",
+      "teks_ekstrak": null,
+      "keterangan": null
+    },
+    {
+      "id": 23,
+      "sub_materi_id": 4,
+      "tipe": "teks",
+      "konten": "<h3>3. Penerapan dan Pentingnya Urutan</h3><p>Untuk melihat mengapa urutan yang benar sangat vital dalam pemecahan masalah komputasi, mari kita analisis sebuah sistem yang sering kalian temukan di kehidupan sehari-hari atau di <em>smartphone</em> kalian.</p><p><strong>Masalah (Problem):</strong> Seorang pemrogram (<em>programmer</em>) diminta membuat fitur <strong>Kamera Cerdas dengan Hitung Mundur</strong> (<em>Timer Photo Capture</em>). Sistem harus memberikan waktu 3 detik bagi pengguna untuk bergaya sebelum kamera menjepret dan menyimpan gambar.</p><p><strong>Solusi Logika (Algoritma Sekuensial yang Benar):</strong></p><ol><li><p>Sistem menampilkan angka \"3\" di layar.</p></li><li><p>Sistem menunggu (<em>delay</em>) selama 1 detik.</p></li><li><p>Sistem menampilkan angka \"2\" di layar.</p></li><li><p>Sistem menunggu selama 1 detik.</p></li><li><p>Sistem menampilkan angka \"1\" di layar.</p></li><li><p>Sistem menunggu selama 1 detik.</p></li><li><p>Kamera mengambil gambar (<em>jepret</em>).</p></li><li><p>Sistem menyimpan gambar ke galeri.</p></li></ol><p><strong>Menganalisis Kesalahan Urutan (<em>Logic Error</em>):</strong> Apa yang terjadi jika sang pemrogram melakukan kesalahan urutan saat menulis instruksi tersebut? Misalnya, ia menukar posisi langkah ke-7 menjadi langkah ke-2.</p><p><em>Algoritma yang Salah (Error Logic):</em></p><ol><li><p>Sistem menampilkan angka \"3\" di layar.</p></li><li><p><strong>Kamera mengambil gambar (<em>jepret</em>).</strong></p></li><li><p>Sistem menunggu selama 1 detik.</p></li><li><p>Sistem menampilkan angka \"2\" di layar... (dan seterusnya).</p></li></ol><p><strong>Dampaknya:</strong> Secara sistem, aplikasi tidak akan <em>crash</em> atau rusak (mesin tetap menjalankan perintah). Namun, <strong>secara logika, ini adalah kegagalan total</strong>. Kamera menjepret foto di detik pertama saat layar baru memunculkan angka \"3\". Pengguna belum siap bergaya, dan hitung mundur selanjutnya menjadi tidak berguna karena foto sudah telanjur diambil dan disimpan.</p><p>Melalui kasus ini, kalian bisa menyimpulkan bahwa dalam Algoritma Sekuensial, <strong>kebenaran sebuah program tidak hanya bergantung pada instruksi apa yang diberikan, tetapi juga di posisi mana instruksi itu diletakkan.</strong></p>",
+      "url": null,
+      "public_id": null,
+      "urutan": 2,
+      "dibuat_at": "2026-09-24 17:19:12.683428+07:00",
+      "teks_ekstrak": null,
+      "keterangan": null
+    },
+    {
+      "id": 24,
+      "sub_materi_id": 5,
+      "tipe": "teks",
+      "konten": "<h3>1. Apa Itu Flowchart?</h3><p>Setelah kalian memahami logika algoritma dan urutan sekuensial, langkah selanjutnya adalah belajar bagaimana merepresentasikan atau menggambarkan logika tersebut. Salah satu cara paling standar yang digunakan oleh ilmuwan komputer dan <em>programmer</em> di seluruh dunia adalah menggunakan <strong>Flowchart</strong> (Bagan Alir).</p><p>Flowchart adalah representasi visual dari sebuah algoritma yang menggunakan simbol-simbol bangun datar standar untuk menunjukkan langkah-langkah penyelesaian masalah. Dengan melihat gambar flowchart, seseorang dapat dengan cepat memahami alur kerja suatu program tanpa harus membaca baris-baris kode yang rumit. Ini adalah \"cetak biru\" (<em>blueprint</em>) sebelum aplikasi atau sistem benar-benar dibuat.</p>",
+      "url": null,
+      "public_id": null,
+      "urutan": 0,
+      "dibuat_at": "2026-09-24 17:21:17.704542+07:00",
+      "teks_ekstrak": null,
+      "keterangan": null
+    },
+    {
+      "id": 25,
+      "sub_materi_id": 5,
+      "tipe": "teks",
+      "konten": "<h3>2. Simbol Dasar Flowchart Sekuensial</h3><p>Dalam algoritma sekuensial, kita tidak membutuhkan simbol percabangan (seperti belah ketupat/diamond). Kita hanya fokus pada simbol-simbol linier berikut:</p><ul><li><p><strong>Terminator (Bentuk Oval/Elips):</strong> Berfungsi sebagai penanda awal dan akhir dari sebuah program. Setiap flowchart mutlak harus diawali dengan simbol <em>Start</em> (Mulai) dan diakhiri dengan <em>End</em> (Selesai).</p></li><li><p><strong>Data / Input-Output (Bentuk Jajargenjang):</strong> Digunakan untuk mewakili proses memasukkan data (Input) atau menampilkan hasil (Output). Misalnya: \"Membaca data sensor\", \"Memasukkan angka\", atau \"Menampilkan hasil ke layar\".</p></li><li><p><strong>Process / Proses (Bentuk Persegi Panjang):</strong> Digunakan untuk menunjukkan proses komputasi, perhitungan matematis, atau perubahan nilai. Misalnya: \"Menghitung luas\", \"Menambahkan waktu 1 detik\", atau \"Menghidupkan mesin\".</p></li><li><p><strong>Flowline (Garis Panah):</strong> Garis dengan tanda panah yang menunjukkan arah aliran eksekusi program. Pada algoritma sekuensial, arah panah selalu bergerak lurus atau ke bawah.</p></li></ul><p></p>",
+      "url": null,
+      "public_id": null,
+      "urutan": 1,
+      "dibuat_at": "2026-09-24 17:21:17.704542+07:00",
+      "teks_ekstrak": null,
+      "keterangan": null
+    },
+    {
+      "id": 26,
+      "sub_materi_id": 5,
+      "tipe": "teks",
+      "konten": "<h3>3. Merancang Flowchart Sekuensial</h3><p>Mari kita terapkan simbol-simbol di atas ke dalam pemecahan masalah komputasi dunia nyata.</p><p><strong>Masalah (Problem):</strong> Kalian sedang mengembangkan sistem <em>Smart Greenhouse</em>. Sensor (seperti DHT22) membaca suhu ruangan dalam satuan <strong>Celcius</strong>. Namun, layar monitor aplikasi klien meminta data tersebut ditampilkan dalam satuan <strong>Fahrenheit</strong>. Bagaimana kalian merancang rancangan visual (flowchart) agar sistem mampu melakukan konversi secara otomatis setiap kali sensor membaca suhu?</p><p><strong>Pemecahan Masalah dengan Flowchart:</strong> Kita rancang algoritma sekuensialnya ke dalam bentuk visual simbolis:</p><ol><li><p><strong>(Oval)</strong> <code>START</code> -&gt; <em>Program dimulai.</em></p></li><li><p><strong>(Garis Panah ke bawah)</strong></p></li><li><p><strong>(Jajargenjang)</strong> <code>INPUT: Baca nilai suhu dalam Celcius (C)</code> -&gt; <em>Sistem menerima data dari sensor.</em></p></li><li><p><strong>(Garis Panah ke bawah)</strong></p></li><li><p><strong>(Persegi Panjang)</strong> <code>PROSES: Hitung Fahrenheit (F) = (C * 9/5) + 32</code> -&gt; <em>Otak sistem melakukan perhitungan matematis konversi.</em></p></li><li><p><strong>(Garis Panah ke bawah)</strong></p></li><li><p><strong>(Jajargenjang)</strong> <code>OUTPUT: Tampilkan nilai Fahrenheit (F) di layar monitor</code> -&gt; <em>Sistem menyajikan hasil akhir ke pengguna.</em></p></li><li><p><strong>(Garis Panah ke bawah)</strong></p></li><li><p><strong>(Oval)</strong> <code>END</code> -&gt; <em>Program selesai mengeksekusi satu siklus konversi.</em></p></li></ol><p></p>",
+      "url": null,
+      "public_id": null,
+      "urutan": 2,
+      "dibuat_at": "2026-09-24 17:21:17.704542+07:00",
+      "teks_ekstrak": null,
+      "keterangan": null
+    },
+    {
+      "id": 27,
+      "sub_materi_id": 5,
+      "tipe": "teks",
+      "konten": "<h3>4. Mengapa Flowchart Sangat Penting?</h3><p>Bayangkan jika kalian harus bekerja dalam tim (<em>teamwork</em>). Teman kalian yang bertugas merakit perangkat keras (sensor) mungkin tidak mengerti bahasa pemrograman yang kalian tulis, begitu pula sebaliknya.</p><p>Flowchart bertindak sebagai <strong>bahasa universal</strong>. Dengan melihat simbol-simbol visual ini, seluruh anggota tim bisa langsung melihat jika ada langkah yang hilang atau jika urutan panahnya keliru (misalnya, menampilkan nilai Output <em>sebelum</em> Proses perhitungan dilakukan). Dalam fase analisis masalah, merancang flowchart yang benar jauh lebih penting daripada langsung mengetikkan kode program (<em>coding</em>).</p>",
+      "url": null,
+      "public_id": null,
+      "urutan": 3,
+      "dibuat_at": "2026-09-24 17:21:17.704542+07:00",
+      "teks_ekstrak": null,
+      "keterangan": null
+    },
+    {
+      "id": 28,
+      "sub_materi_id": 6,
+      "tipe": "teks",
+      "konten": "<h2>Sub Materi 4: Pseudocode Algoritma Sekuensial</h2><h3>1. Apa Itu Pseudocode?</h3><p>Jika <em>flowchart</em> adalah representasi algoritma dalam bentuk gambar visual, maka <strong>Pseudocode</strong> adalah representasinya dalam bentuk teks.</p><p>Kata ini berasal dari dua gabungan kata: <em>Pseudo</em> yang berarti \"semu\" atau \"menyerupai\", dan <em>Code</em> yang berarti \"kode pemrograman\". Jadi, pseudocode adalah cara penulisan algoritma yang menyerupai bahasa pemrograman komputer, namun menggunakan struktur bahasa manusia (umumnya bahasa Inggris) agar mudah dipahami.</p><p>Pseudocode tidak terikat pada aturan sintaks bahasa pemrograman yang kaku (seperti kewajiban menggunakan tanda titik koma <code>;</code> atau kurung kurawal <code>{ }</code>). Tujuannya adalah agar kalian bisa fokus menyusun <strong>logika</strong> penyelesaian masalah sebelum benar-benar mengetikkan kode (<em>coding</em>) di aplikasi.</p>",
+      "url": null,
+      "public_id": null,
+      "urutan": 0,
+      "dibuat_at": "2026-09-24 17:23:04.155627+07:00",
+      "teks_ekstrak": null,
+      "keterangan": null
+    },
+    {
+      "id": 29,
+      "sub_materi_id": 6,
+      "tipe": "teks",
+      "konten": "<h3>2. Kata Kunci Dasar pada Pseudocode Sekuensial</h3><p>Karena algoritma sekuensial berjalan lurus dari atas ke bawah tanpa syarat atau perulangan, kosakata (kata kunci) yang digunakan sangat sederhana. Berikut adalah standar yang sering digunakan:</p><ul><li><p><strong>Untuk Input:</strong> <code>READ</code>, <code>INPUT</code>, <code>GET</code> (Contoh: <code>READ suhu</code>)</p></li><li><p><strong>Untuk Proses:</strong> <code>COMPUTE</code>, <code>CALCULATE</code>, <code>SET</code> (Contoh: <code>COMPUTE luas = panjang * lebar</code>)</p></li><li><p><strong>Untuk Output:</strong> <code>WRITE</code>, <code>PRINT</code>, <code>DISPLAY</code> (Contoh: <code>PRINT luas</code>)</p></li></ul><p></p>",
+      "url": null,
+      "public_id": null,
+      "urutan": 1,
+      "dibuat_at": "2026-09-24 17:23:04.155627+07:00",
+      "teks_ekstrak": null,
+      "keterangan": null
+    },
+    {
+      "id": 30,
+      "sub_materi_id": 6,
+      "tipe": "teks",
+      "konten": "<h3>3. Merancang Pseudocode (Studi Kasus PBL)</h3><p>Mari kita lihat bagaimana bahasa manusia diterjemahkan menjadi pseudocode melalui sebuah permasalahan komputasi kreatif.</p><p><strong>Masalah (Problem):</strong> Kalian sedang merancang skrip otomatisasi untuk aplikasi <em>editing</em> video. Video yang sedang diedit berjalan pada kecepatan <strong>30 FPS (Frames Per Second)</strong>, artinya ada 30 gambar berurutan dalam 1 detik. Kalian membutuhkan algoritma yang bisa membaca nomor <em>frame</em> yang sedang aktif di <em>timeline</em>, lalu mengonversinya menjadi satuan waktu (detik) untuk mengatur kapan sebuah animasi gambar (<em>overlay</em>) harus muncul.</p><p><strong>Tahap 1: Logika Bahasa Manusia (Bahasa Natural)</strong></p><ol><li><p>Mulai program.</p></li><li><p>Baca nomor frame dari aplikasi video.</p></li><li><p>Hitung waktu dalam detik dengan cara membagi nomor frame tersebut dengan 30.</p></li><li><p>Tampilkan hasil waktu (detik) ke layar.</p></li><li><p>Program selesai.</p></li></ol><p><strong>Tahap 2: Transformasi ke Pseudocode</strong> Bandingkan bahasa manusia di atas dengan penulisan pseudocode yang jauh lebih terstruktur dan siap diterjemahkan ke bahasa pemrograman seperti Python atau C++.</p><p></p><pre><code>START\n  READ frame_aktif\n  COMPUTE waktu_detik = frame_aktif / 30\n  PRINT waktu_detik\nEND\n</code></pre><p><em>Analisis Logika:</em> Instruksi di atas mutlak dieksekusi dari atas ke bawah secara sekuensial. Mesin tidak mungkin bisa melakukan <code>COMPUTE</code> jika instruksi <code>READ frame_aktif</code> belum dijalankan, dan tidak mungkin melakukan <code>PRINT</code> jika perhitungan belum selesai. Urutan di atas menjamin tidak ada <em>error</em> pada sistem otomatisasi <em>editing</em> video tersebut.</p>",
+      "url": null,
+      "public_id": null,
+      "urutan": 2,
+      "dibuat_at": "2026-09-24 17:23:04.155627+07:00",
+      "teks_ekstrak": null,
+      "keterangan": null
+    },
+    {
+      "id": 31,
+      "sub_materi_id": 6,
+      "tipe": "teks",
+      "konten": "<h3>4. Keunggulan Menggunakan Pseudocode</h3><ol><li><p><strong>Fokus pada Pemecahan Masalah:</strong> Kalian melatih <em>logical thinking</em> murni tanpa perlu pusing memikirkan <em>error</em> karena salah ketik kode (<em>syntax error</em>).</p></li><li><p><strong>Mudah Diterjemahkan:</strong> Pseudocode yang dirancang dengan baik sangat mudah diubah ke bahasa pemrograman apa pun.</p></li><li><p><strong>Dokumentasi yang Baik:</strong> Menjadi catatan yang sangat berguna jika suatu saat kalian atau tim kalian harus memperbaiki atau menambahkan fitur baru pada program.</p></li></ol><p></p>",
+      "url": null,
+      "public_id": null,
+      "urutan": 3,
+      "dibuat_at": "2026-09-24 17:23:04.155627+07:00",
+      "teks_ekstrak": null,
+      "keterangan": null
+    }
+  ],
+  "media_file": [],
+  "media_cache": [],
+  "hint_cache": [
+    {
+      "id": 9,
+      "soal_id": 47,
+      "konten_hash": "779d744b07b3705be69be1a167acb28b694adc4112d4ecd23030a447bd78edd8",
+      "hint": "Coba pikirkan urutan logis yang bisa mencegah pelanggan kabur sebelum transaksi selesai. Kalau struk dicetak sebelum pembayaran dilakukan, apa jadinya kalau orang itu langsung lari setelah ambil struk?",
+      "refleksi": "Apakah pilihan yang kamu ambil sudah memastikan langkah 'membayar' terjadi sebelum dokumen fisik (struk) diberikan ke tangan pelanggan?",
+      "dibuat_at": "2026-09-25 01:53:45.178370+07:00"
+    },
+    {
+      "id": 10,
+      "soal_id": 45,
+      "konten_hash": "e232c7e9e3ebdcbcc5c11925741a21d1c74682339a22b08dde2a6d2d3050b75b",
+      "hint": "Coba perhatikan definisi 'tanpa syarat' atau 'tanpa percabangan' yang dibahas di materi. Dalam algoritma sekuensial murni, instruksi dijalankan berurutan tanpa ada jeda untuk memeriksa 'apakah orang ini siswa?' atau tidak. Jadi, jika langkah 1 dan 2 dianggap sukses karena proses fisikalnya terjadi, apa yang secara logis wajib terjadi di langkah 3?",
+      "refleksi": "Menurut pemahamanmu tentang sifat algoritma sekuensial yang 'mutlak dijalankan', kenapa pilihan yang melibatkan penolakan atau penghentian sistem tidak mungkin terjadi dalam skenario ini?",
+      "dibuat_at": "2026-09-25 01:54:49.128762+07:00"
+    },
+    {
+      "id": 11,
+      "soal_id": 35,
+      "konten_hash": "187f0f68f0d13f598ff73703dee2454fc0954835b22d075a775e9318f789bff4",
+      "hint": "Coba bayangkan kamu sebagai sistem yang baru saja 'bangun tidur'. Apa hal pertama yang harus kamu lakukan sebelum mengecek sensor atau menekan tuas? Ingat, logikanya harus berurutan sesuai alur waktu dan kondisi.",
+      "refleksi": "Menurutmu, kenapa langkah pengecekan waktu harus didahulukan daripada pengecekan sensor gerak agar sistem benar-benar hemat?",
+      "dibuat_at": "2026-09-25 01:56:04.876134+07:00"
+    },
+    {
+      "id": 12,
+      "soal_id": 71,
+      "konten_hash": "d6436edd0e713ea7767a3f520c8f88a66a80d866cb7adda93a0815effcecf185",
+      "hint": "Coba perhatikan peran variabel hidupkan_pompa dalam skenario penyiram otomatis ini. Apakah variabel ini mewakili data yang masuk (input) ke sistem, atau justru perintah yang harus dikirim ke perangkat keras (output)? Ibaratnya, kamu sedang memberi instruksi ke alat, bukan menerima informasi dari alat.",
+      "refleksi": "Kenapa kamu merasa itu masih bermasalah, dan apa logika IPO yang melatarbelakangi argumen tersebut?",
+      "dibuat_at": "2026-09-25 01:57:25.076504+07:00"
+    }
+  ]
+}
