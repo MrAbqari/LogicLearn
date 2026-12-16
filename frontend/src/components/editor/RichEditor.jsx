@@ -203,15 +203,8 @@ const Indent = Extension.create({
   },
   addKeyboardShortcuts() {
     return {
-      Tab: ({ editor }) => {
-        // Di dalam tabel → biarkan behavior default (pindah cell)
-        if (editor.isActive("table")) return false;
-        return editor.commands.indent();
-      },
-      "Shift-Tab": ({ editor }) => {
-        if (editor.isActive("table")) return false;
-        return editor.commands.outdent();
-      },
+      // Tab dan Shift-Tab ditangani oleh ListKeymap agar urutan prioritas benar
+      // (list → tabel → paragraf). Tidak ada handler Tab di sini.
     };
   },
 });
@@ -223,26 +216,46 @@ const Indent = Extension.create({
 //   Enter di item kosong → keluar dari list, jadi paragraf biasa (seperti Word)
 const ListKeymap = Extension.create({
   name: "listKeymap",
+  priority: 200,
   addKeyboardShortcuts() {
     return {
-      // Shift+Enter di MANA SAJA → hard break (baris baru tanpa paragraf baru)
-      // Di dalam list: baris baru dalam item yang sama
-      // Di luar list: baris baru dalam paragraf yang sama
-      // Kecuali di dalam tabel → biarkan default
-      "Shift-Enter": ({ editor }) => {
+      // Tab: list → sub-point | tabel → pindah cell | paragraf → indent
+      Tab: ({ editor }) => {
         if (editor.isActive("table")) return false;
-        return editor.commands.setHardBreak();
+        if (editor.isActive("listItem")) {
+          return editor.commands.sinkListItem("listItem");
+        }
+        return editor.commands.indent();
       },
-      // Enter di item list yang kosong → liftListItem (keluar dari list)
-      Enter: ({ editor }) => {
-        if (!editor.isActive("listItem")) return false;
-        const { state } = editor;
-        const { $from } = state.selection;
-        const node = $from.node($from.depth);
-        if (node && node.textContent === "") {
+      // Shift+Tab: list → naik level | paragraf → outdent
+      "Shift-Tab": ({ editor }) => {
+        if (editor.isActive("table")) return false;
+        if (editor.isActive("listItem")) {
           return editor.commands.liftListItem("listItem");
         }
-        return false;
+        return editor.commands.outdent();
+      },
+      // Shift+Enter: baris baru dalam item yang sama (BUKAN item baru)
+      // Hanya berlaku di luar list — di dalam list, Enter sudah buat item baru
+      "Shift-Enter": ({ editor }) => {
+        if (editor.isActive("table")) return false;
+        // Di dalam list: Shift+Enter = keluar dari list (seperti Word: Enter 2x)
+        if (editor.isActive("listItem")) {
+          const { state } = editor;
+          const { $from } = state.selection;
+          const node = $from.node($from.depth);
+          // Jika item kosong → lift keluar dari list
+          if (node && node.textContent === "") {
+            return editor.commands.liftListItem("listItem");
+          }
+          // Jika item tidak kosong → buat item baru lalu lift (keluar dari list)
+          return editor.chain()
+            .splitListItem("listItem")
+            .liftListItem("listItem")
+            .run();
+        }
+        // Di luar list → hard break biasa
+        return editor.commands.setHardBreak();
       },
     };
   },
@@ -599,12 +612,13 @@ export default function RichEditor({
   const editor = useEditor({
     extensions: [
       StarterKit.configure({
-        // Nonaktifkan listItem bawaan StarterKit agar kita pakai konfigurasi sendiri
-        // yang membatasi konten list item hanya 1 paragraf (tidak multi-block)
+        // listItem dengan konten yang mendukung nested list (sub-point)
+        // tapi tidak membolehkan multi-paragraph dalam satu item
+        // "paragraph (bulletList | orderedList)?" artinya:
+        //   - wajib 1 paragraph sebagai konten teks
+        //   - boleh diikuti 1 nested list (opsional) untuk sub-point
         listItem: {
-          // Konten list item: hanya paragraph tunggal, TIDAK bisa nested block
-          // Ini mencegah paragraf "menempel" ke list item sebelumnya
-          content: "paragraph",
+          content: "paragraph (bulletList | orderedList)?",
         },
       }),
       Underline,
