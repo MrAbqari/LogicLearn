@@ -16,7 +16,7 @@ import Highlight from "@tiptap/extension-highlight";
 import Subscript from "@tiptap/extension-subscript";
 import Superscript from "@tiptap/extension-superscript";
 import { Extension, Node, mergeAttributes } from "@tiptap/core";
-import { useRef, useState } from "react";
+import { useRef, useState, useEffect } from "react";
 import api from "../../lib/axios";
 import toast from "react-hot-toast";
 import {
@@ -307,25 +307,25 @@ const TextIndent = Extension.create({
 });
 // Extends @tiptap/extension-image dengan atribut width/height + handle resize.
 // ── Custom Pseudocode Node untuk RichEditor ──────────────────────────────────
-// Block node yang merender <pre> monospace hijau, Tab = 2 spasi, bisa disisipkan
-// di mana saja dalam dokumen (di antara teks, dalam tabel, dsb.)
 const PseudocodeBlock = Node.create({
   name: "pseudocodeBlock",
   group: "block",
-  // "inline*" artinya bisa berisi text dan hardBreak (untuk newline)
-  content: "inline*",
+  content: "text*",   // text* saja — whitespace:"pre" akan handle newline sebagai text
   marks: "",
-  atom: false,
   code: true,
   defining: true,
-  // whitespace: "pre" → Tiptap preserve spasi dan newline sebagai text,
-  // bukan mengkonversi ke hardBreak → konten tidak hilang saat reload
-  whitespace: "pre",
+  isolating: true,    // mencegah selection/operasi dari luar masuk ke dalam blok
+  whitespace: "pre",  // preserve \n sebagai teks, tidak dikonversi ke hardBreak
   addAttributes() {
     return {};
   },
   parseHTML() {
-    return [{ tag: 'pre[data-type="pseudocode"]' }];
+    return [
+      {
+        tag: 'pre[data-type="pseudocode"]',
+        priority: 51,  // lebih tinggi dari codeBlock default (50)
+      },
+    ];
   },
   renderHTML({ HTMLAttributes }) {
     return [

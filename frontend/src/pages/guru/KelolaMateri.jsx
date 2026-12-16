@@ -1118,6 +1118,7 @@ const handleSaveKonten = async () => {
               {/* Teks Instruksi / Soal — RichEditor sama seperti sub-materi */}
               {blok.tipe === "teks_instruksi" && (
                 <RichEditor
+                  key={`lkpd-blok-${idx}-${blok._blokId || idx}`}
                   value={blok.konten || ""}
                   onChange={val => updateLkpdBlok(idx, "konten", val)}
                 />
@@ -1204,6 +1205,7 @@ const handleSaveKonten = async () => {
                     {/* Jika belum pakai soal_bloks → tampilkan RichEditor lama */}
                     {(!blok.meta?.soal_bloks || blok.meta.soal_bloks.length === 0) && (
                       <RichEditor
+                        key={`soal-konten-${idx}-${blok._blokId || idx}`}
                         value={blok.konten || ""}
                         onChange={val => updateLkpdBlok(idx, "konten", val)}
                       />
@@ -1524,6 +1526,7 @@ const handleSaveKonten = async () => {
 
               {blok.tipe === "teks" && (
                 <RichEditor
+                  key={`sub-blok-${idx}-${blok.id || idx}`}
                   value={blok.konten || ""}
                   onChange={(val) => updateBlok(idx, "konten", val)}
                 />
