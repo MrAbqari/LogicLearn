@@ -171,7 +171,10 @@ export default function MateriDetailPage() {
           <div>
             <h1 className="text-xl font-bold text-slate-800 dark:text-slate-100">{materi.judul}</h1>
             {materi.deskripsi && (
-              <p className="text-slate-500 text-sm mt-1">{materi.deskripsi}</p>
+              <div
+                className="prose prose-slate dark:prose-invert prose-sm max-w-none text-slate-500 dark:text-slate-400 mt-1"
+                dangerouslySetInnerHTML={{ __html: materi.deskripsi }}
+              />
             )}
           </div>
         </div>

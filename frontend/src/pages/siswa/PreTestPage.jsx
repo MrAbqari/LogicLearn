@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import { ClipboardList, CheckCircle, AlertTriangle } from "lucide-react";
+import { ClipboardList, CheckCircle, AlertTriangle, ChevronLeft, ChevronRight } from "lucide-react"; // ChevronLeft ChevronRight added
 import api from "../../lib/axios";
 import LoadingSpinner from "../../components/ui/LoadingSpinner";
 import toast from "react-hot-toast";
@@ -578,7 +578,7 @@ export default function PreTestPage() {
             disabled={index === 0}
             className="btn-secondary disabled:opacity-40 dark:border-slate-600"
           >
-            ? Sebelumnya
+            <ChevronLeft size={15} className="inline" /> Sebelumnya
           </button>
           {semuaDijawab ? (
             <button onClick={handleSelesai} className="btn-primary flex-1">
@@ -590,7 +590,7 @@ export default function PreTestPage() {
               disabled={index === soalList.length - 1}
               className="btn-secondary disabled:opacity-40 dark:border-slate-600"
             >
-              Berikutnya ?
+              Berikutnya <ChevronRight size={15} className="inline" />
             </button>
           )}
         </div>

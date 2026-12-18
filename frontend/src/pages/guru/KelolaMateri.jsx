@@ -350,7 +350,7 @@ function UnifiedItemsSection({
           <input className="input text-sm w-full" value={lkpdForm.judul}
             onChange={e => setLkpdForm(f => ({ ...f, judul: e.target.value }))}
             placeholder="Judul LKPD" />
-          <input className="input text-sm w-full" value={lkpdForm.deskripsi || ""}
+          <textarea className="input text-sm w-full resize-none" rows={3} value={lkpdForm.deskripsi || ""}
             onChange={e => setLkpdForm(f => ({ ...f, deskripsi: e.target.value }))}
             placeholder="Deskripsi (opsional)" />
 
@@ -1779,16 +1779,14 @@ const handleSaveKonten = async () => {
               </div>
             </div>
             <div>
-              <label className="block text-sm font-medium text-slate-700 mb-1">
+              <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">
                 Deskripsi
               </label>
-              <input
-                className="input"
-                value={materiForm.deskripsi}
-                onChange={(e) =>
-                  setMateriForm({ ...materiForm, deskripsi: e.target.value })
-                }
-                placeholder="Deskripsi singkat (opsional)"
+              <RichEditor
+                key={`materi-desc-${editMateriId || "new"}`}
+                value={materiForm.deskripsi || ""}
+                onChange={(val) => setMateriForm({ ...materiForm, deskripsi: val })}
+                placeholder="Deskripsi materi (opsional) — bisa tambahkan poin-poin, bold, link, dsb."
               />
             </div>
             <div className="flex gap-3 justify-end">

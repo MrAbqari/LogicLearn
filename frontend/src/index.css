@@ -263,6 +263,30 @@
 .ProseMirror a {
   color: #4f46e5;
   text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Link di halaman siswa (dangerouslySetInnerHTML dengan class prose) */
+.prose a,
+.prose a.lms-link {
+  color: #4f46e5;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+  transition: color 0.15s;
+}
+.prose a:hover,
+.prose a.lms-link:hover {
+  color: #3730a3;
+  text-decoration-thickness: 2px;
+}
+.dark .prose a,
+.dark .prose a.lms-link {
+  color: #818cf8;
+}
+.dark .prose a:hover,
+.dark .prose a.lms-link:hover {
+  color: #a5b4fc;
 }
 
 .ProseMirror table {

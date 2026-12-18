@@ -630,7 +630,15 @@ export default function RichEditor({
       Subscript,
       Superscript,
       ResizableImage.configure({ inline: false, allowBase64: true }),
-      Link.configure({ openOnClick: false }),
+      Link.configure({
+        openOnClick: false,  // di editor tidak langsung buka (guru perlu edit)
+        autolink: false,     // TIDAK otomatis konversi teks jadi link (draw.io tetap teks)
+        HTMLAttributes: {
+          target: "_blank",        // buka di tab baru
+          rel: "noopener noreferrer",
+          class: "lms-link",       // class untuk styling tambahan
+        },
+      }),
       Youtube.configure({ width: "100%", height: 360 }),
       TextAlign.configure({ types: ["heading", "paragraph"] }),
       Indent,

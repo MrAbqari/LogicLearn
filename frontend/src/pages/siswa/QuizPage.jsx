@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import {
-  ArrowLeft,
+  ChevronLeft, ChevronRight, ArrowLeft,
   Lightbulb,
   CheckCircle,
   XCircle,
@@ -819,24 +819,24 @@ export default function QuizPage() {
           disabled={indexAktif === 0}
           className="btn-secondary disabled:opacity-40 dark:border-slate-600"
         >
-          ? Sebelumnya
+          <ChevronLeft size={15} className="inline" /> Sebelumnya
         </button>
 
         {indexAktif < soalList.length - 1 ? (
-          // Masih ada soal berikutnya di level ini ? Berikutnya
+          // Masih ada soal berikutnya di level ini
           <button
             onClick={handleNextSoal}
             disabled={!soalAktif?.sudah_selesai && !hasil?.adalah_benar}
             className="btn-secondary disabled:opacity-40 dark:border-slate-600 flex-1"
           >
-            Berikutnya ?
+            Berikutnya <ChevronRight size={15} className="inline" />
           </button>
         ) : (() => {
-          // Soal terakhir ? trigger evaluasi level
-          // Level 1/3 ? pasti selesai
-          // Level 2 ? cek prakiraan:
-          //   selesai_l2 ? "Selesai" (primary), naik/turun ? "Berikutnya" (secondary)
-          //   belum ada prakiraan ? "Berikutnya" sebagai default
+          // Soal terakhir — trigger evaluasi level
+          // Level 1/3 — pasti selesai
+          // Level 2 — cek prakiraan:
+          //   selesai_l2 — "Selesai" (primary), naik/turun — "Berikutnya" (secondary)
+          //   belum ada prakiraan — "Berikutnya" sebagai default
           const akanSelesai =
             session?.level_sekarang !== 2 ||
             prakiraan?.arah === "selesai_l2";
@@ -855,9 +855,9 @@ export default function QuizPage() {
                   Memproses...
                 </>
               ) : akanSelesai ? (
-                "Selesai ?"
+                "Selesai"
               ) : (
-                "Berikutnya ?"
+                <>Berikutnya <ChevronRight size={15} className="inline" /></>
               )}
             </button>
           );

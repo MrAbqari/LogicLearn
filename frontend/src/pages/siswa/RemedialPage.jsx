@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import {
   ArrowLeft, RefreshCw, CheckCircle,
-  AlertTriangle, BookOpen,
+  AlertTriangle, BookOpen, ChevronLeft, ChevronRight,
 } from "lucide-react";
 import api from "../../lib/axios";
 import LoadingSpinner from "../../components/ui/LoadingSpinner";

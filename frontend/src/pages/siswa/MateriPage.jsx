@@ -72,9 +72,10 @@ export default function MateriPage() {
                     {materi.judul}
                   </h2>
                   {materi.deskripsi && (
-                    <p className="text-sm text-slate-500 mt-0.5 truncate">
-                      {materi.deskripsi}
-                    </p>
+                    <div
+                      className="prose prose-slate dark:prose-invert prose-sm max-w-none text-slate-500 dark:text-slate-400 mt-0.5 line-clamp-2"
+                      dangerouslySetInnerHTML={{ __html: materi.deskripsi }}
+                    />
                   )}
                 </div>
                 {dikunci && (
