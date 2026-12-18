@@ -207,18 +207,24 @@
 }
 
 .ProseMirror p {
-  margin: 0.5rem 0;
+  margin: 0.75rem 0;
 }
 
-/* Samakan spacing paragraf di halaman siswa dengan di editor
-   Tailwind prose plugin kadang collapse margin paragraf */
+/* Samakan spacing paragraf di halaman siswa dengan di editor */
 .prose p {
-  margin-top: 0.5rem !important;
-  margin-bottom: 0.5rem !important;
+  margin-top: 0.75rem !important;
+  margin-bottom: 0.75rem !important;
 }
-/* Paragraf pertama dan terakhir tidak perlu extra margin */
 .prose p:first-child { margin-top: 0 !important; }
 .prose p:last-child  { margin-bottom: 0 !important; }
+
+/* br di dalam prose — dua br berturutan = satu baris kosong (spasi visual) */
+.prose br + br,
+.ProseMirror br + br {
+  display: block;
+  content: "";
+  margin-top: 0.75rem;
+}
 
 .ProseMirror h1 {
   font-size: 1.5rem;

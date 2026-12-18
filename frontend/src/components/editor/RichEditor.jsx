@@ -359,9 +359,11 @@ const PseudocodeBlock = Node.create({
         }
         return false;
       },
-      Enter: () => {
+      Enter: ({ editor }) => {
         // Enter dalam pseudocode: baris baru dalam blok
-        return this.editor.commands.insertContent("\n");
+        // Hanya aktif jika kursor benar-benar di dalam pseudocodeBlock
+        if (!editor.isActive("pseudocodeBlock")) return false;
+        return editor.commands.insertContent("\n");
       },
     };
   },
