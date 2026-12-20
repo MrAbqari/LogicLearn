@@ -35,14 +35,20 @@ app = FastAPI(title="LMS API")
 app.state.limiter = limiter
 app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
 
+# ── CORS ──────────────────────────────────────────────────────────────────────
+# Daftarkan semua origin frontend yang diizinkan.
+# Jika URL Azure berubah, update di sini lalu redeploy backend.
+ALLOWED_ORIGINS = [
+    # Development lokal
+    "http://localhost:5173",
+    "http://localhost:3000",
+    # Production — Azure Static Web Apps (frontend)
+    "https://lively-forest-0e0a40800.6.azurestaticapps.net",
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://localhost:3000",
-        "https://lively-forest-0e0a40800.6.azurestaticapps.net",
-        # Tambahkan domain custom jika ada
-    ],
+    allow_origins=ALLOWED_ORIGINS,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
