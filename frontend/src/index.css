@@ -469,3 +469,62 @@
 }
 
 /* list-style-type kustom (ListStyleType extension) — sudah ada di atas */
+
+/* ── Gambar dari RichEditor: alignment & resize ──────────────────────────────
+   Tiptap v3 ResizableNodeView DOM: div[data-resize-container] > div[data-resize-wrapper] > img
+   Container pakai display:flex. Kita atur justify-content via CSS + JS langsung. */
+
+/* Container: full width, flex */
+.ProseMirror div[data-resize-container] {
+  display: flex !important;
+  width: 100% !important;
+  position: relative;
+  justify-content: flex-start;
+}
+
+/* Wrapper: overflow visible agar handle tidak terpotong */
+.ProseMirror div[data-resize-wrapper] {
+  overflow: visible !important;
+  display: inline-block;
+  position: relative;
+  line-height: 0;
+}
+
+/* Gambar di dalam editor */
+.ProseMirror div[data-resize-wrapper] img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Handle resize — satu titik di kanan bawah */
+.ProseMirror [data-resize-handle] {
+  width: 12px !important;
+  height: 12px !important;
+  background: #6366f1 !important;
+  border: 2px solid white !important;
+  border-radius: 50% !important;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.5) !important;
+  cursor: se-resize !important;
+  z-index: 20 !important;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.ProseMirror div[data-resize-wrapper]:hover [data-resize-handle] {
+  opacity: 1;
+}
+
+/* Outline saat gambar dipilih */
+.ProseMirror .ProseMirror-selectednode div[data-resize-container] img,
+.ProseMirror .ProseMirror-selectednode img {
+  outline: 2px solid #6366f1;
+  outline-offset: 1px;
+}
+.ProseMirror .ProseMirror-selectednode [data-resize-handle] {
+  opacity: 1;
+}
+
+/* Sisi siswa — dangerouslySetInnerHTML */
+.prose img[data-align="left"]   { display:block !important; margin-left:0 !important; margin-right:auto !important; }
+.prose img[data-align="center"] { display:block !important; margin-left:auto !important; margin-right:auto !important; }
+.prose img[data-align="right"]  { display:block !important; margin-left:auto !important; margin-right:0 !important; }
+.prose img[style] { max-width: 100%; }
