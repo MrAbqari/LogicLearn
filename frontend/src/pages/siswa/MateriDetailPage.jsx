@@ -334,7 +334,13 @@ export default function MateriDetailPage() {
                   const terkunciKarenaLkpdSebelum = lkpdSebelumnya
                     ? lkpdSebelumnya.status_siswa !== "dikumpulkan" && lkpdSebelumnya.status_siswa !== "dinilai"
                     : false;
-                  const terkunci = materi.terkunci === true || lkpd.terkunci === true || lkpdBelumWaktu || !preTestSelesai || terkunciKarenaLkpdSebelum;
+                  // LKPD terkunci karena kunci_sub_materi_id belum selesai
+                  const kunciSubId = lkpd.kunci_sub_materi_id;
+                  const kunciSub = kunciSubId ? (materi.sub_materi || []).find(s => s.id === kunciSubId) : null;
+                  const terkunciKarenaSubMateri = kunciSub
+                    ? progressSubMap[kunciSubId]?.quiz_selesai !== true
+                    : false;
+                  const terkunci = materi.terkunci === true || lkpd.terkunci === true || lkpdBelumWaktu || !preTestSelesai || terkunciKarenaLkpdSebelum || terkunciKarenaSubMateri;
                   const alasanTerkunci = materi.terkunci === true
                     ? "Materi ini dikunci oleh guru"
                     : lkpd.terkunci === true && !lkpdBelumWaktu
@@ -343,9 +349,11 @@ export default function MateriDetailPage() {
                     ? `Tersedia mulai ${new Date(lkpd.tersedia_mulai).toLocaleString("id-ID", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}`
                     : !preTestSelesai
                     ? "Kerjakan pre-test terlebih dahulu"
-                    : terkunciKarenaLkpdSebelum
-                      ? "Kumpulkan LKPD sebelumnya dulu"
-                      : null;
+                    : terkunciKarenaSubMateri
+                      ? `Selesaikan sub-materi "${kunciSub?.judul || "?"}" terlebih dahulu`
+                      : terkunciKarenaLkpdSebelum
+                        ? "Kumpulkan LKPD sebelumnya dulu"
+                        : null;
 
                   const statusCfg = {
                     belum:        { label: "Belum dikerjakan",    icon: null,                                        color: "text-slate-400" },

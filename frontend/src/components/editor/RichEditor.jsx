@@ -391,11 +391,30 @@ const ResizableImage = Image.extend({
           return { height: attrs.height };
         },
       },
+      align: {
+        default: "left",
+        parseHTML: (el) => el.getAttribute("data-align") || "left",
+        renderHTML: (attrs) => ({
+          "data-align": attrs.align || "left",
+        }),
+      },
     };
   },
   // React NodeView untuk resize handle
   addNodeView() {
     return ({ node, updateAttributes, selected }) => {
+      // Outer container — mengatur posisi horizontal (kiri/tengah/kanan)
+      const outer = document.createElement("div");
+      const applyAlign = (align) => {
+        outer.style.cssText = `
+          display: block;
+          width: 100%;
+          margin: 0.25rem 0;
+          text-align: ${align || "left"};
+        `;
+      };
+      applyAlign(node.attrs.align);
+
       const wrapper = document.createElement("div");
       wrapper.style.cssText = "display: inline-block; position: relative; max-width: 100%; vertical-align: bottom;";
       if (selected) wrapper.style.outline = "2px solid #6366f1";
@@ -411,6 +430,40 @@ const ResizableImage = Image.extend({
       img.style.display = "block";
       img.draggable = false;
 
+      // Tombol alignment — muncul saat gambar dipilih (selected)
+      const alignBar = document.createElement("div");
+      alignBar.style.cssText = `
+        position: absolute; top: -32px; left: 50%; transform: translateX(-50%);
+        display: none; background: #1e293b; border-radius: 6px; padding: 2px 4px;
+        gap: 2px; align-items: center; box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+        z-index: 10; white-space: nowrap;
+      `;
+      const makeAlignBtn = (label, alignVal, icon) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.title = label;
+        btn.innerHTML = icon;
+        btn.style.cssText = `
+          background: none; border: none; color: #94a3b8; cursor: pointer;
+          padding: 3px 6px; border-radius: 4px; font-size: 13px; line-height: 1;
+        `;
+        btn.addEventListener("mouseenter", () => { btn.style.background = "#334155"; btn.style.color = "#fff"; });
+        btn.addEventListener("mouseleave", () => { btn.style.background = "none"; btn.style.color = "#94a3b8"; });
+        btn.addEventListener("mousedown", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          updateAttributes({ align: alignVal });
+          applyAlign(alignVal);
+          // Update active indicator
+          alignBar.querySelectorAll("button").forEach(b => { b.style.color = "#94a3b8"; b.style.background = "none"; });
+          btn.style.color = "#6366f1";
+        });
+        return btn;
+      };
+      alignBar.appendChild(makeAlignBtn("Rata kiri", "left", "⬛◻◻"));
+      alignBar.appendChild(makeAlignBtn("Rata tengah", "center", "◻⬛◻"));
+      alignBar.appendChild(makeAlignBtn("Rata kanan", "right", "◻◻⬛"));
+
       // Handle resize (pojok kanan bawah)
       const handle = document.createElement("div");
       handle.style.cssText = `
@@ -419,8 +472,10 @@ const ResizableImage = Image.extend({
         cursor: se-resize; opacity: 0; transition: opacity 0.15s;
         border: 2px solid white; box-shadow: 0 1px 3px rgba(0,0,0,0.3);
       `;
+      wrapper.appendChild(alignBar);
       wrapper.appendChild(img);
       wrapper.appendChild(handle);
+      outer.appendChild(wrapper);
 
       wrapper.addEventListener("mouseenter", () => { handle.style.opacity = "1"; });
       wrapper.addEventListener("mouseleave", () => { handle.style.opacity = "0"; });
@@ -449,6 +504,7 @@ const ResizableImage = Image.extend({
 
       handle.addEventListener("mousedown", (e) => {
         e.preventDefault();
+        e.stopPropagation(); // cegah Tiptap/editor drag handler ikut aktif
         startX = e.clientX;
         startY = e.clientY;
         startW = img.offsetWidth || 300;
@@ -458,7 +514,7 @@ const ResizableImage = Image.extend({
       });
 
       return {
-        dom: wrapper,
+        dom: outer,
         update(updatedNode) {
           if (updatedNode.type !== node.type) return false;
           img.src = updatedNode.attrs.src;
@@ -467,8 +523,13 @@ const ResizableImage = Image.extend({
             img.style.maxWidth = "100%";
           }
           if (updatedNode.attrs.height) img.style.height = updatedNode.attrs.height;
-          if (selected) wrapper.style.outline = "2px solid #6366f1";
-          else wrapper.style.outline = "";
+          // Update alignment
+          applyAlign(updatedNode.attrs.align);
+          // Tampilkan/sembunyikan alignBar saat selected berubah
+          if (updatedNode.attrs.align !== undefined) {
+            wrapper.style.outline = selected ? "2px solid #6366f1" : "";
+            alignBar.style.display = selected ? "flex" : "none";
+          }
           return true;
         },
         destroy() {},

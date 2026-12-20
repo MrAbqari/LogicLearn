@@ -486,7 +486,8 @@ function UnifiedItemsSection({
   );
 }
 
-export default function KelolaMateri() {  const [materiList, setMateriList] = useState([]);
+export default function KelolaMateri() {
+  const [materiList, setMateriList] = useState([]);
   const [loading, setLoading] = useState(true);
   const [expandedId, setExpandedId] = useState(null);
 
@@ -775,7 +776,7 @@ export default function KelolaMateri() {  const [materiList, setMateriList] = us
         meta: tipe === "soal"
           ? { label: "", tipe_jawaban: "isian_panjang" }
           : tipe === "tabel_variabel"
-            ? { kolom: ["Langkah", "Variabel A", "Variabel B", "Keterangan"] }
+            ? { kolom: ["Langkah", "Variabel A", "Variabel B", "Keterangan"], baris_awal: [], sel_terkunci: {} }
             : {},
       },
     ]);
@@ -1403,32 +1404,194 @@ const handleSaveKonten = async () => {
                 </div>
               )}
 
-              {/* Tabel Variabel */}
-              {blok.tipe === "tabel_variabel" && (
-                <div className="space-y-2">
-                  <input type="text" className="input text-sm w-full" placeholder="Label (contoh: Penelusuran variabel)"
-                    value={blok.meta?.label || ""}
-                    onChange={e => updateLkpdBlok(idx, "meta", { ...(blok.meta || {}), label: e.target.value })} />
-                  <input type="text" className="input text-sm w-full" placeholder="Kolom (pisahkan koma, mis: Langkah,Var A,Var B,Output)"
-                    value={(blok.meta?.kolom || []).join(",")}
-                    onChange={e => {
-                      const cols = e.target.value.split(",").map(c => c.trim()).filter(Boolean);
-                      updateLkpdBlok(idx, "meta", { ...(blok.meta || {}), kolom: cols });
-                    }} />
-                  <div className="overflow-x-auto">
-                    <table className="w-full text-xs border-collapse">
-                      <thead><tr className="bg-slate-100 dark:bg-slate-700/50">
-                        {(blok.meta?.kolom || ["Langkah","Var A","Var B"]).map(k =>
-                          <th key={k} className="border border-slate-200 dark:border-slate-600 px-2 py-1.5 text-left font-medium">{k}</th>
-                        )}
-                      </tr></thead>
-                      <tbody><tr>{(blok.meta?.kolom || ["Langkah","Var A","Var B"]).map(k =>
-                        <td key={k} className="border border-slate-200 dark:border-slate-600 px-2 py-1.5 text-slate-400 italic text-xs">...</td>
-                      )}</tr></tbody>
-                    </table>
+              {/* Tabel Variabel — Editor Guru */}
+              {blok.tipe === "tabel_variabel" && (() => {
+                const kolom = blok.meta?.kolom || ["Langkah", "Variabel A", "Variabel B", "Keterangan"];
+                const barisAwal = blok.meta?.baris_awal || [];
+                const selTerkunci = blok.meta?.sel_terkunci || {};
+
+                const updateMeta = (patch) => updateLkpdBlok(idx, "meta", { ...(blok.meta || {}), ...patch });
+
+                // Kolom helpers
+                const addKolom = () => {
+                  const newKol = `Kolom ${kolom.length + 1}`;
+                  const newBaris = barisAwal.map(r => ({ ...r, [newKol]: "" }));
+                  updateMeta({ kolom: [...kolom, newKol], baris_awal: newBaris });
+                };
+                const removeKolom = (k) => {
+                  if (kolom.length <= 1) return;
+                  const newKolom = kolom.filter(c => c !== k);
+                  const newBaris = barisAwal.map(r => { const nr = { ...r }; delete nr[k]; return nr; });
+                  const newTerkunci = { ...selTerkunci };
+                  Object.keys(newTerkunci).forEach(key => { if (key.includes(`:${k}`)) delete newTerkunci[key]; });
+                  updateMeta({ kolom: newKolom, baris_awal: newBaris, sel_terkunci: newTerkunci });
+                };
+                const updateHeaderKolom = (oldK, newK) => {
+                  if (!newK.trim() || kolom.includes(newK)) return;
+                  const newKolom = kolom.map(c => c === oldK ? newK : c);
+                  const newBaris = barisAwal.map(r => {
+                    const nr = { ...r };
+                    if (oldK in nr) { nr[newK] = nr[oldK]; delete nr[oldK]; }
+                    return nr;
+                  });
+                  const newTerkunci = {};
+                  Object.entries(selTerkunci).forEach(([key, v]) => {
+                    newTerkunci[key.replace(`:${oldK}`, `:${newK}`)] = v;
+                  });
+                  updateMeta({ kolom: newKolom, baris_awal: newBaris, sel_terkunci: newTerkunci });
+                };
+
+                // Baris helpers
+                const addBaris = () => {
+                  const r = {}; kolom.forEach(k => r[k] = "");
+                  updateMeta({ baris_awal: [...barisAwal, r] });
+                };
+                const removeBaris = (ri) => {
+                  const newBaris = barisAwal.filter((_, i) => i !== ri);
+                  // Shift terkunci keys: ri → ri-1 for rows > ri
+                  const newTerkunci = {};
+                  Object.entries(selTerkunci).forEach(([key, v]) => {
+                    const [riStr, ...rest] = key.split(":");
+                    const rowIdx = parseInt(riStr, 10);
+                    if (rowIdx === ri) return; // drop
+                    const newRow = rowIdx > ri ? rowIdx - 1 : rowIdx;
+                    newTerkunci[`${newRow}:${rest.join(":")}`] = v;
+                  });
+                  updateMeta({ baris_awal: newBaris, sel_terkunci: newTerkunci });
+                };
+                const updateCellAwal = (ri, k, v) => {
+                  const newBaris = barisAwal.map((r, i) => i === ri ? { ...r, [k]: v } : r);
+                  updateMeta({ baris_awal: newBaris });
+                };
+                const toggleTerkunci = (ri, k) => {
+                  const key = `${ri}:${k}`;
+                  const newTerkunci = { ...selTerkunci };
+                  if (newTerkunci[key]) delete newTerkunci[key];
+                  else newTerkunci[key] = true;
+                  updateMeta({ sel_terkunci: newTerkunci });
+                };
+
+                return (
+                  <div className="space-y-3">
+                    {/* Label */}
+                    <input type="text" className="input text-sm w-full"
+                      placeholder="Label tabel (contoh: Penelusuran variabel)"
+                      value={blok.meta?.label || ""}
+                      onChange={e => updateMeta({ label: e.target.value })} />
+
+                    {/* Instruksi singkat */}
+                    <div className="text-[10px] text-slate-500 dark:text-slate-400 bg-blue-50 dark:bg-blue-900/20 rounded-lg px-3 py-2 leading-relaxed">
+                      💡 <strong>Cara pakai:</strong> Tambah/hapus kolom dan baris. Isi sel yang ingin dikunci (pra-isi guru) lalu klik ikon 🔒 agar siswa tidak bisa mengubahnya. Sel kosong yang tidak dikunci bisa diisi siswa.
+                    </div>
+
+                    {/* Tabel editor */}
+                    <div className="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-600">
+                      <table className="w-full text-xs border-collapse">
+                        <thead>
+                          <tr className="bg-slate-100 dark:bg-slate-700/50">
+                            {/* No. kolom */}
+                            <th className="border border-slate-200 dark:border-slate-600 w-8 px-1 py-1.5 text-center text-slate-400 font-normal">#</th>
+                            {kolom.map((k, ci) => (
+                              <th key={ci} className="border border-slate-200 dark:border-slate-600 px-1 py-1 min-w-[100px]">
+                                <div className="flex items-center gap-1">
+                                  <input
+                                    className="flex-1 bg-transparent text-xs font-semibold outline-none px-1 py-0.5 rounded hover:bg-slate-200 dark:hover:bg-slate-600 min-w-0"
+                                    value={k}
+                                    onChange={e => updateHeaderKolom(k, e.target.value)}
+                                    onBlur={e => updateHeaderKolom(k, e.target.value.trim() || k)}
+                                  />
+                                  {kolom.length > 1 && (
+                                    <button onClick={() => removeKolom(k)}
+                                      className="text-red-400 hover:text-red-600 flex-shrink-0 p-0.5 rounded hover:bg-red-50 dark:hover:bg-red-900/20"
+                                      title="Hapus kolom">
+                                      <X size={10} />
+                                    </button>
+                                  )}
+                                </div>
+                              </th>
+                            ))}
+                            {/* Tombol tambah kolom */}
+                            <th className="border border-slate-200 dark:border-slate-600 w-16 text-center px-1">
+                              <button onClick={addKolom}
+                                className="text-[10px] text-teal-600 hover:text-teal-700 dark:text-teal-400 font-medium whitespace-nowrap px-1 py-0.5 rounded hover:bg-teal-50 dark:hover:bg-teal-900/20">
+                                + Kolom
+                              </button>
+                            </th>
+                            <th className="border border-slate-200 dark:border-slate-600 w-7" />
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {barisAwal.length === 0 && (
+                            <tr>
+                              <td colSpan={kolom.length + 3}
+                                className="border border-slate-200 dark:border-slate-600 py-4 text-center text-slate-400 italic text-xs">
+                                Belum ada baris — klik "+ Tambah Baris"
+                              </td>
+                            </tr>
+                          )}
+                          {barisAwal.map((row, ri) => (
+                            <tr key={ri} className="hover:bg-slate-50 dark:hover:bg-slate-800/20">
+                              <td className="border border-slate-200 dark:border-slate-600 text-center text-slate-400 text-xs py-1 px-1 w-8">{ri + 1}</td>
+                              {kolom.map((k, ci) => {
+                                const isTerkunci = selTerkunci[`${ri}:${k}`];
+                                return (
+                                  <td key={ci} className={`border border-slate-200 dark:border-slate-600 p-0 ${isTerkunci ? "bg-amber-50 dark:bg-amber-900/10" : ""}`}>
+                                    <div className="flex items-center">
+                                      <input
+                                        type="text"
+                                        value={row[k] || ""}
+                                        onChange={e => updateCellAwal(ri, k, e.target.value)}
+                                        placeholder={isTerkunci ? "isi & kunci" : "kosong = siswa isi"}
+                                        className={`flex-1 px-2 py-1.5 bg-transparent outline-none text-xs min-w-0
+                                          ${isTerkunci ? "font-medium text-amber-800 dark:text-amber-200" : "text-slate-700 dark:text-slate-200"}`}
+                                      />
+                                      <button
+                                        onClick={() => toggleTerkunci(ri, k)}
+                                        title={isTerkunci ? "Klik untuk buka kunci (siswa bisa isi)" : "Klik untuk kunci (guru pre-isi)"}
+                                        className={`flex-shrink-0 p-1 mx-0.5 rounded transition-colors ${isTerkunci
+                                          ? "text-amber-600 hover:text-amber-700 dark:text-amber-400 bg-amber-100 dark:bg-amber-900/30"
+                                          : "text-slate-300 hover:text-slate-500 dark:text-slate-600 dark:hover:text-slate-400"}`}>
+                                        {isTerkunci ? <Lock size={11} /> : <Unlock size={11} />}
+                                      </button>
+                                    </div>
+                                  </td>
+                                );
+                              })}
+                              {/* Empty cell for "+ Kolom" column */}
+                              <td className="border border-slate-200 dark:border-slate-600 w-16" />
+                              {/* Delete row */}
+                              <td className="border border-slate-200 dark:border-slate-600 text-center w-7">
+                                <button onClick={() => removeBaris(ri)}
+                                  className="p-1 text-red-400 hover:text-red-600 rounded hover:bg-red-50 dark:hover:bg-red-900/20">
+                                  <Trash2 size={12} />
+                                </button>
+                              </td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+
+                    {/* Tombol tambah baris */}
+                    <button onClick={addBaris}
+                      className="flex items-center gap-1.5 text-xs text-cyan-600 hover:text-cyan-700 dark:text-cyan-400 font-medium px-2 py-1 rounded hover:bg-cyan-50 dark:hover:bg-cyan-900/20 transition-colors">
+                      <Plus size={12} /> Tambah Baris
+                    </button>
+
+                    {/* Legend */}
+                    <div className="flex flex-wrap gap-3 text-[10px] text-slate-500">
+                      <span className="flex items-center gap-1">
+                        <span className="inline-block w-3 h-3 rounded bg-amber-100 dark:bg-amber-900/30 border border-amber-300 dark:border-amber-700" />
+                        Sel terkunci (guru pra-isi, siswa tidak bisa ubah)
+                      </span>
+                      <span className="flex items-center gap-1">
+                        <span className="inline-block w-3 h-3 rounded bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-600" />
+                        Sel terbuka (siswa isi)
+                      </span>
+                    </div>
                   </div>
-                </div>
-              )}
+                );
+              })()}
             </div>
           ))}
         </div>
@@ -1898,7 +2061,7 @@ const handleSaveKonten = async () => {
                   </p>
                   {materi.deskripsi && (
                     <p className="text-xs text-slate-500 truncate">
-                      {materi.deskripsi}
+                      {materi.deskripsi.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim()}
                     </p>
                   )}
                   <p className="text-xs text-slate-400 mt-0.5">

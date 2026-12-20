@@ -2,11 +2,88 @@ import { useState, useEffect, useRef, useCallback } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import {
   ArrowLeft, Save, Send,
-  Plus, Trash2, CheckCircle, Clock, FileText,
+  Plus, Trash2, CheckCircle, Clock, FileText, X,
 } from "lucide-react";
 import api from "../../lib/axios";
 import LoadingSpinner from "../../components/ui/LoadingSpinner";
 import toast from "react-hot-toast";
+import { useEditor, EditorContent } from "@tiptap/react";
+import StarterKit from "@tiptap/starter-kit";
+import Underline from "@tiptap/extension-underline";
+import { TextStyle } from "@tiptap/extension-text-style";
+import { Color } from "@tiptap/extension-color";
+import { Extension, Node, mergeAttributes } from "@tiptap/core";
+import { Bold as BoldIcon, Italic as ItalicIcon, Underline as UnderlineIcon, List, ListOrdered } from "lucide-react";
+
+// ─── RichEditor ringan untuk jawaban siswa LKPD ──────────────────────────────
+// Versi lebih ringan dari RichEditor guru: tanpa gambar/video/tabel/YouTube
+// Mendukung: bold, italic, underline, list, pseudocode (Tab indent), link
+const PseudocodeBlockJawaban = Node.create({
+  name: "pseudocodeBlockJawaban",
+  group: "block",
+  content: "text*",
+  code: true,
+  defining: true,
+  isolating: true,
+  whitespace: "pre",
+  parseHTML() {
+    return [{ tag: "pre", getAttrs: (el) => el.getAttribute && el.getAttribute("data-type") === "pseudocode" ? {} : false }];
+  },
+  renderHTML({ HTMLAttributes }) {
+    return ["pre", mergeAttributes(HTMLAttributes, { "data-type": "pseudocode",
+      style: "background:#1e293b;color:#4ade80;font-family:monospace;font-size:0.875rem;padding:1rem;border-radius:0.5rem;overflow-x:auto;white-space:pre-wrap;line-height:1.6;" }), 0];
+  },
+  addKeyboardShortcuts() {
+    return {
+      Tab: ({ editor }) => { if (!editor.isActive("pseudocodeBlockJawaban")) return false; return editor.commands.insertContent("  "); },
+      Enter: ({ editor }) => { if (!editor.isActive("pseudocodeBlockJawaban")) return false; return editor.commands.insertContent("\n"); },
+    };
+  },
+});
+
+function RichEditorJawaban({ value, onChange, placeholder }) {
+  const editor = useEditor({
+    extensions: [
+      StarterKit.configure({ listItem: { content: "paragraph (bulletList|orderedList)?" } }),
+      Underline,
+      TextStyle,
+      Color,
+      PseudocodeBlockJawaban,
+    ],
+    content: value || "",
+    onUpdate: ({ editor }) => onChange(editor.getHTML()),
+    editorProps: { attributes: { class: "prose prose-slate dark:prose-invert prose-sm max-w-none min-h-[120px] px-4 py-3 focus:outline-none text-slate-800 dark:text-slate-100", "data-placeholder": placeholder } },
+  });
+
+  if (!editor) return null;
+  return (
+    <div>
+      {/* Mini toolbar */}
+      <div className="flex flex-wrap gap-0.5 p-1.5 border-b border-slate-100 dark:border-slate-700 bg-slate-50 dark:bg-slate-700/50">
+        {[
+          { fn: () => editor.chain().focus().toggleBold().run(), active: editor.isActive("bold"), icon: <BoldIcon size={13} />, title: "Bold" },
+          { fn: () => editor.chain().focus().toggleItalic().run(), active: editor.isActive("italic"), icon: <ItalicIcon size={13} />, title: "Italic" },
+          { fn: () => editor.chain().focus().toggleUnderline().run(), active: editor.isActive("underline"), icon: <UnderlineIcon size={13} />, title: "Underline" },
+          { fn: () => editor.chain().focus().toggleBulletList().run(), active: editor.isActive("bulletList"), icon: <List size={13} />, title: "Bullet list" },
+          { fn: () => editor.chain().focus().toggleOrderedList().run(), active: editor.isActive("orderedList"), icon: <ListOrdered size={13} />, title: "Numbered list" },
+        ].map((b, i) => (
+          <button key={i} type="button" onMouseDown={e => { e.preventDefault(); b.fn(); }} title={b.title}
+            className={`p-1.5 rounded transition-colors ${b.active ? "bg-primary-100 text-primary-700 dark:bg-primary-900/40 dark:text-primary-300" : "text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-600"}`}>
+            {b.icon}
+          </button>
+        ))}
+        <button type="button" title="Sisipkan pseudocode"
+          onMouseDown={e => { e.preventDefault();
+            editor.chain().focus().insertContent({ type: "pseudocodeBlockJawaban", content: [{ type: "text", text: "PROGRAM ...\nDEKLARASI\n  \nALGORITMA\n  " }] }).run();
+          }}
+          className={`p-1.5 rounded transition-colors text-[11px] font-mono font-bold ${editor.isActive("pseudocodeBlockJawaban") ? "bg-primary-100 text-primary-700" : "text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-600"}`}>
+          PS
+        </button>
+      </div>
+      <EditorContent editor={editor} />
+    </div>
+  );
+}
 
 // ─── Helper: Pseudocode Textarea dengan Tab-indentasi ────────────────────────
 function PseudocodeTextarea({ value, onChange, disabled, placeholder }) {
@@ -138,7 +215,6 @@ function BlokTeksInstruksi({ blok }) {
 // Soal menggunakan RichEditor untuk pertanyaan panjang + pilihan tipe jawaban
 function BlokSoal({ blok, nilai, onChange, disabled }) {
   const tipeJawaban = blok.meta?.tipe_jawaban || "isian_panjang";
-  const kolom = blok.meta?.kolom || ["Langkah", "Variabel A", "Variabel B", "Keterangan"];
   const [uploading, setUploading] = useState(false);
   const fileRef = useRef();
 
@@ -155,15 +231,6 @@ function BlokSoal({ blok, nilai, onChange, disabled }) {
     } catch { toast.error("Gagal mengunggah gambar"); }
     finally { setUploading(false); }
   };
-
-  // Tabel variabel
-  const rows = tipeJawaban === "tabel" ? (() => {
-    try { return JSON.parse(nilai || "[]"); } catch { return []; }
-  })() : [];
-  const setRows = (r) => onChange(JSON.stringify(r));
-  const addRow = () => { const e = {}; kolom.forEach(k => e[k] = ""); setRows([...rows, e]); };
-  const removeRow = (i) => setRows(rows.filter((_, idx) => idx !== i));
-  const updateCell = (ri, col, v) => setRows(rows.map((r, i) => i === ri ? { ...r, [col]: v } : r));
 
   return (
     <div className="card overflow-hidden">
@@ -254,12 +321,26 @@ function BlokSoal({ blok, nilai, onChange, disabled }) {
             value={nilai || ""} onChange={e => onChange(e.target.value)} disabled={disabled} />
         )}
 
-        {/* Isian panjang */}
+        {/* Isian panjang → RichEditor agar bisa format, list, pseudocode, dsb. */}
         {tipeJawaban === "isian_panjang" && (
-          <textarea
-            className="input w-full min-h-[140px] resize-y text-sm leading-relaxed"
-            placeholder="Tulis jawabanmu di sini..."
-            value={nilai || ""} onChange={e => onChange(e.target.value)} disabled={disabled} />
+          <div className="border border-slate-200 dark:border-slate-600 rounded-xl overflow-hidden">
+            {disabled ? (
+              // Read-only: render HTML
+              nilai ? (
+                <div className="prose prose-slate dark:prose-invert prose-sm max-w-none p-4 leading-relaxed"
+                  dangerouslySetInnerHTML={{ __html: nilai }} />
+              ) : (
+                <p className="p-4 text-slate-400 italic text-sm">Tidak ada jawaban</p>
+              )
+            ) : (
+              // Editable: RichEditor
+              <RichEditorJawaban
+                value={nilai || ""}
+                onChange={onChange}
+                placeholder="Tulis jawabanmu di sini... (bisa bold, list, pseudocode, dsb.)"
+              />
+            )}
+          </div>
         )}
 
         {/* Pseudocode */}
@@ -318,52 +399,152 @@ function BlokSoal({ blok, nilai, onChange, disabled }) {
           </>
         )}
 
-        {/* Tabel variabel */}
-        {tipeJawaban === "tabel" && (
-          <>
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm border-collapse">
-                <thead>
-                  <tr className="bg-slate-100 dark:bg-slate-700/50">
-                    {kolom.map(k => (
-                      <th key={k} className="text-left px-3 py-2 font-medium text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-600 text-xs">{k}</th>
-                    ))}
-                    {!disabled && <th className="w-8 border border-slate-200 dark:border-slate-600" />}
-                  </tr>
-                </thead>
-                <tbody>
-                  {rows.length === 0 && (
-                    <tr><td colSpan={kolom.length + 1} className="text-center py-4 text-slate-400 text-xs italic border border-slate-200 dark:border-slate-600">
-                      Belum ada baris — klik "+ Tambah Baris"
-                    </td></tr>
-                  )}
-                  {rows.map((row, ri) => (
-                    <tr key={ri} className="hover:bg-slate-50 dark:hover:bg-slate-800/30">
-                      {kolom.map(k => (
-                        <td key={k} className="border border-slate-200 dark:border-slate-600 p-0">
-                          <input type="text" value={row[k] || ""} onChange={e => updateCell(ri, k, e.target.value)}
-                            disabled={disabled} placeholder="–"
-                            className="w-full px-3 py-2 bg-transparent outline-none text-sm text-slate-700 dark:text-slate-200 disabled:cursor-not-allowed" />
-                        </td>
+        {/* Tabel variabel — skema baru: header + baris_awal + sel_terkunci */}
+        {tipeJawaban === "tabel" && (() => {
+          // Parse state tabel dari JSON: {kolom, baris, sel_terkunci}
+          let tabelState;
+          try { tabelState = nilai ? JSON.parse(nilai) : null; } catch { tabelState = null; }
+
+          // Support skema lama (array of objects) dan baru ({kolom, baris, sel_terkunci})
+          const isSchemaLama = Array.isArray(tabelState);
+          const kolomList = isSchemaLama
+            ? kolom
+            : (tabelState?.kolom || blok.meta?.kolom || ["Kolom 1", "Kolom 2", "Kolom 3"]);
+          const baris = isSchemaLama
+            ? tabelState || []
+            : (tabelState?.baris || []);
+          const selTerkunci = isSchemaLama ? {} : (tabelState?.sel_terkunci || {});
+          // Baris awal dari guru (pre-filled)
+          const barisAwal = blok.meta?.baris_awal || [];
+
+          // Merge baris awal ke baris jika baris masih kosong
+          const finalBaris = baris.length === 0 && barisAwal.length > 0 ? barisAwal.map(r => ({ ...r })) : baris;
+
+          const save = (newKolom, newBaris, newTerkunci) => {
+            onChange(JSON.stringify({ kolom: newKolom, baris: newBaris, sel_terkunci: newTerkunci ?? selTerkunci }));
+          };
+
+          const updateCell = (ri, col, v) => {
+            const newBaris = finalBaris.map((r, i) => i === ri ? { ...r, [col]: v } : r);
+            save(kolomList, newBaris, selTerkunci);
+          };
+          const addRow = () => {
+            const newRow = {}; kolomList.forEach(k => newRow[k] = "");
+            save(kolomList, [...finalBaris, newRow], selTerkunci);
+          };
+          const removeRow = (ri) => {
+            save(kolomList, finalBaris.filter((_, i) => i !== ri), selTerkunci);
+          };
+          const addCol = () => {
+            const newCol = `Kolom ${kolomList.length + 1}`;
+            const newBaris = finalBaris.map(r => ({ ...r, [newCol]: "" }));
+            save([...kolomList, newCol], newBaris, selTerkunci);
+          };
+          const removeCol = (col) => {
+            const newKolom = kolomList.filter(k => k !== col);
+            const newBaris = finalBaris.map(r => { const nr = { ...r }; delete nr[col]; return nr; });
+            const newTerkunci = { ...selTerkunci };
+            Object.keys(newTerkunci).forEach(k => { if (k.includes(`:${col}`)) delete newTerkunci[k]; });
+            save(newKolom, newBaris, newTerkunci);
+          };
+          const updateHeader = (oldCol, newCol) => {
+            if (!newCol.trim() || kolomList.includes(newCol)) return;
+            const newKolom = kolomList.map(k => k === oldCol ? newCol : k);
+            const newBaris = finalBaris.map(r => {
+              const nr = { ...r };
+              if (oldCol in nr) { nr[newCol] = nr[oldCol]; delete nr[oldCol]; }
+              return nr;
+            });
+            save(newKolom, newBaris, selTerkunci);
+          };
+
+          return (
+            <>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm border-collapse">
+                  <thead>
+                    <tr className="bg-slate-100 dark:bg-slate-700/50">
+                      {kolomList.map((k, ci) => (
+                        <th key={ci} className="border border-slate-200 dark:border-slate-600 px-1 py-1 font-medium text-xs text-slate-600 dark:text-slate-300">
+                          {disabled ? (
+                            <span className="px-2">{k}</span>
+                          ) : (
+                            <div className="flex items-center gap-1">
+                              <input
+                                className="w-full bg-transparent text-xs font-medium outline-none px-1 py-0.5 rounded hover:bg-slate-200 dark:hover:bg-slate-600"
+                                value={k}
+                                onChange={e => updateHeader(k, e.target.value)}
+                                onBlur={e => updateHeader(k, e.target.value.trim() || k)}
+                              />
+                              {kolomList.length > 1 && (
+                                <button onClick={() => removeCol(k)} className="text-red-400 hover:text-red-600 flex-shrink-0 p-0.5">
+                                  <X size={10} />
+                                </button>
+                              )}
+                            </div>
+                          )}
+                        </th>
                       ))}
                       {!disabled && (
-                        <td className="border border-slate-200 dark:border-slate-600 text-center">
-                          <button onClick={() => removeRow(ri)} className="p-1 text-red-400 hover:text-red-600"><Trash2 size={13} /></button>
-                        </td>
+                        <th className="border border-slate-200 dark:border-slate-600 w-16 text-center">
+                          <button onClick={addCol} className="text-xs text-teal-600 hover:text-teal-700 font-medium px-1">
+                            + Kolom
+                          </button>
+                        </th>
                       )}
+                      {!disabled && <th className="w-7 border border-slate-200 dark:border-slate-600" />}
                     </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            {!disabled && (
-              <button onClick={addRow} className="mt-3 flex items-center gap-1.5 text-xs text-cyan-600 hover:text-cyan-700 font-medium">
-                <Plus size={13} /> Tambah Baris
-              </button>
-            )}
-            <p className="text-xs text-slate-400 mt-2">💡 Lacak nilai variabel baris per baris.</p>
-          </>
-        )}
+                  </thead>
+                  <tbody>
+                    {finalBaris.length === 0 && (
+                      <tr><td colSpan={kolomList.length + 2} className="text-center py-4 text-slate-400 text-xs italic border border-slate-200 dark:border-slate-600">
+                        Belum ada baris — klik "+ Tambah Baris"
+                      </td></tr>
+                    )}
+                    {finalBaris.map((row, ri) => (
+                      <tr key={ri} className="hover:bg-slate-50 dark:hover:bg-slate-800/30">
+                        {kolomList.map((k, ci) => {
+                          const isTerkunci = selTerkunci[`${ri}:${k}`];
+                          return (
+                            <td key={ci} className={`border border-slate-200 dark:border-slate-600 p-0 ${isTerkunci ? "bg-slate-50 dark:bg-slate-800/50" : ""}`}>
+                              {isTerkunci ? (
+                                // Sel terkunci — tampil read-only dengan styling khusus
+                                <div className="px-3 py-2 text-sm text-slate-600 dark:text-slate-300 font-medium">
+                                  {row[k] || "–"}
+                                </div>
+                              ) : (
+                                <input
+                                  type="text"
+                                  value={row[k] || ""}
+                                  onChange={e => updateCell(ri, k, e.target.value)}
+                                  disabled={disabled}
+                                  placeholder="–"
+                                  className="w-full px-3 py-2 bg-transparent outline-none text-sm text-slate-700 dark:text-slate-200 disabled:cursor-not-allowed"
+                                />
+                              )}
+                            </td>
+                          );
+                        })}
+                        {!disabled && <td className="border border-slate-200 dark:border-slate-600 w-16" />}
+                        {!disabled && (
+                          <td className="border border-slate-200 dark:border-slate-600 text-center">
+                            <button onClick={() => removeRow(ri)} className="p-1 text-red-400 hover:text-red-600"><Trash2 size={13} /></button>
+                          </td>
+                        )}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              {!disabled && (
+                <button onClick={addRow} className="mt-2 flex items-center gap-1.5 text-xs text-cyan-600 hover:text-cyan-700 font-medium">
+                  <Plus size={13} /> Tambah Baris
+                </button>
+              )}
+              <p className="text-xs text-slate-400 mt-2">💡 Sel abu-abu = diisi guru, tidak bisa diubah.</p>
+            </>
+          );
+        })()}
 
         {/* Tidak ada jawaban — hanya soal/instruksi */}
         {tipeJawaban === "tidak_ada" && (

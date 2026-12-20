@@ -109,6 +109,7 @@ def _fmt_lkpd(lkpd: Lkpd, siswa_id: int | None, db: Session) -> dict:
         "judul": lkpd.judul,
         "deskripsi": lkpd.deskripsi,
         "urutan": lkpd.urutan,
+        "urutan_global": lkpd.urutan_global if lkpd.urutan_global is not None else lkpd.urutan * 2 + 1,
         "materi_id": lkpd.materi_id,
         "kunci_sub_materi_id": lkpd.kunci_sub_materi_id,
         "jumlah_blok": len(lkpd.blok),

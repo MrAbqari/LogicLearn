@@ -450,6 +450,12 @@
 .prose span[style*="font-size"] { line-height: 1.5; }
 .prose span[style*="font-family"] { display: inline; }
 
+/* Alignment gambar dari RichEditor */
+.prose div[style*="text-align: center"] { text-align: center; }
+.prose div[style*="text-align: right"]  { text-align: right; }
+.prose div[style*="text-align: left"]   { text-align: left; }
+
+
 /* Padding-left dari Indent extension */
 .prose p[style*="padding-left"],
 .prose h2[style*="padding-left"],

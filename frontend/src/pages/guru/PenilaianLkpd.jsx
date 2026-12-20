@@ -62,7 +62,10 @@ function TampilJawabanSiswa({ blok, konten }) {
     ? (blok.meta?.tipe_jawaban || "isian_panjang")
     : blok.tipe;
 
-  if (!konten) return <p className="text-xs text-slate-400 italic">Tidak diisi</p>;
+  // For tabel: even with no konten, we may still show baris_awal template from guru
+  const isTabel = ["tabel","tabel_variabel"].includes(tipeJawaban);
+  if (!konten && !isTabel) return <p className="text-xs text-slate-400 italic">Tidak diisi</p>;
+  if (!konten && isTabel && !(blok.meta?.baris_awal?.length > 0)) return <p className="text-xs text-slate-400 italic">Tidak diisi</p>;
 
   if (tipeJawaban === "pseudocode") {
     return (
@@ -89,31 +92,64 @@ function TampilJawabanSiswa({ blok, konten }) {
   }
 
   if (["tabel","tabel_variabel"].includes(tipeJawaban)) {
-    const kolom = blok.meta?.kolom || ["Langkah","Variabel A","Variabel B","Keterangan"];
-    const rows = (() => { try { return JSON.parse(konten); } catch { return []; } })();
-    if (!rows.length) return <p className="text-xs text-slate-400 italic">Tabel kosong</p>;
+    // Parse schema baru: {kolom, baris, sel_terkunci} ATAU schema lama (array)
+    const parsed = (() => { try { return JSON.parse(konten); } catch { return null; } })();
+    const isSchemaLama = Array.isArray(parsed);
+    const kolomList = isSchemaLama
+      ? (blok.meta?.kolom || ["Langkah","Variabel A","Variabel B","Keterangan"])
+      : (parsed?.kolom || blok.meta?.kolom || ["Kolom 1","Kolom 2","Kolom 3"]);
+    const baris = isSchemaLama ? (parsed || []) : (parsed?.baris || []);
+    const selTerkunci = isSchemaLama ? {} : (parsed?.sel_terkunci || blok.meta?.sel_terkunci || {});
+
+    // Fallback: jika siswa belum mengisi sama sekali, tampilkan baris_awal dari guru
+    const barisAwal = blok.meta?.baris_awal || [];
+    const barisTampil = baris.length > 0 ? baris : barisAwal;
+
+    if (!barisTampil.length) return <p className="text-xs text-slate-400 italic">Tabel kosong (belum diisi)</p>;
     return (
       <div className="overflow-x-auto">
+        {baris.length === 0 && barisAwal.length > 0 && (
+          <p className="text-[10px] text-amber-500 mb-1 italic">Siswa belum mengisi — menampilkan template guru</p>
+        )}
         <table className="w-full text-xs border-collapse">
           <thead>
             <tr className="bg-slate-100 dark:bg-slate-700/50">
-              {kolom.map(k => <th key={k} className="text-left px-2 py-1.5 border border-slate-200 dark:border-slate-600 font-medium">{k}</th>)}
+              {kolomList.map((k, ci) => (
+                <th key={ci} className="text-left px-2 py-1.5 border border-slate-200 dark:border-slate-600 font-medium">{k}</th>
+              ))}
             </tr>
           </thead>
           <tbody>
-            {rows.map((r, i) => (
-              <tr key={i} className="hover:bg-slate-50 dark:hover:bg-slate-800/30">
-                {kolom.map(k => <td key={k} className="px-2 py-1.5 border border-slate-200 dark:border-slate-600 text-slate-700 dark:text-slate-200">{r[k] || "–"}</td>)}
+            {barisTampil.map((r, ri) => (
+              <tr key={ri} className="hover:bg-slate-50 dark:hover:bg-slate-800/30">
+                {kolomList.map((k, ci) => {
+                  const terkunci = selTerkunci[`${ri}:${k}`];
+                  return (
+                    <td key={ci} className={`px-2 py-1.5 border border-slate-200 dark:border-slate-600
+                      ${terkunci ? "bg-amber-50 dark:bg-amber-900/10 font-medium text-amber-800 dark:text-amber-200"
+                                 : "text-slate-700 dark:text-slate-200"}`}>
+                      {r[k] || "–"}
+                    </td>
+                  );
+                })}
               </tr>
             ))}
           </tbody>
         </table>
+        {Object.keys(selTerkunci).length > 0 && (
+          <p className="text-[10px] text-slate-400 mt-1">🔒 Sel kuning = diisi guru (terkunci)</p>
+        )}
       </div>
     );
   }
 
   if (tipeJawaban === "isian_panjang") {
-    return (
+    // Jawaban bisa berupa HTML (dari RichEditorJawaban) atau plain text lama
+    const isHtml = konten.trimStart().startsWith("<");
+    return isHtml ? (
+      <div className="prose prose-slate dark:prose-invert prose-xs max-w-none bg-slate-50 dark:bg-slate-800 rounded-lg p-3 max-h-48 overflow-y-auto"
+        dangerouslySetInnerHTML={{ __html: konten }} />
+    ) : (
       <div className="bg-slate-50 dark:bg-slate-800 rounded-lg p-3 text-sm text-slate-700 dark:text-slate-200 whitespace-pre-wrap leading-relaxed max-h-48 overflow-y-auto">
         {konten}
       </div>
