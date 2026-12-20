@@ -1,6 +1,6 @@
-import { useState, useEffect } from "react";
+﻿import { useState, useEffect } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import { ClipboardCheck, CheckCircle, AlertTriangle, ChevronLeft, ChevronRight } from "lucide-react"; // ChevronLeft ChevronRight added
+import { ClipboardCheck, CheckCircle, AlertTriangle, ChevronLeft, ChevronRight, X, Clock } from "lucide-react"; // ChevronLeft ChevronRight added
 import api from "../../lib/axios";
 import LoadingSpinner from "../../components/ui/LoadingSpinner";
 import toast from "react-hot-toast";
@@ -241,7 +241,7 @@ export default function PostTestPage() {
               {selesai.nomor_benar?.length > 0 && (
                 <div className="bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800 rounded-xl p-4">
                   <p className="text-xs font-semibold text-green-700 dark:text-green-400 mb-2 flex items-center gap-1.5">
-                    <span className="w-4 h-4 bg-green-500 text-white rounded-full flex items-center justify-center text-[10px]">?</span>
+                    <span className="w-4 h-4 bg-green-500 text-white rounded-full flex items-center justify-center text-[10px]"><CheckCircle size={10} /></span>
                     Soal Benar ({selesai.nomor_benar.length} soal)
                   </p>
                   <div className="flex flex-wrap gap-1.5">
@@ -258,7 +258,7 @@ export default function PostTestPage() {
               {selesai.nomor_setengah?.length > 0 && (
                 <div className="bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 rounded-xl p-4">
                   <p className="text-xs font-semibold text-amber-700 dark:text-amber-400 mb-2 flex items-center gap-1.5">
-                    <span className="w-4 h-4 bg-amber-400 text-white rounded-full flex items-center justify-center text-[10px]">�</span>
+                    <span className="w-4 h-4 bg-amber-400 text-white rounded-full flex items-center justify-center text-[10px]">~</span>
                     Jawaban Benar, Alasan Kurang ({selesai.nomor_setengah.length} soal)
                   </p>
                   <div className="flex flex-wrap gap-1.5">
@@ -275,7 +275,7 @@ export default function PostTestPage() {
               {selesai.nomor_salah?.length > 0 && (
                 <div className="bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-xl p-4">
                   <p className="text-xs font-semibold text-red-700 dark:text-red-400 mb-2 flex items-center gap-1.5">
-                    <span className="w-4 h-4 bg-red-500 text-white rounded-full flex items-center justify-center text-[10px]">?</span>
+                    <span className="w-4 h-4 bg-red-500 text-white rounded-full flex items-center justify-center text-[10px]"><X size={10} /></span>
                     Soal Salah / Tidak Dijawab ({selesai.nomor_salah.length} soal)
                   </p>
                   <div className="flex flex-wrap gap-1.5">
@@ -299,7 +299,7 @@ export default function PostTestPage() {
           )}
 
           <p className="text-sm text-slate-500 mb-5 text-center">
-            Terima kasih sudah menyelesaikan semua materi! ??
+            Terima kasih sudah menyelesaikan semua materi!
           </p>
           <button
             onClick={() => navigate(`/materi/${materiId}`)}
@@ -379,7 +379,7 @@ export default function PostTestPage() {
                 className={`text-sm font-mono font-semibold px-3 py-1 rounded-full
                 ${timeLeft <= 300 ? "bg-red-100 text-red-600 animate-pulse" : "bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200"}`}
               >
-                ? {formatTime(timeLeft)}
+                <Clock size={13} className="inline mr-1" />{formatTime(timeLeft)}
               </div>
               <span className="text-sm text-slate-500 dark:text-slate-400">
                 {soalDijawab}/{soalList.length}
@@ -474,7 +474,7 @@ export default function PostTestPage() {
             )}
             {jawabanLokal[soalAktif.id] !== undefined && (
               <p className="text-xs text-green-600 dark:text-green-400 mt-3 flex items-center gap-1">
-                ? Sudah dijawab � kamu masih bisa mengganti jawaban
+                ✓ Sudah dijawab — kamu masih bisa mengganti jawaban
               </p>
             )}
 
@@ -484,7 +484,7 @@ export default function PostTestPage() {
                 <div className="flex items-center gap-3 mb-4">
                   <div className="flex-1 h-px bg-amber-200 dark:bg-amber-700" />
                   <span className="text-xs font-semibold text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 px-3 py-1 rounded-full whitespace-nowrap">
-                    ?? Soal Alasan
+                    📝 Soal Alasan
                   </span>
                   <div className="flex-1 h-px bg-amber-200 dark:bg-amber-700" />
                 </div>
@@ -564,7 +564,7 @@ export default function PostTestPage() {
                   )}
                   {jawabanLokal[soalAktif.soal_alasan.id] !== undefined && (
                     <p className="text-xs text-amber-700 mt-3 flex items-center gap-1 font-medium">
-                      ? Alasan sudah diisi
+                      ✓ Alasan sudah diisi
                     </p>
                   )}
                 </div>

@@ -14,6 +14,7 @@ import api from "../../lib/axios";
 import LoadingSpinner from "../../components/ui/LoadingSpinner";
 import toast from "react-hot-toast";
 import SoalEditor from "../../components/editor/SoalEditor";
+import RichEditor from "../../components/editor/RichEditor";
 import InlineEditor from "../../components/editor/InlineEditor";
 import { PilihanTeks } from "../../components/ui/SoalContent";
 
@@ -1282,10 +1283,11 @@ export default function KelolaSOal() {
               <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">
                 Pertanyaan *
               </label>
-              <SoalEditor
+              <RichEditor
+                key={`pertanyaan-${editId || "new"}`}
                 value={form.pertanyaan}
                 onChange={(val) => setForm({ ...form, pertanyaan: val })}
-                placeholder="Tulis pertanyaan..."
+                placeholder="Tulis pertanyaan soal..."
               />
             </div>
 
@@ -1408,7 +1410,8 @@ export default function KelolaSOal() {
                   <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">
                     Pertanyaan Tier 2 *
                   </label>
-                  <SoalEditor
+                  <RichEditor
+                    key={`pertanyaan-tier2-${editId || "new"}`}
                     value={tier2.pertanyaan}
                     onChange={(val) => setTier2({ ...tier2, pertanyaan: val })}
                     placeholder="Tulis pertanyaan tier 2..."

@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+﻿import { useState, useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import {
   ChevronLeft, ChevronRight, ArrowLeft,
@@ -163,7 +163,7 @@ export default function QuizPage() {
     const idxAktif = res.data.length === 0 ? 0 : (idx === -1 ? res.data.length - 1 : idx);
     setIndexAktif(idxAktif);
     // Nomor soal dihitung dari posisi soal aktif (soal selesai sebelumnya ikut terhitung),
-    // bukan selalu 1 � agar resume menampilkan nomor yang benar
+    // bukan selalu 1 — agar resume menampilkan nomor yang benar
     setNomorSoal(offset + idxAktif + 1);
     setPrakiraan(null);
     setHasil(null);
@@ -325,7 +325,7 @@ export default function QuizPage() {
       if (res.data.selesai) {
         setQuizSelesai(res.data);
       } else {
-        // Lanjut level baru � tanpa toast level
+        // Lanjut level baru — tanpa toast level
         setSession(res.data);
         const newOffset = soalOffset + soalList.length;
         const newSelesai = totalSelesaiSebelumLevel + soalList.filter(s => s.sudah_selesai).length;
@@ -377,7 +377,7 @@ export default function QuizPage() {
   const semuaSelesai = soalList.length > 0 && soalSelesai === soalList.length;
 
   // Auto-selesai level ketika semua soal di level ini sudah dikerjakan
-  // DIHAPUS � sekarang manual lewat tombol agar siswa bisa lihat feedback soal terakhir dulu
+  // DIHAPUS — sekarang manual lewat tombol agar siswa bisa lihat feedback soal terakhir dulu
 
   if (loading)
     return (
@@ -393,7 +393,7 @@ export default function QuizPage() {
       tuntas_l3: {
         icon: <CheckCircle size={40} className="text-green-500" />,
         bg: "bg-green-50 dark:bg-green-900/20",
-        judul: "Quiz Selesai! ??",
+        judul: "Quiz Selesai!",
         deskripsi: subMateriId
           ? "Kamu menguasai sub-materi ini dengan sangat baik. Sekarang kerjakan Kuis Komprehensif untuk melanjutkan."
           : "Kamu berhasil menyelesaikan semua soal. Lanjutkan ke materi berikutnya!",
@@ -437,7 +437,7 @@ export default function QuizPage() {
               quizSelesai.level_akhir === 2 ? "bg-blue-100 text-blue-700 dark:bg-blue-900/40 dark:text-blue-300" :
               "bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300"
             }`}>
-              Level {quizSelesai.level_akhir === 3 ? "3 � Sulit" : quizSelesai.level_akhir === 2 ? "2 � Sedang" : "1 � Rendah"}
+              Level {quizSelesai.level_akhir === 3 ? "3 — Sulit" : quizSelesai.level_akhir === 2 ? "2 — Sedang" : "1 — Rendah"}
             </div>
           )}
 
@@ -467,7 +467,7 @@ export default function QuizPage() {
 
   return (
     <div className="max-w-2xl mx-auto pb-24">
-      {/* Header � hanya tombol kembali */}
+      {/* Header — hanya tombol kembali */}
       <div className="flex items-center gap-3 mb-6">
         <button
           onClick={() => navigate(`/materi/${materiId}`)}
@@ -565,7 +565,7 @@ export default function QuizPage() {
           </>
         )}
 
-        {/* Feedback jawaban � hanya tampilkan benar/salah tanpa detail percobaan */}
+        {/* Feedback jawaban — hanya tampilkan benar/salah tanpa detail percobaan */}
         {hasil && (
           <div
             className={`mt-4 p-3 rounded-xl flex items-start gap-3 text-sm
@@ -576,7 +576,7 @@ export default function QuizPage() {
             ) : (
               <XCircle size={18} className="flex-shrink-0 mt-0.5" />
             )}
-            <span>{hasil.adalah_benar ? "Jawaban benar! ??" : "Kurang tepat."}</span>
+            <span>{hasil.adalah_benar ? "Jawaban benar! 🎉" : "Kurang tepat."}</span>
           </div>
         )}
 
@@ -592,7 +592,7 @@ export default function QuizPage() {
             - Sudah percobaan ke-2 (dengan atau tanpa buka LOGI)
             - Sudah selesai (habis percobaan)
             - Sudah dijawab sebelumnya (reload/navigasi)
-            TIDAK muncul hanya karena LOGI dibuka � siswa harus jawab dulu */}
+            TIDAK muncul hanya karena LOGI dibuka — siswa harus jawab dulu */}
         {soalAktif.soal_alasan && (
           soalAktif.soal_alasan.sudah_dijawab ||
           soalAktif.sudah_selesai ||
@@ -604,7 +604,7 @@ export default function QuizPage() {
             <div className="flex items-center gap-3 mb-3">
               <div className="flex-1 h-px bg-amber-200 dark:bg-amber-700" />
               <span className="text-xs font-semibold text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 px-3 py-1 rounded-full whitespace-nowrap">
-                ?? Soal Alasan
+                📝 Soal Alasan
               </span>
               <div className="flex-1 h-px bg-amber-200 dark:bg-amber-700" />
             </div>
@@ -643,7 +643,7 @@ export default function QuizPage() {
       {(soalAktif.hint_tersedia || hasil?.hint_tersedia || hint || (loadingHint && soalAktif.tipe === "bf")) && (
         <div className="fixed bottom-6 right-4 z-50 flex flex-col items-end gap-2">
 
-          {/* Panel bubble � tampil saat logiTerbuka */}
+          {/* Panel bubble — tampil saat logiTerbuka */}
           {logiTerbuka && (
             <div className="w-80 max-h-[70vh] flex flex-col rounded-2xl shadow-2xl border border-amber-200 dark:border-amber-700 bg-white dark:bg-slate-800 overflow-hidden animate-in slide-in-from-bottom-2 duration-200">
 
@@ -700,12 +700,12 @@ export default function QuizPage() {
                 {/* Refleksi */}
                 {hint?.refleksi && (
                   <div className="p-3 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 rounded-xl text-sm">
-                    <p className="text-xs font-semibold text-blue-600 dark:text-blue-400 mb-1.5">?? Refleksi</p>
+                    <p className="text-xs font-semibold text-blue-600 dark:text-blue-400 mb-1.5">🤔 Refleksi</p>
                     <p className="text-blue-800 dark:text-blue-200 italic leading-relaxed">{hint.refleksi}</p>
                   </div>
                 )}
 
-                {/* Chat tanya-jawab � hanya non-BF, hanya 1x */}
+                {/* Chat tanya-jawab — hanya non-BF, hanya 1x */}
                 {hint && !hint.isKlarifikasi && soalAktif.tipe !== "bf" && (
                   <div className="border border-amber-200 dark:border-amber-700 rounded-xl overflow-hidden">
                     <div className="px-3 py-2 bg-amber-50 dark:bg-amber-900/20 border-b border-amber-100 dark:border-amber-800 flex items-center justify-between">
